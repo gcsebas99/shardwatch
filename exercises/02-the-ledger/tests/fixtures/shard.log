@@ -1,0 +1,15 @@
+tick=1 shard=4 seq=1 LOGIN player=Brimir gold=300
+tick=1 shard=4 seq=2 LOGIN player=Calwyn gold=120
+tick=2 shard=4 seq=3 HANDOFF player=Orsa from_shard=7 snapshot_tick=1 gold=900
+tick=3 shard=4 seq=4 KILL player=Brimir target=wolf gold=12
+tick=3 shard=4 seq=5 ZONE player=Calwyn from=ironreach to=gloomwood
+tick=4 shard=4 seq=6 TRADE id=1 from=Orsa to=Calwyn gold=400
+tick=4 shard=4 seq=7 CHAT player=Calwyn channel=trade msg="ty orsa"
+tick=5 shard=4 seq=8 VENDOR_SELL player=Calwyn item=wolf_pelt qty=2 gold=30
+tick=6 shard=4 seq=9 VENDOR_BUY player=Brimir item=bread qty=3 gold=15
+garbage line that should be skipped
+tick=7 shard=4 seq=10 CRAFT player=Brimir item=iron_sword cost=40
+tick=8 shard=4 seq=11 ZONE player=Orsa from=highspire to=gloomwood
+tick=9 shard=4 seq=12 LOOT player=Brimir item=torch qty=1
+tick=10 shard=4 seq=13 LOGOUT player=Brimir
+tick=11 shard=4 seq=14 TRADE id=2 from=Calwyn to=Orsa gold=50

@@ -1,0 +1,2260 @@
+tick=0 shard=2 seq=1 LOGIN player=Hearthbank gold=5000
+tick=5 shard=2 seq=2 LOGIN player=Velquin gold=313
+tick=31 shard=2 seq=3 LOGIN player=Nymraros gold=122
+tick=39 shard=2 seq=4 VENDOR_BUY player=Velquin item=leather_cap qty=2 gold=70
+tick=68 shard=2 seq=5 CHAT player=Hearthbank channel=world msg="server feels laggy during zone transfers"
+tick=77 shard=2 seq=6 CHAT player=Nymraros channel=world msg="server feels laggy during zone transfers"
+tick=96 shard=2 seq=7 VENDOR_BUY player=Velquin item=silver_ore qty=2 gold=80
+tick=125 shard=2 seq=8 VENDOR_SELL player=Hearthbank item=oak_bow qty=3 gold=90
+tick=159 shard=2 seq=9 CRAFT player=Hearthbank item=wolf_pelt cost=64
+tick=160 shard=2 seq=10 LOGIN player=Oryrosiel gold=222
+tick=177 shard=2 seq=11 LOOT player=Hearthbank item=iron_sword qty=3
+tick=228 shard=2 seq=12 LOGIN player=Isenel gold=290
+tick=237 shard=2 seq=13 CRAFT player=Oryrosiel item=oak_bow cost=31
+tick=248 shard=2 seq=14 VENDOR_BUY player=Oryrosiel item=iron_ore qty=2 gold=98
+tick=248 shard=2 seq=15 LOGIN player=Garros gold=185
+tick=273 shard=2 seq=16 KILL player=Isenel target=goblin gold=29
+tick=285 shard=2 seq=17 LOGIN player=Ethquin gold=514
+tick=317 shard=2 seq=18 VENDOR_BUY player=Isenel item=torch qty=3 gold=117
+tick=333 shard=2 seq=19 LOGIN player=Calielros gold=569
+tick=338 shard=2 seq=20 CRAFT player=Velquin item=leather_cap cost=69
+tick=346 shard=2 seq=21 LOGIN player=Sabwyn gold=207
+tick=349 shard=2 seq=22 KILL player=Calielros target=ice_wraith gold=8
+tick=361 shard=2 seq=23 LOGIN player=Sabvash gold=594
+tick=369 shard=2 seq=24 KILL player=Nymraros target=bandit gold=27
+tick=371 shard=2 seq=25 KILL player=Nymraros target=skeleton gold=11
+tick=383 shard=2 seq=26 TRADE id=37 from=Ethquin to=Oryrosiel gold=209
+tick=447 shard=2 seq=27 CHAT player=Nymraros channel=trade msg="lfg dunmere keep"
+tick=454 shard=2 seq=28 LOGIN player=Rhogornros gold=549
+tick=480 shard=2 seq=29 ZONE player=Isenel from=dunmere_keep to=jade_coast
+tick=483 shard=2 seq=30 VENDOR_SELL player=Sabwyn item=torch qty=5 gold=140
+tick=521 shard=2 seq=31 LOOT player=Velquin item=iron_sword qty=4
+tick=537 shard=2 seq=32 KILL player=Oryrosiel target=wolf gold=2
+tick=553 shard=2 seq=33 LOOT player=Hearthbank item=oak_bow qty=4
+tick=562 shard=2 seq=34 VENDOR_SELL player=Ethquin item=bread qty=3 gold=39
+tick=567 shard=2 seq=35 VENDOR_BUY player=Nymraros item=torch qty=2 gold=26
+tick=580 shard=2 seq=36 LOOT player=Calielros item=dragon_scale qty=2
+tick=589 shard=2 seq=37 VENDOR_SELL player=Sabwyn item=rune_shard qty=2 gold=58
+tick=593 shard=2 seq=38 CHAT player=Hearthbank channel=guild msg="gg everyone"
+tick=593 shard=2 seq=39 CHAT player=Nymraros channel=trade msg="selling dragon scale pst"
+tick=603 shard=2 seq=40 ZONE player=Velquin from=emberfall to=brightwater
+tick=607 shard=2 seq=41 HANDOFF player=Sabka from_shard=0 snapshot_tick=583 gold=504
+tick=614 shard=2 seq=42 ZONE player=Velquin from=brightwater to=frostgate
+tick=618 shard=2 seq=43 VENDOR_SELL player=Ethquin item=leather_cap qty=3 gold=60
+tick=636 shard=2 seq=44 LOOT player=Sabka item=dragon_scale qty=2
+tick=642 shard=2 seq=45 LOGOUT player=Sabvash
+tick=698 shard=2 seq=46 ZONE player=Hearthbank from=highspire to=ironreach
+tick=719 shard=2 seq=47 LOGIN player=Orytic gold=413
+tick=736 shard=2 seq=48 VENDOR_SELL player=Calielros item=dragon_scale qty=2 gold=46
+tick=761 shard=2 seq=49 LOGIN player=Nymnelros gold=128
+tick=796 shard=2 seq=50 LOOT player=Orytic item=mana_potion qty=2
+tick=803 shard=2 seq=51 ZONE player=Rhogornros from=emberfall to=ashen_vale
+tick=817 shard=2 seq=52 LOOT player=Ethquin item=bread qty=4
+tick=829 shard=2 seq=53 LOGIN player=Zanmirtic gold=535
+tick=848 shard=2 seq=54 LOGOUT player=Calielros
+tick=868 shard=2 seq=55 LOOT player=Orytic item=rune_shard qty=2
+tick=876 shard=2 seq=56 LOGIN player=Iseiel gold=513
+tick=907 shard=2 seq=57 VENDOR_BUY player=Isenel item=silver_ore qty=1 gold=55
+tick=928 shard=2 seq=58 ZONE player=Zanmirtic from=ironreach to=emberfall
+tick=930 shard=2 seq=59 LOOT player=Iseiel item=iron_ore qty=4
+tick=957 shard=2 seq=60 VENDOR_BUY player=Nymnelros item=oak_bow qty=3 gold=42
+tick=970 shard=2 seq=61 LOOT player=Zanmirtic item=moonpetal qty=3
+tick=983 shard=2 seq=62 ZONE player=Oryrosiel from=crow_hollow to=gloomwood
+tick=1003 shard=2 seq=63 KILL player=Isenel target=ice_wraith gold=36
+tick=1041 shard=2 seq=64 VENDOR_SELL player=Isenel item=bread qty=4 gold=48
+tick=1059 shard=2 seq=65 LOOT player=Nymnelros item=rune_shard qty=2
+tick=1120 shard=2 seq=66 VENDOR_BUY player=Orytic item=oak_bow qty=3 gold=66
+tick=1197 shard=2 seq=67 VENDOR_BUY player=Iseiel item=silver_ore qty=2 gold=116
+tick=1209 shard=2 seq=68 CHAT player=Sabka channel=guild msg="brb"
+tick=1248 shard=2 seq=69 ZONE player=Oryrosiel from=gloomwood to=brightwater
+tick=1262 shard=2 seq=70 KILL player=Nymnelros target=ice_wraith gold=19
+tick=1281 shard=2 seq=71 LOGIN player=Calielros gold=623
+tick=1285 shard=2 seq=72 VENDOR_SELL player=Orytic item=healing_potion qty=3 gold=24
+tick=1315 shard=2 seq=73 LOGIN player=Sabvash gold=594
+tick=1331 shard=2 seq=74 ZONE player=Iseiel from=brightwater to=gloomwood
+tick=1350 shard=2 seq=75 LOOT player=Sabvash item=dragon_scale qty=3
+tick=1390 shard=2 seq=76 CHAT player=Iseiel channel=trade msg="server feels laggy during zone transfers"
+tick=1405 shard=2 seq=77 CRAFT player=Sabka item=moonpetal cost=110
+tick=1405 shard=2 seq=78 CRAFT player=Calielros item=oak_bow cost=104
+tick=1422 shard=2 seq=79 ZONE player=Ethquin from=dunmere_keep to=ashen_vale
+tick=1444 shard=2 seq=80 KILL player=Calielros target=drake gold=25
+tick=1485 shard=2 seq=81 KILL player=Iseiel target=drake gold=34
+tick=1486 shard=2 seq=82 KILL player=Sabka target=ice_wraith gold=22
+tick=1530 shard=2 seq=83 ZONE player=Sabvash from=crow_hollow to=ashen_vale
+tick=1534 shard=2 seq=84 VENDOR_SELL player=Isenel item=oak_bow qty=4 gold=28
+tick=1540 shard=2 seq=85 VENDOR_SELL player=Isenel item=wolf_pelt qty=3 gold=69
+tick=1548 shard=2 seq=86 VENDOR_SELL player=Orytic item=healing_potion qty=5 gold=40
+tick=1558 shard=2 seq=87 TRADE id=237 from=Isenel to=Sabka gold=58
+tick=1625 shard=2 seq=88 HANDOFF player=Orykagorn from_shard=7 snapshot_tick=1612 gold=6089
+tick=1626 shard=2 seq=89 CHAT player=Sabvash channel=trade msg="lag on this shard again?"
+tick=1684 shard=2 seq=90 KILL player=Orykagorn target=goblin gold=5
+tick=1687 shard=2 seq=91 KILL player=Nymnelros target=ice_wraith gold=31
+tick=1693 shard=2 seq=92 HANDOFF player=Kaiel from_shard=8 snapshot_tick=1674 gold=426
+tick=1719 shard=2 seq=93 VENDOR_SELL player=Sabka item=dragon_scale qty=5 gold=80
+tick=1754 shard=2 seq=94 HANDOFF player=Zandor from_shard=6 snapshot_tick=1729 gold=472
+tick=1760 shard=2 seq=95 TRADE id=287 from=Orykagorn to=Zandor gold=241
+tick=1761 shard=2 seq=96 LOOT player=Ethquin item=healing_potion qty=4
+tick=1791 shard=2 seq=97 TRADE id=305 from=Orykagorn to=Zandor gold=159
+tick=1794 shard=2 seq=98 LOOT player=Zandor item=healing_potion qty=4
+tick=1794 shard=2 seq=99 LOOT player=Ethquin item=bread qty=2
+tick=1817 shard=2 seq=100 VENDOR_BUY player=Calielros item=fishing_rod qty=3 gold=165
+tick=1818 shard=2 seq=101 LOOT player=Orykagorn item=moonpetal qty=4
+tick=1819 shard=2 seq=102 CHAT player=Iseiel channel=trade msg="cheap gold dm me"
+tick=1823 shard=2 seq=103 LOOT player=Ethquin item=iron_ore qty=5
+tick=1884 shard=2 seq=104 VENDOR_SELL player=Nymnelros item=oak_bow qty=6 gold=162
+tick=1887 shard=2 seq=105 LOOT player=Isenel item=oak_bow qty=4
+tick=1889 shard=2 seq=106 CHAT player=Orytic channel=world msg="lag on this shard again?"
+tick=1893 shard=2 seq=107 KILL player=Sabvash target=goblin gold=29
+tick=1894 shard=2 seq=108 KILL player=Iseiel target=drake gold=40
+tick=1898 shard=2 seq=109 VENDOR_SELL player=Orykagorn item=mana_potion qty=4 gold=32
+tick=1902 shard=2 seq=110 KILL player=Zandor target=drake gold=30
+tick=1904 shard=2 seq=111 KILL player=Ethquin target=bandit gold=6
+tick=1905 shard=2 seq=112 KILL player=Ethquin target=drake gold=14
+tick=1931 shard=2 seq=113 LOOT player=Orykagorn item=rune_shard qty=1
+tick=1965 shard=2 seq=114 LOOT player=Ethquin item=rune_shard qty=4
+tick=1967 shard=2 seq=115 HANDOFF player=Ethen from_shard=6 snapshot_tick=1937 gold=469
+tick=1971 shard=2 seq=116 TRADE id=332 from=Kaiel to=Orytic gold=143
+tick=2032 shard=2 seq=117 LOGIN player=Nymsa gold=184
+tick=2038 shard=2 seq=118 LOGOUT player=Nymsa
+tick=2040 shard=2 seq=119 ZONE player=Zandor from=crow_hollow to=dunmere_keep
+tick=2049 shard=2 seq=120 VENDOR_BUY player=Ethquin item=ancient_coin qty=1 gold=55
+tick=2083 shard=2 seq=121 CHAT player=Nymnelros channel=trade msg="anyone up for the drake raid"
+tick=2095 shard=2 seq=122 CHAT player=Nymnelros channel=trade msg="where do i turn in the rune quest"
+tick=2127 shard=2 seq=123 VENDOR_BUY player=Ethquin item=wolf_pelt qty=3 gold=63
+tick=2155 shard=2 seq=124 HANDOFF player=Wyntic from_shard=9 snapshot_tick=2135 gold=775
+tick=2158 shard=2 seq=125 CHAT player=Zandor channel=world msg="cheap gold dm me"
+tick=2161 shard=2 seq=126 KILL player=Ethquin target=goblin gold=18
+tick=2191 shard=2 seq=127 TRADE id=369 from=Wyntic to=Nymnelros gold=203
+tick=2208 shard=2 seq=128 LOOT player=Ethen item=silver_ore qty=5
+tick=2214 shard=2 seq=129 CHAT player=Wyntic channel=trade msg="selling dragon scale pst"
+tick=2229 shard=2 seq=130 TRADE id=380 from=Kaiel to=Calielros gold=36
+tick=2230 shard=2 seq=131 KILL player=Ethen target=ice_wraith gold=1
+tick=2234 shard=2 seq=132 KILL player=Kaiel target=bandit gold=7
+tick=2241 shard=2 seq=133 KILL player=Kaiel target=goblin gold=16
+tick=2243 shard=2 seq=134 CRAFT player=Orykagorn item=torch cost=95
+tick=2258 shard=2 seq=135 TRADE id=384 from=Kaiel to=Ethquin gold=161
+tick=2281 shard=2 seq=136 KILL player=Orytic target=wolf gold=32
+tick=2285 shard=2 seq=137 KILL player=Nymnelros target=skeleton gold=35
+tick=2308 shard=2 seq=138 LOOT player=Ethen item=bread qty=1
+tick=2320 shard=2 seq=139 CHAT player=Isenel channel=world msg="lag on this shard again?"
+tick=2324 shard=2 seq=140 KILL player=Wyntic target=bandit gold=40
+tick=2332 shard=2 seq=141 LOOT player=Iseiel item=fishing_rod qty=1
+tick=2342 shard=2 seq=142 VENDOR_SELL player=Iseiel item=wolf_pelt qty=6 gold=18
+tick=2346 shard=2 seq=143 LOOT player=Orykagorn item=moonpetal qty=1
+tick=2367 shard=2 seq=144 KILL player=Calielros target=giant_spider gold=32
+tick=2382 shard=2 seq=145 CRAFT player=Orytic item=silver_ore cost=35
+tick=2387 shard=2 seq=146 KILL player=Ethquin target=goblin gold=42
+tick=2394 shard=2 seq=147 ZONE player=Zandor from=dunmere_keep to=ironreach
+tick=2410 shard=2 seq=148 KILL player=Sabvash target=wolf gold=38
+tick=2436 shard=2 seq=149 KILL player=Kaiel target=drake gold=8
+tick=2450 shard=2 seq=150 KILL player=Orytic target=wolf gold=23
+tick=2452 shard=2 seq=151 KILL player=Calielros target=skeleton gold=41
+tick=2458 shard=2 seq=152 KILL player=Ethen target=bandit gold=35
+tick=2480 shard=2 seq=153 VENDOR_SELL player=Wyntic item=wolf_pelt qty=2 gold=64
+tick=2489 shard=2 seq=154 VENDOR_SELL player=Zandor item=iron_sword qty=6 gold=186
+tick=2536 shard=2 seq=155 LOOT player=Ethquin item=moonpetal qty=5
+tick=2537 shard=2 seq=156 ZONE player=Isenel from=jade_coast to=ironreach
+tick=2558 shard=2 seq=157 LOOT player=Wyntic item=iron_ore qty=4
+tick=2563 shard=2 seq=158 TRADE id=447 from=Nymnelros to=Isenel gold=182
+tick=2588 shard=2 seq=159 KILL player=Zandor target=drake gold=45
+tick=2619 shard=2 seq=160 ZONE player=Isenel from=ironreach to=ashen_vale
+tick=2622 shard=2 seq=161 VENDOR_BUY player=Nymnelros item=iron_sword qty=3 gold=144
+tick=2624 shard=2 seq=162 KILL player=Orytic target=skeleton gold=1
+tick=2636 shard=2 seq=163 VENDOR_SELL player=Sabvash item=mana_potion qty=3 gold=45
+tick=2642 shard=2 seq=164 CRAFT player=Iseiel item=fishing_rod cost=42
+tick=2650 shard=2 seq=165 KILL player=Orykagorn target=goblin gold=1
+tick=2655 shard=2 seq=166 LOOT player=Iseiel item=iron_sword qty=4
+tick=2656 shard=2 seq=167 LOOT player=Iseiel item=mana_potion qty=1
+tick=2688 shard=2 seq=168 LOOT player=Sabvash item=silver_ore qty=1
+tick=2699 shard=2 seq=169 VENDOR_SELL player=Kaiel item=rune_shard qty=4 gold=80
+tick=2705 shard=2 seq=170 ZONE player=Isenel from=ashen_vale to=highspire
+tick=2710 shard=2 seq=171 KILL player=Nymnelros target=goblin gold=26
+tick=2711 shard=2 seq=172 TRADE id=475 from=Orytic to=Orykagorn gold=298
+tick=2746 shard=2 seq=173 KILL player=Ethen target=skeleton gold=34
+tick=2790 shard=2 seq=174 VENDOR_BUY player=Calielros item=torch qty=3 gold=90
+tick=2794 shard=2 seq=175 KILL player=Isenel target=goblin gold=17
+tick=2800 shard=2 seq=176 CHAT player=Kaiel channel=trade msg="wtb moonpetal"
+tick=2801 shard=2 seq=177 CHAT player=Orytic channel=guild msg="who keeps camping the spider boss"
+tick=2807 shard=2 seq=178 KILL player=Isenel target=ice_wraith gold=9
+tick=2836 shard=2 seq=179 TRADE id=505 from=Zandor to=Orykagorn gold=96
+tick=2850 shard=2 seq=180 ZONE player=Isenel from=highspire to=gloomwood
+tick=2851 shard=2 seq=181 KILL player=Isenel target=ice_wraith gold=11
+tick=2884 shard=2 seq=182 LOOT player=Ethen item=iron_ore qty=3
+tick=2909 shard=2 seq=183 TRADE id=521 from=Orytic to=Iseiel gold=93
+tick=2934 shard=2 seq=184 LOOT player=Sabvash item=silver_ore qty=5
+tick=2957 shard=2 seq=185 LOGIN player=Nymsa gold=184
+tick=2970 shard=2 seq=186 VENDOR_BUY player=Nymsa item=dragon_scale qty=3 gold=171
+tick=2990 shard=2 seq=187 LOOT player=Orykagorn item=wolf_pelt qty=2
+tick=2990 shard=2 seq=188 KILL player=Calielros target=bandit gold=3
+tick=2997 shard=2 seq=189 LOOT player=Ethen item=iron_ore qty=2
+tick=3002 shard=2 seq=190 CHAT player=Orytic channel=world msg="gg everyone"
+tick=3004 shard=2 seq=191 LOGOUT player=Zandor
+tick=3008 shard=2 seq=192 KILL player=Calielros target=wolf gold=16
+tick=3014 shard=2 seq=193 HANDOFF player=Lubel from_shard=7 snapshot_tick=2987 gold=828
+tick=3020 shard=2 seq=194 ZONE player=Nymnelros from=emberfall to=jade_coast
+tick=3039 shard=2 seq=195 LOOT player=Iseiel item=rune_shard qty=2
+tick=3044 shard=2 seq=196 LOOT player=Lubel item=fishing_rod qty=2
+tick=3048 shard=2 seq=197 TRADE id=555 from=Lubel to=Iseiel gold=18
+tick=3061 shard=2 seq=198 HANDOFF player=Garrowsa from_shard=0 snapshot_tick=3034 gold=583
+tick=3063 shard=2 seq=199 LOGOUT player=Iseiel
+tick=3080 shard=2 seq=200 CHAT player=Orytic channel=guild msg="wtb moonpetal"
+tick=3086 shard=2 seq=201 KILL player=Ethen target=drake gold=44
+tick=3097 shard=2 seq=202 ZONE player=Ethen from=crow_hollow to=ironreach
+tick=3108 shard=2 seq=203 TRADE id=572 from=Nymnelros to=Nymsa gold=127
+tick=3110 shard=2 seq=204 HANDOFF player=Ethielra from_shard=10 snapshot_tick=3102 gold=146
+tick=3137 shard=2 seq=205 KILL player=Nymsa target=giant_spider gold=30
+tick=3198 shard=2 seq=206 CRAFT player=Isenel item=oak_bow cost=79
+tick=3202 shard=2 seq=207 KILL player=Nymnelros target=giant_spider gold=2
+tick=3221 shard=2 seq=208 CHAT player=Orykagorn channel=guild msg="lol"
+tick=3226 shard=2 seq=209 LOOT player=Lubel item=leather_cap qty=1
+tick=3228 shard=2 seq=210 LOOT player=Lubel item=oak_bow qty=4
+tick=3229 shard=2 seq=211 VENDOR_BUY player=Garrowsa item=rune_shard qty=3 gold=63
+tick=3243 shard=2 seq=212 VENDOR_BUY player=Orykagorn item=bread qty=2 gold=24
+tick=3252 shard=2 seq=213 VENDOR_SELL player=Ethen item=iron_sword qty=1 gold=28
+tick=3254 shard=2 seq=214 CHAT player=Wyntic channel=party msg="anyone up for the drake raid"
+tick= shard=3 seq=1 KILL player=Nobody target=wolf gold=5
+tick=3300 shard=2 seq=215 KILL player=Ethen target=bandit gold=35
+tick=3302 shard=2 seq=216 CRAFT player=Wyntic item=bread cost=99
+tick=3305 shard=2 seq=217 VENDOR_SELL player=Nymnelros item=fishing_rod qty=2 gold=10
+tick=3305 shard=2 seq=218 TRADE id=595 from=Wyntic to=Lubel gold=232
+tick=3316 shard=2 seq=219 KILL player=Orykagorn target=drake gold=5
+tick=3320 shard=2 seq=220 HANDOFF player=Vexmira from_shard=6 snapshot_tick=3304 gold=2818
+tick=3325 shard=2 seq=221 CHAT player=Kaiel channel=party msg="who keeps camping the spider boss"
+tick=3325 shard=2 seq=222 CHAT player=Vexmira channel=trade msg="who keeps camping the spider boss"
+tick=3331 shard=2 seq=223 LOGIN player=Zandor gold=1037
+tick=3332 shard=2 seq=224 CHAT player=Vexmira channel=trade msg="anyone up for the drake raid"
+tick=3335 shard=2 seq=225 KILL player=Calielros target=skeleton gold=24
+tick=3335 shard=2 seq=226 VENDOR_BUY player=Wyntic item=iron_sword qty=1 gold=35
+tick=3339 shard=2 seq=227 KILL player=Vexmira target=skeleton gold=15
+tick=3341 shard=2 seq=228 CHAT player=Zandor channel=guild msg="who keeps camping the spider boss"
+tick=3345 shard=2 seq=229 VENDOR_BUY player=Sabvash item=mana_potion qty=3 gold=33
+tick=3346 shard=2 seq=230 CHAT player=Vexmira channel=trade msg="wtb moonpetal"
+tick=3347 shard=2 seq=231 KILL player=Sabvash target=giant_spider gold=17
+tick=3353 shard=2 seq=232 KILL player=Vexmira target=bandit gold=21
+tick=3356 shard=2 seq=233 HANDOFF player=Daskward from_shard=6 snapshot_tick=3346 gold=573
+tick=3360 shard=2 seq=234 KILL player=Vexmira target=drake gold=29
+tick=3360 shard=2 seq=235 KILL player=Daskward target=bandit gold=39
+tick=3362 shard=2 seq=236 VENDOR_BUY player=Wyntic item=dragon_scale qty=1 gold=36
+tick=3363 shard=2 seq=237 VENDOR_SELL player=Sabvash item=oak_bow qty=5 gold=120
+tick=3367 shard=2 seq=238 KILL player=Vexmira target=wolf gold=30
+tick=3367 shard=2 seq=239 LOOT player=Daskward item=wolf_pelt qty=5
+tick=3390 shard=2 seq=240 CHAT player=Wyntic channel=guild msg="lag on this shard again?"
+tick=3395 shard=2 seq=241 CHAT player=Kaiel channel=trade msg="gg everyone"
+tick=3396 shard=2 seq=242 LOOT player=Wyntic item=healing_potion qty=1
+tick=3399 shard=2 seq=243 TRADE id=611 from=Vexmira to=Daskward gold=1165
+tick=3421 shard=2 seq=244 CHAT player=Wyntic channel=party msg="wts iron sword cheap"
+tick=3435 shard=2 seq=245 LOOT player=Ethielra item=silver_ore qty=3
+tick=3470 shard=2 seq=246 CHAT player=Nymsa channel=guild msg="lol"
+tick=3482 shard=2 seq=247 LOGOUT player=Wyntic
+tick=3488 shard=2 seq=248 VENDOR_BUY player=Isenel item=iron_sword qty=2 gold=14
+tick=3490 shard=2 seq=249 CHAT player=Zandor channel=trade msg="gg everyone"
+tick=3496 shard=2 seq=250 LOGIN player=Iseiel gold=558
+tick=3510 shard=2 seq=251 VENDOR_BUY player=Garrowsa item=leather_cap qty=3 gold=141
+tick=3550 shard=2 seq=252 VENDOR_BUY player=Zandor item=bread qty=2 gold=64
+tick=3551 shard=2 seq=253 CHAT player=Kaiel channel=trade msg="selling dragon scale pst"
+tick=3555 shard=2 seq=254 CHAT player=Calielros channel=guild msg="lfg dunmere keep"
+tick=3583 shard=2 seq=255 VENDOR_SELL player=Ethielra item=iron_ore qty=5 gold=150
+tick=3588 shard=2 seq=256 KILL player=Nymnelros target=bandit gold=28
+tick=3588 shard=2 seq=257 KILL player=Nymnelros target=goblin gold=18
+tick=3588 shard=2 seq=258 VENDOR_SELL player=Calielros item=dragon_scale qty=3 gold=63
+tick=3595 shard=2 seq=259 VENDOR_BUY player=Zandor item=oak_bow qty=1 gold=38
+tick=3608 shard=2 seq=260 LOOT player=Sabvash item=wolf_pelt qty=4
+tick=3626 shard=2 seq=261 CHAT player=Orykagorn channel=guild msg="brb"
+tick=3628 shard=2 seq=262 KILL player=Orykagorn target=wolf gold=16
+tick=3672 shard=2 seq=263 ZONE player=Nymnelros from=jade_coast to=ironreach
+tick=3717 shard=2 seq=264 KILL player=Lubel target=bandit gold=33
+tick=3753 shard=2 seq=265 VENDOR_BUY player=Kaiel item=oak_bow qty=1 gold=7
+tick=3754 shard=2 seq=266 VENDOR_BUY player=Orytic item=iron_ore qty=1 gold=34
+tick=3768 shard=2 seq=267 LOOT player=Ethen item=mana_potion qty=1
+tick=3778 shard=2 seq=268 CHAT player=Kaiel channel=trade msg="lfg dunmere keep"
+tick=3831 shard=2 seq=269 VENDOR_SELL player=Orytic item=iron_ore qty=1 gold=21
+tick=3851 shard=2 seq=270 VENDOR_BUY player=Garrowsa item=silver_ore qty=3 gold=69
+tick=3866 shard=2 seq=271 TRADE id=730 from=Nymnelros to=Iseiel gold=147
+tick=3909 shard=2 seq=272 HANDOFF player=Iseen from_shard=8 snapshot_tick=3879 gold=437
+tick=3909 shard=2 seq=273 CHAT player=Isenel channel=trade msg="wtb moonpetal"
+tick=3918 shard=2 seq=274 KILL player=Orytic target=giant_spider gold=32
+tick=3918 shard=2 seq=275 KILL player=Lubel target=goblin gold=14
+tick=3921 shard=2 seq=276 LOOT player=Nymnelros item=mana_potion qty=1
+tick=3939 shard=2 seq=277 CRAFT player=Lubel item=rune_shard cost=109
+tick=3965 shard=2 seq=278 ZONE player=Sabvash from=ashen_vale to=ironreach
+tick=3967 shard=2 seq=279 LOOT player=Kaiel item=bread qty=1
+tick=3984 shard=2 seq=280 CHAT player=Isenel channel=world msg="lag on this shard again?"
+tick=3997 shard=2 seq=281 LOGOUT player=Nymnelros
+tick=4024 shard=2 seq=282 LOOT player=Orykagorn item=leather_cap qty=4
+tick=4026 shard=2 seq=283 LOGOUT player=Orykagorn
+tick=4065 shard=2 seq=284 KILL player=Nymsa target=wolf gold=34
+tick=4068 shard=2 seq=285 KILL player=Garrowsa target=goblin gold=15
+tick=4070 shard=2 seq=286 LOOT player=Isenel item=silver_ore qty=3
+tick=4070 shard=2 seq=287 KILL player=Nymsa target=drake gold=23
+tick=4100 shard=2 seq=288 KILL player=Lubel target=giant_spider gold=36
+tick=4118 shard=2 seq=289 CHAT player=Garrowsa channel=world msg="lol"
+tick=4125 shard=2 seq=290 CHAT player=Iseen channel=guild msg="wts iron sword cheap"
+tick=4133 shard=2 seq=291 LOGIN player=Wyntic gold=274
+tick=4160 shard=2 seq=292 ZONE player=Isenel from=gloomwood to=crow_hollow
+tick=4168 shard=2 seq=293 LOGOUT player=Orytic
+tick=4177 shard=2 seq=294 TRADE id=761 from=Wyntic to=Iseen gold=149
+tick=4179 shard=2 seq=295 KILL player=Wyntic target=skeleton gold=22
+tick=4195 shard=2 seq=296 KILL player=Iseiel target=ice_wraith gold=14
+tick=4215 shard=2 seq=297 VENDOR_BUY player=Iseiel item=iron_ore qty=3 gold=30
+tick=4226 shard=2 seq=298 LOGOUT player=Iseen
+tick=4227 shard=2 seq=299 CRAFT player=Sabvash item=iron_sword cost=64
+tick=4255 shard=2 seq=300 HANDOFF player=Zanros from_shard=9 snapshot_tick=4234 gold=994
+tick=4282 shard=2 seq=301 LOOT player=Nymsa item=rune_shard qty=5
+tick=4318 shard=2 seq=302 VENDOR_SELL player=Calielros item=leather_cap qty=5 gold=195
+tick=4320 shard=2 seq=303 VENDOR_BUY player=Calielros item=torch qty=3 gold=141
+tick=4327 shard=2 seq=304 HANDOFF player=Torthas from_shard=0 snapshot_tick=4297 gold=431
+tick=4330 shard=2 seq=305 KILL player=Nymsa target=ice_wraith gold=22
+tick=4401 shard=2 seq=306 KILL player=Zanros target=bandit gold=32
+tick=4442 shard=2 seq=307 CHAT player=Kaiel channel=guild msg="brb"
+tick=4446 shard=2 seq=308 KILL player=Torthas target=goblin gold=30
+tick=4449 shard=2 seq=309 KILL player=Isenel target=skeleton gold=36
+tick=4511 shard=2 seq=310 HANDOFF player=Drolith from_shard=1 snapshot_tick=4489 gold=131
+tick=4512 shard=2 seq=311 CRAFT player=Kaiel item=iron_ore cost=91
+tick=4521 shard=2 seq=312 ZONE player=Wyntic from=ashen_vale to=emberfall
+tick=4523 shard=2 seq=313 LOOT player=Wyntic item=ancient_coin qty=4
+tick=4617 shard=2 seq=314 ZONE player=Lubel from=ironreach to=gloomwood
+tick=4619 shard=2 seq=315 LOGIN player=Iseen gold=586
+tick=4620 shard=2 seq=316 VENDOR_BUY player=Kaiel item=fishing_rod qty=1 gold=14
+tick=4658 shard=2 seq=317 CRAFT player=Kaiel item=mana_potion cost=58
+tick=4663 shard=2 seq=318 CHAT player=Calielros channel=world msg="guild meeting at highspire tonight"
+tick=4675 shard=2 seq=319 LOGIN player=Nymnelros gold=20
+tick=4689 shard=2 seq=320 VENDOR_SELL player=Iseen item=fishing_rod qty=4 gold=28
+tick=4690 shard=2 seq=321 LOOT player=Garrowsa item=mana_potion qty=2
+tick=4706 shard=2 seq=322 KILL player=Drolith target=giant_spider gold=16
+tick=4727 shard=2 seq=323 CHAT player=Iseiel channel=party msg="lol"
+tick=4730 shard=2 seq=324 LOOT player=Iseiel item=rune_shard qty=3
+tick=4737 shard=2 seq=325 HANDOFF player=Velros from_shard=8 snapshot_tick=4712 gold=1409
+tick=4745 shard=2 seq=326 TRADE id=828 from=Wyntic to=Velros gold=102
+tick=4755 shard=2 seq=327 HANDOFF player=Briiel from_shard=5 snapshot_tick=4749 gold=499
+tick=4758 shard=2 seq=328 VENDOR_SELL player=Nymnelros item=healing_potion qty=1 gold=35
+tick=4770 shard=2 seq=329 KILL player=Iseen target=ice_wraith gold=15
+tick=4772 shard=2 seq=330 TRADE id=831 from=Briiel to=Drolith gold=198
+tick=4814 shard=2 seq=331 HANDOFF player=Sabka from_shard=7 snapshot_tick=4798 gold=0
+tick=4820 shard=2 seq=332 LOOT player=Drolith item=healing_potion qty=2
+tick=4827 shard=2 seq=333 LOGIN player=Orykagorn gold=6023
+tick=4853 shard=2 seq=334 TRADE id=838 from=Drolith to=Sabvash gold=15
+tick=4857 shard=2 seq=335 KILL player=Sabvash target=wolf gold=27
+tick=4867 shard=2 seq=336 LOOT player=Wyntic item=mana_potion qty=2
+tick=4883 shard=2 seq=337 VENDOR_BUY player=Torthas item=wolf_pelt qty=1 gold=29
+tick=4894 shard=2 seq=338 CHAT player=Iseen channel=trade msg="anyone up for the drake raid"
+tick=4904 shard=2 seq=339 LOOT player=Calielros item=iron_sword qty=2
+tick=4915 shard=2 seq=340 LOOT player=Sabka item=oak_bow qty=3
+tick=4928 shard=2 seq=341 KILL player=Sabvash target=ice_wraith gold=40
+tick=4930 shard=2 seq=342 LOGIN player=Orytic gold=203
+tick=4933 shard=2 seq=343 CRAFT player=Garrowsa item=moonpetal cost=23
+tick=4935 shard=2 seq=344 KILL player=Nymnelros target=wolf gold=8
+tick=4941 shard=2 seq=345 CHAT player=Zanros channel=guild msg="lfg dunmere keep"
+tick=4955 shard=2 seq=346 VENDOR_SELL player=Velros item=oak_bow qty=6 gold=162
+tick=4986 shard=2 seq=347 LOGOUT player=Torthas
+tick=4992 shard=2 seq=348 LOOT player=Garrowsa item=mana_potion qty=5
+tick=4998 shard=2 seq=349 LOOT player=Zanros item=iron_ore qty=1
+tick=5000 shard=2 seq=350 KILL player=Zanros target=wolf gold=20
+tick=5028 shard=2 seq=351 CRAFT player=Velros item=bread cost=30
+tick=5036 shard=2 seq=352 KILL player=Nymnelros target=drake gold=26
+tick=5037 shard=2 seq=353 KILL player=Velros target=bandit gold=35
+tick=5048 shard=2 seq=354 LOOT player=Wyntic item=rune_shard qty=4
+tick=5050 shard=2 seq=355 CHAT player=Briiel channel=guild msg="wtb moonpetal"
+tick=5050 shard=2 seq=356 KILL player=Lubel target=skeleton gold=6
+tick=5075 shard=2 seq=357 LOGOUT player=Orykagorn
+tick=5084 shard=2 seq=358 CHAT player=Calielros channel=party msg="cheap gold dm me"
+tick=5106 shard=2 seq=359 CRAFT player=Iseiel item=dragon_scale cost=101
+tick=5114 shard=2 seq=360 LOOT player=Briiel item=iron_ore qty=2
+tick=5115 shard=2 seq=361 KILL player=Briiel target=skeleton gold=12
+tick=5117 shard=2 seq=362 VENDOR_BUY player=Drolith item=mana_potion qty=2 gold=40
+tick=5147 shard=2 seq=363 KILL player=Velros target=skeleton gold=16
+tick=5164 shard=2 seq=364 TRADE id=872 from=Nymnelros to=Velros gold=26
+tick=5169 shard=2 seq=365 LOOT player=Garrowsa item=oak_bow qty=4
+tick=5180 shard=2 seq=366 LOGOUT player=Sabvash
+tick=5225 shard=2 seq=367 LOOT player=Iseiel item=moonpetal qty=2
+tick=5229 shard=2 seq=368 TRADE id=883 from=Orytic to=Sabka gold=12
+tick=5236 shard=2 seq=369 CHAT player=Garrowsa channel=guild msg="lag on this shard again?"
+tick=5239 shard=2 seq=370 LOGOUT player=Velros
+tick=5258 shard=2 seq=371 HANDOFF player=Morgorn from_shard=4 snapshot_tick=5243 gold=999
+tick=5267 shard=2 seq=372 KILL player=Sabka target=skeleton gold=38
+tick=5313 shard=2 seq=373 CHAT player=Sabka channel=trade msg="who keeps camping the spider boss"
+tick=5314 shard=2 seq=374 LOOT player=Morgorn item=bread qty=1
+tick=5322 shard=2 seq=375 LOGIN player=Velros gold=1720
+tick=5324 shard=2 seq=376 VENDOR_SELL player=Briiel item=torch qty=2 gold=68
+tick=5350 shard=2 seq=377 VENDOR_SELL player=Nymnelros item=rune_shard qty=5 gold=135
+tick=5353 shard=2 seq=378 CHAT player=Iseiel channel=party msg="wtb moonpetal"
+tick=5372 shard=2 seq=379 ZONE player=Morgorn from=brightwater to=highspire
+tick=5379 shard=2 seq=380 LOOT player=Nymnelros item=silver_ore qty=3
+tick=5397 shard=2 seq=381 CRAFT player=Lubel item=iron_ore cost=21
+tick=5409 shard=2 seq=382 VENDOR_SELL player=Lubel item=wolf_pelt qty=1 gold=29
+tick=5431 shard=2 seq=383 VENDOR_SELL player=Calielros item=wolf_pelt qty=6 gold=18
+tick=5454 shard=2 seq=384 CHAT player=Wyntic channel=party msg="guild meeting at highspire tonight"
+tick=5466 shard=2 seq=385 CRAFT player=Calielros item=iron_sword cost=38
+tick=5477 shard=2 seq=386 CHAT player=Morgorn channel=world msg="wtb moonpetal"
+tick=5490 shard=2 seq=387 CRAFT player=Lubel item=fishing_rod cost=52
+tick=5506 shard=2 seq=388 HANDOFF player=Drosa from_shard=4 snapshot_tick=5485 gold=813
+tick=5506 shard=2 seq=389 VENDOR_SELL player=Wyntic item=wolf_pelt qty=2 gold=60
+tick=5508 shard=2 seq=390 KILL player=Drolith target=giant_spider gold=14
+tick=5525 shard=2 seq=391 CRAFT player=Morgorn item=bread cost=32
+tick=5537 shard=2 seq=392 CHAT player=Zanros channel=world msg="wts iron sword cheap"
+tick=5547 shard=2 seq=393 LOGIN player=Orykagorn gold=6023
+tick=5552 shard=2 seq=394 KILL player=Garrowsa target=drake gold=42
+tick=5585 shard=2 seq=395 LOOT player=Iseiel item=iron_sword qty=3
+tick=5625 shard=2 seq=396 LOOT player=Wyntic item=mana_potion qty=1
+tick=5655 shard=2 seq=397 KILL player=Zanros target=giant_spider gold=34
+tick=5655 shard=2 seq=398 LOOT player=Garrowsa item=rune_shard qty=3
+tick=5677 shard=2 seq=399 LOOT player=Wyntic item=bread qty=3
+tick=5689 shard=2 seq=400 ZONE player=Drolith from=brightwater to=emberfall
+tick=5692 shard=2 seq=401 LOOT player=Garrowsa item=healing_potion qty=3
+tick=5698 shard=2 seq=402 KILL player=Briiel target=giant_spider gold=2
+tick=5706 shard=2 seq=403 LOOT player=Calielros item=leather_cap qty=2
+tick=5707 shard=2 seq=404 LOOT player=Nymnelros item=leather_cap qty=2
+tick=5740 shard=2 seq=405 LOOT player=Lubel item=torch qty=2
+tick=5755 shard=2 seq=406 VENDOR_BUY player=Orykagorn item=dragon_scale qty=1 gold=55
+tick=5789 shard=2 seq=407 KILL player=Zanros target=wolf gold=14
+tick=5798 shard=2 seq=408 CHAT player=Orykagorn channel=guild msg="wts iron sword cheap"
+tick=5801 shard=2 seq=409 HANDOFF player=Velra from_shard=6 snapshot_tick=5780 gold=307
+tick=5810 shard=2 seq=410 VENDOR_SELL player=Sabka item=leather_cap qty=3 gold=48
+tick=5833 shard=2 seq=411 LOGIN player=Sabvash gold=828
+tick=5844 shard=2 seq=412 VENDOR_SELL player=Nymnelros item=ancient_coin qty=1 gold=17
+tick=5851 shard=2 seq=413 CHAT player=Drolith channel=party msg="where do i turn in the rune quest"
+tick=5857 shard=2 seq=414 VENDOR_SELL player=Velra item=leather_cap qty=6 gold=174
+tick=5861 shard=2 seq=415 CHAT player=Morgorn channel=world msg="who keeps camping the spider boss"
+tick=5863 shard=2 seq=416 LOGOUT player=Nymnelros
+tick=5866 shard=2 seq=417 CHAT player=Lubel channel=guild msg="lol"
+tick=5869 shard=2 seq=418 VENDOR_SELL player=Morgorn item=mana_potion qty=6 gold=108
+tick=5890 shard=2 seq=419 KILL player=Drolith target=drake gold=6
+tick=5905 shard=2 seq=420 VENDOR_BUY player=Velros item=rune_shard qty=2 gold=40
+tick=5912 shard=2 seq=421 TRADE id=953 from=Morgorn to=Zanros gold=292
+tick=5921 shard=2 seq=422 LOOT player=Lubel item=leather_cap qty=2
+tick=5930 shard=2 seq=423 LOOT player=Zanros item=iron_sword qty=4
+tick=5947 shard=2 seq=424 VENDOR_SELL player=Briiel item=torch qty=4 gold=144
+tick=5963 shard=2 seq=425 KILL player=Briiel target=ice_wraith gold=45
+tick=5964 shard=2 seq=426 ZONE player=Sabka from=ashen_vale to=emberfall
+tick=5975 shard=2 seq=427 CRAFT player=Morgorn item=torch cost=52
+tick=5985 shard=2 seq=428 CHAT player=Briiel channel=guild msg="anyone up for the drake raid"
+tick=6009 shard=2 seq=429 VENDOR_SELL player=Drosa item=healing_potion qty=6 gold=18
+tick=6012 shard=2 seq=430 VENDOR_BUY player=Garrowsa item=mana_potion qty=1 gold=45
+tick=6036 shard=2 seq=431 VENDOR_BUY player=Briiel item=iron_sword qty=3 gold=33
+tick=6045 shard=2 seq=432 LOGOUT player=Velra
+tick=6051 shard=2 seq=433 LOGIN player=Torthas gold=432
+tick=6077 shard=2 seq=434 ZONE player=Lubel from=gloomwood to=dunmere_keep
+tick=6090 shard=2 seq=435 CRAFT player=Orykagorn item=oak_bow cost=112
+tick=6107 shard=2 seq=436 TRADE id=980 from=Orytic to=Velros gold=130
+tick=6132 shard=2 seq=437 TRADE id=985 from=Torthas to=Briiel gold=143
+tick=6146 shard=2 seq=438 ZONE player=Velros from=ironreach to=ashen_vale
+tick=6150 shard=2 seq=439 ZONE player=Drosa from=dunmere_keep to=ironreach
+tick=6160 shard=2 seq=440 CHAT player=Drosa channel=guild msg="wtb moonpetal"
+tick=6163 shard=2 seq=441 LOOT player=Iseiel item=silver_ore qty=5
+tick=6164 shard=2 seq=442 CHAT player=Sabka channel=party msg="selling dragon scale pst"
+tick=6213 shard=2 seq=443 KILL player=Sabvash target=skeleton gold=45
+tick=6258 shard=2 seq=444 KILL player=Torthas target=giant_spider gold=18
+tick=6316 shard=2 seq=445 LOOT player=Drosa item=iron_ore qty=5
+tick=6328 shard=2 seq=446 CHAT player=Calielros channel=trade msg="gg everyone"
+tick=6337 shard=2 seq=447 TRADE id=1002 from=Lubel to=Sabvash gold=259
+tick=6348 shard=2 seq=448 HANDOFF player=Thaneldor from_shard=9 snapshot_tick=6321 gold=177
+tick=6359 shard=2 seq=449 TRADE id=1004 from=Calielros to=Sabvash gold=42
+tick=6362 shard=2 seq=450 VENDOR_BUY player=Iseiel item=mana_potion qty=1 gold=33
+tick=6372 shard=2 seq=451 TRADE id=1005 from=Thaneldor to=Orytic gold=18
+tick=6401 shard=2 seq=452 KILL player=Orytic target=wolf gold=42
+tick=6419 shard=2 seq=453 LOOT player=Torthas item=healing_potion qty=2
+tick=6442 shard=2 seq=454 VENDOR_SELL player=Morgorn item=fishing_rod qty=6 gold=36
+tick=6449 shard=2 seq=455 ZONE player=Orytic from=jade_coast to=highspire
+tick=6464 shard=2 seq=456 LOGIN player=Nymnelros gold=215
+tick=6495 shard=2 seq=457 KILL player=Nymnelros target=goblin gold=42
+tick=6501 shard=2 seq=458 VENDOR_SELL player=Iseiel item=iron_sword qty=1 gold=14
+tick=6502 shard=2 seq=459 ZONE player=Drolith from=emberfall to=dunmere_keep
+tick=6503 shard=2 seq=460 KILL player=Wyntic target=bandit gold=16
+tick=6523 shard=2 seq=461 LOOT player=Sabvash item=leather_cap qty=5
+tick=6527 shard=2 seq=462 CRAFT player=Lubel item=leather_cap cost=36
+tick=6551 shard=2 seq=463 CHAT player=Morgorn channel=trade msg="lag on this shard again?"
+tick=6556 shard=2 seq=464 VENDOR_BUY player=Drolith item=silver_ore qty=1 gold=51
+tick=6557 shard=2 seq=465 VENDOR_SELL player=Zanros item=iron_ore qty=4 gold=128
+tick=6559 shard=2 seq=466 VENDOR_SELL player=Orytic item=leather_cap qty=3 gold=48
+tick=6573 shard=2 seq=467 CHAT player=Sabvash channel=guild msg="guild meeting at highspire tonight"
+tick=6578 shard=2 seq=468 LOOT player=Iseiel item=silver_ore qty=5
+tick=6589 shard=2 seq=469 HANDOFF player=Velvash from_shard=6 snapshot_tick=6582 gold=42
+tick=6594 shard=2 seq=470 TRADE id=1036 from=Velros to=Velvash gold=242
+tick=6600 shard=2 seq=471 VENDOR_SELL player=Orykagorn item=wolf_pelt qty=6 gold=126
+tick=6612 shard=2 seq=472 KILL player=Briiel target=drake gold=32
+tick=6620 shard=2 seq=473 LOOT player=Sabvash item=iron_ore qty=5
+tick=6624 shard=2 seq=474 LOOT player=Iseiel item=bread qty=3
+tick=6626 shard=2 seq=475 VENDOR_BUY player=Briiel item=oak_bow qty=1 gold=43
+tick=6633 shard=2 seq=476 LOOT player=Sabka item=leather_cap qty=1
+tick=6640 shard=2 seq=477 VENDOR_BUY player=Velvash item=mana_potion qty=2 gold=104
+tick=6643 shard=2 seq=478 ZONE player=Iseiel from=gloomwood to=frostgate
+tick=6661 shard=2 seq=479 LOOT player=Sabka item=mana_potion qty=2
+tick=6662 shard=2 seq=480 HANDOFF player=Lunel from_shard=7 snapshot_tick=6655 gold=3944
+tick=6667 shard=2 seq=481 CHAT player=Briiel channel=trade msg="cheap gold dm me"
+tick=6668 shard=2 seq=482 LOOT player=Calielros item=bread qty=2
+tick=6668 shard=2 seq=483 KILL player=Sabka target=wolf gold=28
+tick=6670 shard=2 seq=484 KILL player=Lunel target=goblin gold=23
+tick=6675 shard=2 seq=485 KILL player=Wyntic target=drake gold=2
+tick=6677 shard=2 seq=486 CRAFT player=Velvash item=fishing_rod cost=81
+tick=6697 shard=2 seq=487 KILL player=Lubel target=bandit gold=36
+tick=6697 shard=2 seq=488 CHAT player=Lunel channel=party msg="who keeps camping the spider boss"
+tick=6698 shard=2 seq=489 VENDOR_SELL player=Briiel item=dragon_scale qty=3 gold=33
+tick=6699 shard=2 seq=490 VENDOR_BUY player=Torthas item=ancient_coin qty=2 gold=28
+tick=6758 shard=2 seq=491 KILL player=Sabvash target=ice_wraith gold=42
+tick=6767 shard=2 seq=492 LOOT player=Iseiel item=torch qty=2
+tick=6777 shard=2 seq=493 LOOT player=Velros item=healing_potion qty=5
+tick=6778 shard=2 seq=494 KILL player=Morgorn target=skeleton gold=34
+tick=6787 shard=2 seq=495 CHAT player=Drolith channel=trade msg="who keeps camping the spider boss"
+tick=6789 shard=2 seq=496 CRAFT player=Thaneldor item=healing_potion cost=112
+tick=6827 shard=2 seq=497 KILL player=Nymnelros target=giant_spider gold=38
+tick=6835 shard=2 seq=498 LOGOUT player=Drolith
+tick=6854 shard=2 seq=499 LOGOUT player=Velros
+tick=6856 shard=2 seq=500 VENDOR_SELL player=Iseiel item=torch qty=5 gold=90
+tick=6857 shard=2 seq=501 LOGIN player=Velra gold=481
+tick=6857 shard=2 seq=502 KILL player=Briiel target=skeleton gold=35
+tick=6878 shard=2 seq=503 CHAT player=Calielros channel=guild msg="where do i turn in the rune quest"
+tick=6889 shard=2 seq=504 VENDOR_SELL player=Calielros item=oak_bow qty=4 gold=136
+tick=6900 shard=2 seq=505 KILL player=Sabvash target=giant_spider gold=27
+tick=6902 shard=2 seq=506 LOOT player=Nymnelros item=ancient_coin qty=5
+tick=6906 shard=2 seq=507 KILL player=Velra target=skeleton gold=29
+tick=6920 shard=2 seq=508 VENDOR_BUY player=Zanros item=ancient_coin qty=3 gold=168
+tick=6936 shard=2 seq=509 LOOT player=Drosa item=torch qty=4
+tick=6936 shard=2 seq=510 CHAT player=Velra channel=world msg="guild meeting at highspire tonight"
+tick=6946 shard=2 seq=511 ZONE player=Lubel from=dunmere_keep to=brightwater
+tick=6954 shard=2 seq=512 CHAT player=Velra channel=party msg="server feels laggy during zone transfers"
+tick=6959 shard=2 seq=513 CRAFT player=Nymnelros item=fishing_rod cost=47
+tick=6964 shard=2 seq=514 KILL player=Briiel target=giant_spider gold=3
+tick=6964 shard=2 seq=515 KILL player=Morgorn target=bandit gold=7
+tick=6968 shard=2 seq=516 CHAT player=Orykagorn channel=party msg="who keeps camping the spider boss"
+tick=6970 shard=2 seq=517 ZONE player=Wyntic from=emberfall to=crow_hollow
+tick=6976 shard=2 seq=518 LOOT player=Briiel item=iron_ore qty=2
+tick=6983 shard=2 seq=519 KILL player=Sabvash target=drake gold=37
+tick=6989 shard=2 seq=520 KILL player=Orykagorn target=drake gold=44
+tick=7000 shard=2 seq=521 CHAT player=Torthas channel=world msg="anyone up for the drake raid"
+tick=7010 shard=2 seq=522 CRAFT player=Velra item=dragon_scale cost=99
+tick=7032 shard=2 seq=523 ZONE player=Nymnelros from=ironreach to=emberfall
+tick=7037 shard=2 seq=524 KILL player=Sabka target=goblin gold=6
+tick=7038 shard=2 seq=525 CRAFT player=Sabvash item=ancient_coin cost=109
+tick=7055 shard=2 seq=526 CHAT player=Torthas channel=guild msg="lag on this shard again?"
+tick=7062 shard=2 seq=527 CHAT player=Sabka channel=guild msg="lag on this shard again?"
+tick=7065 shard=2 seq=528 KILL player=Morgorn target=bandit gold=36
+tick=7074 shard=2 seq=529 CHAT player=Torthas channel=guild msg="server feels laggy during zone transfers"
+tick=7080 shard=2 seq=530 KILL player=Wyntic target=bandit gold=4
+tick=7085 shard=2 seq=531 VENDOR_BUY player=Wyntic item=healing_potion qty=1 gold=7
+tick=7085 shard=2 seq=532 LOGIN player=Drolith gold=259
+tick=7088 shard=2 seq=533 KILL player=Sabka target=wolf gold=43
+tick=7090 shard=2 seq=534 CHAT player=Velra channel=guild msg="wtb moonpetal"
+tick=7092 shard=2 seq=535 KILL player=Calielros target=giant_spider gold=44
+tick=7094 shard=2 seq=536 LOGIN player=Velros gold=1568
+tick=7095 shard=2 seq=537 CHAT player=Lubel channel=trade msg="wts iron sword cheap"
+tick=7096 shard=2 seq=538 LOOT player=Drosa item=wolf_pelt qty=5
+tick=7127 shard=2 seq=539 TRADE id=1078 from=Sabka to=Velra gold=124
+tick=7132 shard=2 seq=540 VENDOR_BUY player=Orykagorn item=wolf_pelt qty=1 gold=38
+tick=7132 shard=2 seq=541 TRADE id=1080 from=Torthas to=Morgorn gold=257
+tick=7147 shard=2 seq=542 TRADE id=1083 from=Wyntic to=Drosa gold=67
+tick=7149 shard=2 seq=543 KILL player=Nymnelros target=goblin gold=30
+tick=7159 shard=2 seq=544 KILL player=Orykagorn target=wolf gold=26
+tick=7165 shard=2 seq=545 VENDOR_BUY player=Lunel item=rune_shard qty=1 gold=41
+tick=7167 shard=2 seq=546 KILL player=Iseiel target=goblin gold=45
+tick=7174 shard=2 seq=547 KILL player=Orytic target=drake gold=40
+tick=7176 shard=2 seq=548 KILL player=Wyntic target=wolf gold=23
+tick=7185 shard=2 seq=549 CRAFT player=Morgorn item=bread cost=91
+tick=7193 shard=2 seq=550 KILL player=Lunel target=bandit gold=21
+tick=7202 shard=2 seq=551 LOOT player=Drolith item=oak_bow qty=2
+tick=7206 shard=2 seq=552 KILL player=Lunel target=ice_wraith gold=26
+tick=7215 shard=2 seq=553 KILL player=Sabka target=ice_wraith gold=44
+tick=7219 shard=2 seq=554 LOOT player=Nymnelros item=torch qty=3
+tick=7226 shard=2 seq=555 TRADE id=1086 from=Velra to=Lunel gold=90
+tick=7240 shard=2 seq=556 LOGOUT player=Velros
+tick=7244 shard=2 seq=557 CRAFT player=Lunel item=rune_shard cost=43
+tick=7258 shard=2 seq=558 CRAFT player=Briiel item=oak_bow cost=120
+tick=7260 shard=2 seq=559 TRADE id=1089 from=Drosa to=Lunel gold=130
+tick=7262 shard=2 seq=560 ZONE player=Sabvash from=ironreach to=brightwater
+tick=7266 shard=2 seq=561 KILL player=Velvash target=giant_spider gold=22
+tick=7281 shard=2 seq=562 TRADE id=1091 from=Nymnelros to=Velvash gold=16
+tick=7328 shard=2 seq=563 CRAFT player=Velvash item=fishing_rod cost=12
+tick=7344 shard=2 seq=564 KILL player=Wyntic target=ice_wraith gold=43
+tick=7376 shard=2 seq=565 TRADE id=1105 from=Thaneldor to=Orytic gold=31
+tick=7378 shard=2 seq=566 LOOT player=Sabvash item=torch qty=1
+tick=7382 shard=2 seq=567 VENDOR_BUY player=Velvash item=oak_bow qty=2 gold=78
+tick=7382 shard=2 seq=568 KILL player=Zanros target=ice_wraith gold=1
+tick=7390 shard=2 seq=569 VENDOR_BUY player=Velra item=iron_ore qty=2 gold=20
+tick=7403 shard=2 seq=570 KILL player=Sabka target=bandit gold=20
+tick=7404 shard=2 seq=571 CRAFT player=Briiel item=rune_shard cost=55
+tick=7420 shard=2 seq=572 CHAT player=Velvash channel=guild msg="cheap gold dm me"
+tick=7426 shard=2 seq=573 ZONE player=Calielros from=brightwater to=frostgate
+tick=7428 shard=2 seq=574 KILL player=Orykagorn target=goblin gold=27
+tick=7433 shard=2 seq=575 TRADE id=1114 from=Calielros to=Drolith gold=61
+tick=7434 shard=2 seq=576 LOOT player=Orykagorn item=leather_cap qty=2
+tick=7434 shard=2 seq=577 CRAFT player=Sabvash item=leather_cap cost=45
+tick=7435 shard=2 seq=578 LOOT player=Torthas item=torch qty=4
+tick=7444 shard=2 seq=579 VENDOR_BUY player=Morgorn item=leather_cap qty=2 gold=70
+tick=7451 shard=2 seq=580 TRADE id=1116 from=Wyntic to=Velra gold=52
+tick=7455 shard=2 seq=581 LOOT player=Zanros item=ancient_coin qty=5
+tick=7463 shard=2 seq=582 KILL player=Briiel target=wolf gold=44
+tick=7482 shard=2 seq=583 KILL player=Sabka target=giant_spider gold=27
+tick=7484 shard=2 seq=584 VENDOR_SELL player=Thaneldor item=iron_sword qty=1 gold=31
+tick=7513 shard=2 seq=585 CHAT player=Nymnelros channel=party msg="brb"
+tick=7520 shard=2 seq=586 VENDOR_SELL player=Velra item=leather_cap qty=4 gold=120
+tick=7530 shard=2 seq=587 LOOT player=Drosa item=bread qty=2
+tick=7543 shard=2 seq=588 LOOT player=Torthas item=oak_bow qty=2
+tick=7553 shard=2 seq=589 HANDOFF player=Wynbellith from_shard=11 snapshot_tick=7532 gold=1001
+tick=7573 shard=2 seq=590 CHAT player=Velvash channel=world msg="lol"
+tick=7573 shard=2 seq=591 ZONE player=Thaneldor from=ashen_vale to=ironreach
+tick=7577 shard=2 seq=592 LOGOUT player=Morgorn
+tick=7581 shard=2 seq=593 KILL player=Calielros target=giant_spider gold=16
+tick=7588 shard=2 seq=594 LOOT player=Drolith item=oak_bow qty=5
+tick=7590 shard=2 seq=595 KILL player=Wyntic target=goblin gold=7
+tick=7602 shard=2 seq=596 KILL player=Thaneldor target=drake gold=28
+tick=7626 shard=2 seq=597 KILL player=Orytic target=ice_wraith gold=33
+tick=7635 shard=2 seq=598 CHAT player=Lunel channel=trade msg="selling dragon scale pst"
+tick=7636 shard=2 seq=599 CHAT player=Orytic channel=trade msg="lol"
+tick=7639 shard=2 seq=600 CHAT player=Briiel channel=trade msg="wts iron sword cheap"
+tick=7641 shard=2 seq=601 CHAT player=Thaneldor channel=world msg="cheap gold dm me"
+tick=7651 shard=2 seq=602 KILL player=Wynbellith target=goblin gold=15
+tick=7656 shard=2 seq=603 TRADE id=1144 from=Lubel to=Wynbellith gold=143
+tick=7657 shard=2 seq=604 KILL player=Orytic target=skeleton gold=32
+tick=7682 shard=2 seq=605 LOOT player=Orytic item=leather_cap qty=5
+tick=7701 shard=2 seq=606 VENDOR_SELL player=Orykagorn item=iron_sword qty=4 gold=84
+tick=7701 shard=2 seq=607 CHAT player=Velra channel=guild msg="lag on this shard again?"
+tick=7717 shard=2 seq=608 LOGIN player=Velros gold=1568
+tick=7724 shard=2 seq=609 VENDOR_SELL player=Thaneldor item=dragon_scale qty=6 gold=66
+tick=7724 shard=2 seq=0
+tick=7738 shard=2 seq=610 VENDOR_BUY player=Drolith item=silver_ore qty=3 gold=165
+tick=7739 shard=2 seq=611 CHAT player=Lubel channel=party msg="who keeps camping the spider boss"
+tick=7749 shard=2 seq=612 LOOT player=Orykagorn item=leather_cap qty=1
+tick=7757 shard=2 seq=613 KILL player=Nymnelros target=skeleton gold=41
+tick=7757 shard=2 seq=614 ZONE player=Zanros from=emberfall to=crow_hollow
+tick=7786 shard=2 seq=615 KILL player=Velvash target=ice_wraith gold=16
+tick=7790 shard=2 seq=616 VENDOR_SELL player=Thaneldor item=oak_bow qty=5 gold=185
+tick=7796 shard=2 seq=617 KILL player=Lunel target=ice_wraith gold=5
+tick=7800 shard=2 seq=618 VENDOR_SELL player=Calielros item=fishing_rod qty=3 gold=9
+tick=7803 shard=2 seq=619 LOOT player=Drolith item=silver_ore qty=2
+tick=7815 shard=2 seq=620 ZONE player=Drosa from=ironreach to=jade_coast
+tick=7819 shard=2 seq=621 CHAT player=Sabvash channel=party msg="guild meeting at highspire tonight"
+tick=7824 shard=2 seq=622 ZONE player=Briiel from=jade_coast to=ashen_vale
+tick=7841 shard=2 seq=623 KILL player=Velros target=giant_spider gold=15
+tick=7850 shard=2 seq=624 KILL player=Velra target=goblin gold=10
+tick=7854 shard=2 seq=625 KILL player=Velra target=ice_wraith gold=13
+tick=7860 shard=2 seq=626 LOOT player=Sabvash item=healing_potion qty=2
+tick=7866 shard=2 seq=627 TRADE id=1162 from=Zanros to=Briiel gold=264
+tick=7889 shard=2 seq=628 VENDOR_SELL player=Velvash item=iron_ore qty=1 gold=24
+tick=7890 shard=2 seq=629 CHAT player=Lunel channel=world msg="lol"
+tick=7899 shard=2 seq=630 TRADE id=1168 from=Orykagorn to=Wynbellith gold=91
+tick=7906 shard=2 seq=631 VENDOR_SELL player=Thaneldor item=dragon_scale qty=6 gold=84
+tick=7930 shard=2 seq=632 CRAFT player=Orykagorn item=torch cost=36
+tick=7941 shard=2 seq=633 ZONE player=Nymnelros from=emberfall to=frostgate
+tick=7945 shard=2 seq=634 CHAT player=Calielros channel=trade msg="server feels laggy during zone transfers"
+tick=7946 shard=2 seq=635 TRADE id=1176 from=Wyntic to=Calielros gold=21
+tick=7955 shard=2 seq=636 VENDOR_BUY player=Drosa item=ancient_coin qty=1 gold=58
+tick=7966 shard=2 seq=637 VENDOR_SELL player=Sabvash item=bread qty=5 gold=160
+tick=7985 shard=2 seq=638 VENDOR_SELL player=Velros item=iron_ore qty=6 gold=210
+tick=7991 shard=2 seq=639 LOOT player=Lunel item=torch qty=4
+tick=7994 shard=2 seq=640 KILL player=Calielros target=giant_spider gold=4
+tick=8015 shard=2 seq=641 CHAT player=Velra channel=world msg="wtb moonpetal"
+tick=8032 shard=2 seq=642 LOOT player=Calielros item=iron_sword qty=3
+tick=8038 shard=2 seq=643 TRADE id=1189 from=Lunel to=Calielros gold=149
+tick=8046 shard=2 seq=644 CRAFT player=Wyntic item=bread cost=27
+tick=8051 shard=2 seq=645 CHAT player=Wyntic channel=party msg="wts iron sword cheap"
+tick=8055 shard=2 seq=646 ZONE player=Briiel from=ashen_vale to=dunmere_keep
+tick=8075 shard=2 seq=647 KILL player=Velros target=wolf gold=5
+tick=8083 shard=2 seq=648 CRAFT player=Nymnelros item=silver_ore cost=119
+tick=8098 shard=2 seq=649 KILL player=Briiel target=skeleton gold=16
+tick=8101 shard=2 seq=650 KILL player=Velros target=drake gold=20
+tick=8108 shard=2 seq=651 VENDOR_BUY player=Velvash item=iron_ore qty=2 gold=74
+tick=8108 shard=2 seq=652 VENDOR_BUY player=Thaneldor item=rune_shard qty=3 gold=132
+tick=8157 shard=2 seq=653 KILL player=Briiel target=giant_spider gold=1
+tick=8159 shard=2 seq=654 TRADE id=1207 from=Torthas to=Orykagorn gold=5
+tick=8167 shard=2 seq=655 CHAT player=Orytic channel=trade msg="anyone up for the drake raid"
+tick=8175 shard=2 seq=656 LOOT player=Sabka item=bread qty=1
+tick=8190 shard=2 seq=657 KILL player=Sabvash target=ice_wraith gold=16
+tick=8191 shard=2 seq=658 KILL player=Zanros target=goblin gold=12
+
+tick=8196 shard=2 seq=659 KILL player=Torthas target=goblin gold=15
+tick=8205 shard=2 seq=660 HANDOFF player=Rhomon from_shard=6 snapshot_tick=8199 gold=171
+tick=8210 shard=2 seq=661 LOOT player=Nymnelros item=dragon_scale qty=5
+tick=8213 shard=2 seq=662 LOOT player=Thaneldor item=rune_shard qty=2
+tick=8222 shard=2 seq=663 VENDOR_SELL player=Calielros item=moonpetal qty=4 gold=156
+tick=8238 shard=2 seq=664 ZONE player=Velros from=ashen_vale to=dunmere_keep
+tick=8251 shard=2 seq=665 CHAT player=Lunel channel=trade msg="lol"
+tick=8262 shard=2 seq=666 VENDOR_BUY player=Velra item=wolf_pelt qty=3 gold=117
+tick=8302 shard=2 seq=667 KILL player=Nymnelros target=skeleton gold=11
+tick=8303 shard=2 seq=668 ZONE player=Zanros from=crow_hollow to=ironreach
+tick=8306 shard=2 seq=669 LOOT player=Wyntic item=oak_bow qty=4
+tick=8319 shard=2 seq=670 CRAFT player=Calielros item=torch cost=22
+tick=8324 shard=2 seq=671 ZONE player=Orytic from=highspire to=ashen_vale
+tick=8335 shard=2 seq=672 VENDOR_SELL player=Velvash item=torch qty=6 gold=150
+tick=8336 shard=2 seq=673 LOGOUT player=Orykagorn
+tick=8356 shard=2 seq=674 HANDOFF player=Garlith from_shard=6 snapshot_tick=8344 gold=566
+tick=8361 shard=2 seq=675 CHAT player=Garlith channel=party msg="who keeps camping the spider boss"
+tick=8370 shard=2 seq=676 KILL player=Sabka target=ice_wraith gold=30
+tick=8385 shard=2 seq=677 TRADE id=1227 from=Sabka to=Velros gold=147
+tick=8400 shard=2 seq=678 KILL player=Briiel target=drake gold=40
+tick=8409 shard=2 seq=679 KILL player=Garlith target=bandit gold=27
+tick=8417 shard=2 seq=680 ZONE player=Velros from=dunmere_keep to=gloomwood
+tick=8425 shard=2 seq=681 LOGOUT player=Lunel
+tick=8428 shard=2 seq=682 TRADE id=1235 from=Sabvash to=Garlith gold=52
+tick=8439 shard=2 seq=683 TRADE id=1237 from=Rhomon to=Torthas gold=30
+tick=8441 shard=2 seq=684 KILL player=Torthas target=skeleton gold=28
+tick=8455 shard=2 seq=685 CRAFT player=Drosa item=leather_cap cost=62
+tick=8472 shard=2 seq=686 TRADE id=1244 from=Drosa to=Velra gold=226
+tick=8473 shard=2 seq=687 VENDOR_BUY player=Orytic item=iron_sword qty=2 gold=32
+tick=8488 shard=2 seq=688 KILL player=Iseiel target=bandit gold=8
+tick=8504 shard=2 seq=689 TRADE id=1250 from=Nymnelros to=Wyntic gold=118
+tick=8506 shard=2 seq=690 TRADE id=1251 from=Garlith to=Wyntic gold=88
+tick=8517 shard=2 seq=691 KILL player=Velra target=bandit gold=42
+tick=8520 shard=2 seq=692 LOOT player=Nymnelros item=iron_ore qty=1
+tick=8523 shard=2 seq=693 VENDOR_BUY player=Velra item=dragon_scale qty=3 gold=150
+tick=8536 shard=2 seq=694 TRADE id=1256 from=Wyntic to=Orytic gold=110
+tick=8539 shard=2 seq=695 TRADE id=1257 from=Thaneldor to=Zanros gold=103
+tick=8541 shard=2 seq=696 LOGOUT player=Velra
+tick=8541 shard=2 seq=697 LOGIN player=Morgorn gold=940
+tick=8551 shard=2 seq=698 CHAT player=Orytic channel=party msg="anyone up for the drake raid"
+tick=8551 shard=2 seq=699 KILL player=Drosa target=drake gold=28
+tick=8560 shard=2 seq=700 LOOT player=Iseiel item=leather_cap qty=2
+tick=8576 shard=2 seq=701 TRADE id=1260 from=Morgorn to=Rhomon gold=142
+tick=8597 shard=2 seq=702 TRADE id=1263 from=Orytic to=Calielros gold=262
+tick=8597 shard=2 seq=703 LOOT player=Orytic item=moonpetal qty=3
+tick=8621 shard=2 seq=704 KILL player=Velvash target=drake gold=12
+tick=8635 shard=2 seq=705 CHAT player=Iseiel channel=world msg="wtb moonpetal"
+tick=8636 shard=2 seq=706 HANDOFF player=Kalith from_shard=7 snapshot_tick=8606 gold=5
+tick=8636 shard=2 seq=707 ZONE player=Morgorn from=highspire to=gloomwood
+tick=8638 shard=2 seq=708 TRADE id=1270 from=Nymnelros to=Orytic gold=26
+tick=8640 shard=2 seq=709 ZONE player=Zanros from=ironreach to=jade_coast
+tick=8645 shard=2 seq=710 TRADE id=1271 from=Thaneldor to=Orytic gold=173
+tick=8648 shard=2 seq=711 VENDOR_SELL player=Velros item=iron_sword qty=2 gold=32
+tick=8659 shard=2 seq=712 KILL player=Orytic target=drake gold=28
+tick=8660 shard=2 seq=713 LOGIN player=Velra gold=621
+tick=8670 shard=2 seq=714 LOOT player=Drosa item=leather_cap qty=1
+tick=8677 shard=2 seq=715 TRADE id=1274 from=Morgorn to=Iseiel gold=173
+tick=8680 shard=2 seq=716 VENDOR_BUY player=Briiel item=oak_bow qty=3 gold=75
+tick=8722 shard=2 seq=717 LOOT player=Briiel item=silver_ore qty=4
+tick=8724 shard=2 seq=718 CHAT player=Kalith channel=world msg="brb"
+tick=8733 shard=2 seq=719 LOGOUT player=Nymnelros
+tick=8740 shard=2 seq=720 VENDOR_BUY player=Garlith item=fishing_rod qty=1 gold=30
+tick=8750 shard=2 seq=721 CHAT player=Calielros channel=world msg="server feels laggy during zone transfers"
+tick=8764 shard=2 seq=722 CHAT player=Velvash channel=guild msg="lag on this shard again?"
+tick=8769 shard=2 seq=723 LOOT player=Zanros item=leather_cap qty=3
+tick=8774 shard=2 seq=724 LOGOUT player=Briiel
+tick=8775 shard=2 seq=725 ZONE player=Drosa from=jade_coast to=ironreach
+tick=8786 shard=2 seq=726 VENDOR_SELL player=Thaneldor item=wolf_pelt qty=1 gold=23
+tick=8801 shard=2 seq=727 KILL player=Velvash target=goblin gold=45
+tick=8808 shard=2 seq=728 ZONE player=Drosa from=ironreach to=gloomwood
+tick=8809 shard=2 seq=729 KILL player=Calielros target=skeleton gold=10
+tick=8809 shard=2 seq=730 CHAT player=Rhomon channel=world msg="server feels laggy during zone transfers"
+tick=8810 shard=2 seq=731 KILL player=Calielros target=wolf gold=17
+tick=8841 shard=2 seq=732 VENDOR_BUY player=Iseiel item=wolf_pelt qty=3 gold=84
+tick=8844 shard=2 seq=733 CHAT player=Velros channel=guild msg="wtb moonpetal"
+tick=8884 shard=2 seq=734 VENDOR_SELL player=Garlith item=ancient_coin qty=5 gold=190
+tick=8898 shard=2 seq=735 KILL player=Velros target=drake gold=4
+tick=8904 shard=2 seq=736 TRADE id=1296 from=Zanros to=Morgorn gold=88
+tick=8925 shard=2 seq=737 VENDOR_SELL player=Drosa item=moonpetal qty=6 gold=114
+tick=8926 shard=2 seq=738 TRADE id=1300 from=Calielros to=Rhomon gold=217
+tick=8930 shard=2 seq=739 LOGIN player=Lunel gold=4006
+tick=8989 shard=2 seq=740 VENDOR_SELL player=Thaneldor item=iron_ore qty=2 gold=26
+tick=8998 shard=2 seq=741 KILL player=Wyntic target=drake gold=16
+tick=9022 shard=2 seq=742 VENDOR_BUY player=Lunel item=iron_ore qty=1 gold=18
+tick=9028 shard=2 seq=743 KILL player=Kalith target=drake gold=19
+tick=9030 shard=2 seq=744 LOGIN player=Briiel gold=857
+tick=9042 shard=2 seq=745 LOOT player=Lunel item=rune_shard qty=1
+tick=9043 shard=2 seq=746 KILL player=Sabka target=drake gold=13
+tick=9046 shard=2 seq=747 VENDOR_BUY player=Sabka item=bread qty=1 gold=30
+tick=9047 shard=2 seq=748 LOOT player=Sabvash item=iron_sword qty=1
+tick=9064 shard=2 seq=749 ZONE player=Lunel from=highspire to=emberfall
+tick=9070 shard=2 seq=750 HANDOFF player=Kathasgorn from_shard=11 snapshot_tick=9063 gold=74
+tick=9073 shard=2 seq=751 LOGIN player=Orykagorn gold=6003
+tick=9109 shard=2 seq=752 KILL player=Calielros target=drake gold=32
+tick=9112 shard=2 seq=753 CRAFT player=Velros item=ancient_coin cost=82
+tick=9112 shard=2 seq=754 VENDOR_SELL player=Sabvash item=moonpetal qty=5 gold=70
+tick=9125 shard=2 seq=755 LOOT player=Calielros item=bread qty=1
+tick=9129 shard=2 seq=756 TRADE id=1317 from=Drosa to=Briiel gold=89
+tick=9132 shard=2 seq=757 TRADE id=1318 from=Briiel to=Kalith gold=108
+tick=9146 shard=2 seq=758 KILL player=Morgorn target=skeleton gold=33
+tick=9153 shard=2 seq=759 VENDOR_SELL player=Briiel item=ancient_coin qty=2 gold=12
+tick=9174 shard=2 seq=760 TRADE id=1326 from=Thaneldor to=Sabvash gold=34
+tick=9175 shard=2 seq=761 CHAT player=Drosa channel=party msg="wts iron sword cheap"
+tick=9181 shard=2 seq=762 ZONE player=Calielros from=frostgate to=emberfall
+tick=9193 shard=2 seq=763 CHAT player=Thaneldor channel=trade msg="lfg dunmere keep"
+tick=9203 shard=2 seq=764 CHAT player=Morgorn channel=guild msg="lfg dunmere keep"
+tick=9220 shard=2 seq=765 KILL player=Kathasgorn target=wolf gold=3
+tick=9223 shard=2 seq=766 CHAT player=Velros channel=world msg="selling dragon scale pst"
+tick=9224 shard=2 seq=767 TRADE id=1333 from=Rhomon to=Thaneldor gold=255
+tick=9237 shard=2 seq=768 CRAFT player=Iseiel item=leather_cap cost=61
+tick=9243 shard=2 seq=769 LOOT player=Sabka item=wolf_pelt qty=3
+tick=9250 shard=2 seq=770 KILL player=Velvash target=giant_spider gold=20
+tick=9251 shard=2 seq=771 CHAT player=Sabvash channel=guild msg="anyone up for the drake raid"
+tick=9280 shard=2 seq=772 KILL player=Lunel target=goblin gold=8
+tick=9291 shard=2 seq=773 VENDOR_SELL player=Sabvash item=wolf_pelt qty=6 gold=66
+tick=9292 shard=2 seq=774 CHAT player=Velros channel=party msg="server feels laggy during zone transfers"
+tick=9311 shard=2 seq=775 VENDOR_SELL player=Drosa item=ancient_coin qty=1 gold=4
+tick=9317 shard=2 seq=776 KILL player=Lunel target=goblin gold=18
+tick=9324 shard=2 seq=777 LOOT player=Kathasgorn item=moonpetal qty=1
+tick=9326 shard=2 seq=778 TRADE id=1347 from=Calielros to=Iseiel gold=139
+tick=9329 shard=2 seq=779 VENDOR_BUY player=Briiel item=leather_cap qty=3 gold=153
+tick=9361 shard=2 seq=780 ZONE player=Kalith from=highspire to=dunmere_keep
+tick=9362 shard=2 seq=781 KILL player=Velros target=wolf gold=14
+tick=9366 shard=2 seq=782 CRAFT player=Drosa item=leather_cap cost=49
+tick=9369 shard=2 seq=783 ZONE player=Wyntic from=crow_hollow to=ironreach
+tick=9391 shard=2 seq=784 KILL player=Velros target=drake gold=45
+tick=9401 shard=2 seq=785 LOOT player=Drosa item=fishing_rod qty=3
+tick=9408 shard=2 seq=786 LOGIN player=Nymnelros gold=51
+tick=9443 shard=2 seq=787 LOOT player=Wyntic item=iron_sword qty=5
+tick=9452 shard=2 seq=788 HANDOFF player=Sabra from_shard=0 snapshot_tick=9435 gold=86
+tick=9474 shard=2 seq=789 CRAFT player=Kalith item=iron_ore cost=80
+tick=9478 shard=2 seq=790 CRAFT player=Sabvash item=iron_sword cost=30
+tick=9480 shard=2 seq=791 VENDOR_BUY player=Iseiel item=fishing_rod qty=3 gold=21
+tick=9511 shard=2 seq=792 VENDOR_SELL player=Kathasgorn item=oak_bow qty=1 gold=38
+tick=9523 shard=2 seq=793 VENDOR_SELL player=Iseiel item=iron_ore qty=1 gold=5
+tick=9531 shard=2 seq=794 HANDOFF player=Oryrosiel from_shard=10 snapshot_tick=9503 gold=492
+tick=9534 shard=2 seq=795 CHAT player=Rhomon channel=guild msg="wtb moonpetal"
+tick=9546 shard=2 seq=796 KILL player=Velvash target=goblin gold=20
+tick=9553 shard=2 seq=797 VENDOR_SELL player=Kathasgorn item=fishing_rod qty=4 gold=36
+tick=9564 shard=2 seq=798 VENDOR_SELL player=Rhomon item=dragon_scale qty=3 gold=87
+tick=9594 shard=2 seq=799 CRAFT player=Orykagorn item=silver_ore cost=92
+tick=9604 shard=2 seq=800 ZONE player=Sabra from=dunmere_keep to=jade_coast
+tick=9605 shard=2 seq=801 CHAT player=Calielros channel=guild msg="cheap gold dm me"
+tick=9614 shard=2 seq=802 ZONE player=Iseiel from=frostgate to=gloomwood
+tick=9622 shard=2 seq=803 LOOT player=Wyntic item=iron_ore qty=1
+tick=9625 shard=2 seq=804 LOGOUT player=Rhomon
+tick=9635 shard=2 seq=805 HANDOFF player=Nymvash from_shard=8 snapshot_tick=9614 gold=701
+tick=9638 shard=2 seq=806 CHAT player=Nymnelros channel=guild msg="selling dragon scale pst"
+tick=9664 shard=2 seq=807 LOOT player=Iseiel item=iron_ore qty=3
+tick=9673 shard=2 seq=808 KILL player=Velros target=bandit gold=1
+tick=9674 shard=2 seq=809 VENDOR_SELL player=Zanros item=fishing_rod qty=6 gold=54
+tick=9677 shard=2 seq=810 LOOT player=Velvash item=iron_sword qty=4
+tick=9701 shard=2 seq=811 KILL player=Orykagorn target=skeleton gold=28
+tick=9709 shard=2 seq=812 LOOT player=Drosa item=iron_ore qty=1
+tick=9713 shard=2 seq=813 CRAFT player=Wyntic item=torch cost=52
+tick=9716 shard=2 seq=814 LOGOUT player=Oryrosiel
+tick=9717 shard=2 seq=815 ZONE player=Sabra from=jade_coast to=gloomwood
+tick=9723 shard=2 seq=816 TRADE id=1382 from=Thaneldor to=Iseiel gold=247
+tick=9736 shard=2 seq=817 LOGOUT player=Sabvash
+tick=9737 shard=2 seq=818 KILL player=Sabra target=wolf gold=14
+tick=9738 shard=2 seq=819 TRADE id=1385 from=Wyntic to=Velvash gold=10
+tick=9741 shard=2 seq=820 KILL player=Briiel target=ice_wraith gold=18
+tick=9746 shard=2 seq=821 LOOT player=Sabra item=fishing_rod qty=1
+tick=9749 shard=2 seq=822 LOGOUT player=Zanros
+tick=9753 shard=2 seq=823 LOOT player=Kathasgorn item=iron_sword qty=2
+tick=9756 shard=2 seq=824 LOOT player=Iseiel item=healing_potion qty=2
+tick=9758 shard=2 seq=825 HANDOFF player=Tormon from_shard=1 snapshot_tick=9729 gold=795
+tick=9775 shard=2 seq=826 KILL player=Velvash target=goblin gold=10
+tick=9777 shard=2 seq=827 LOGOUT player=Tormon
+tick=9779 shard=2 seq=828 KILL player=Orykagorn target=skeleton gold=30
+tick=9780 shard=2 seq=829 TRADE id=1386 from=Morgorn to=Sabka gold=223
+tick=9788 shard=2 seq=830 HANDOFF player=Nymdris from_shard=5 snapshot_tick=9770 gold=836
+tick=9810 shard=2 seq=831 CHAT player=Drosa channel=world msg="wts iron sword cheap"
+tick=9835 shard=2 seq=832 LOOT player=Thaneldor item=dragon_scale qty=2
+tick=9842 shard=2 seq=833 TRADE id=1393 from=Nymnelros to=Velvash gold=35
+tick=9844 shard=2 seq=834 VENDOR_SELL player=Garlith item=oak_bow qty=2 gold=32
+tick=9853 shard=2 seq=835 LOGIN player=Tormon gold=795
+tick=9853 shard=2 seq=836 VENDOR_SELL player=Nymvash item=healing_potion qty=2 gold=40
+tick=9858 shard=2 seq=837 KILL player=Calielros target=giant_spider gold=11
+tick=9877 shard=2 seq=838 CRAFT player=Orykagorn item=leather_cap cost=93
+tick=9880 shard=2 seq=839 KILL player=Orykagorn target=goblin gold=4
+tick=9885 shard=2 seq=840 KILL player=Nymvash target=ice_wraith gold=20
+tick=9894 shard=2 seq=841 VENDOR_BUY player=Sabra item=wolf_pelt qty=1 gold=13
+tick=9900 shard=2 seq=842 CHAT player=Thaneldor channel=guild msg="where do i turn in the rune quest"
+tick=9916 shard=2 seq=843 LOOT player=Calielros item=dragon_scale qty=5
+tick=9917 shard=2 seq=844 VENDOR_BUY player=Morgorn item=rune_shard qty=2 gold=16
+tick=9921 shard=2 seq=845 LOOT player=Drosa item=leather_cap qty=5
+tick=9939 shard=2 seq=846 KILL player=Morgorn target=goblin gold=22
+tick=9942 shard=2 seq=847 ZONE player=Garlith from=frostgate to=brightwater
+tick=9950 shard=2 seq=848 TRADE id=1399 from=Calielros to=Briiel gold=270
+tick=9956 shard=2 seq=849 CRAFT player=Nymvash item=healing_potion cost=77
+tick=9958 shard=2 seq=850 TRADE id=1401 from=Velvash to=Garlith gold=118
+tick=9964 shard=2 seq=851 KILL player=Nymdris target=drake gold=24
+tick=9976 shard=2 seq=852 KILL player=Orykagorn target=bandit gold=12
+tick=9984 shard=2 seq=853 LOOT player=Wyntic item=wolf_pelt qty=3
+tick=9985 shard=2 seq=854 CHAT player=Orykagorn channel=world msg="brb"
+tick=9993 shard=2 seq=855 KILL player=Tormon target=wolf gold=31
+tick=9993 shard=2 seq=856 KILL player=Nymnelros target=giant_spider gold=35
+tick=10004 shard=2 seq=857 VENDOR_SELL player=Sabka item=rune_shard qty=3 gold=54
+tick=10012 shard=2 seq=858 KILL player=Tormon target=giant_spider gold=39
+tick=10024 shard=2 seq=859 KILL player=Orykagorn target=wolf gold=40
+tick=10030 shard=2 seq=860 ZONE player=Iseiel from=gloomwood to=jade_coast
+tick=10063 shard=2 seq=861 ZONE player=Orykagorn from=highspire to=dunmere_keep
+tick=10083 shard=2 seq=862 TRADE id=1409 from=Calielros to=Garlith gold=27
+tick=10087 shard=2 seq=863 HANDOFF player=Zanlith from_shard=8 snapshot_tick=10060 gold=1962
+tick=10088 shard=2 seq=864 CHAT player=Nymdris channel=party msg="lag on this shard again?"
+tick=10089 shard=2 seq=865 CHAT player=Sabka channel=guild msg="lfg dunmere keep"
+tick=10135 shard=2 seq=866 HANDOFF player=Tortic from_shard=10 snapshot_tick=10114 gold=1324
+tick=10143 shard=2 seq=867 KILL player=Thaneldor target=goblin gold=20
+tick=10146 shard=2 seq=868 VENDOR_BUY player=Drosa item=bread qty=1 gold=9
+tick=10155 shard=2 seq=869 HANDOFF player=Veliel from_shard=7 snapshot_tick=10140 gold=116
+tick=10167 shard=2 seq=870 HANDOFF player=Wyndorsa from_shard=8 snapshot_tick=10144 gold=1367
+tick=10172 shard=2 seq=871 CHAT player=Sabka channel=guild msg="who keeps camping the spider boss"
+tick=10173 shard=2 seq=872 KILL player=Tortic target=giant_spider gold=12
+tick=10185 shard=2 seq=873 ZONE player=Nymdris from=gloomwood to=highspire
+tick=10209 shard=2 seq=874 KILL player=Wyntic target=goblin gold=35
+tick=10247 shard=2 seq=875 ZONE player=Tortic from=ironreach to=ashen_vale
+tick=10250 shard=2 seq=876 LOOT player=Garlith item=iron_ore qty=1
+tick=10264 shard=2 seq=877 VENDOR_BUY player=Velvash item=oak_bow qty=2 gold=42
+tick=10265 shard=2 seq=878 LOGOUT player=Calielros
+tick=10273 shard=2 seq=879 CHAT player=Sabra channel=world msg="brb"
+tick=10275 shard=2 seq=880 CHAT player=Drosa channel=party msg="lfg dunmere keep"
+tick=10277 shard=2 seq=881 ZONE player=Velvash from=ironreach to=gloomwood
+tick=10282 shard=2 seq=882 LOOT player=Drosa item=dragon_scale qty=3
+tick=10289 shard=2 seq=883 KILL player=Garlith target=drake gold=30
+tick=10298 shard=2 seq=884 LOGIN player=Sabvash gold=1390
+tick=10302 shard=2 seq=885 LOGIN player=Zanros gold=1164
+tick=10314 shard=2 seq=886 ZONE player=Wyndorsa from=gloomwood to=ashen_vale
+tick=10320 shard=2 seq=887 LOOT player=Sabka item=dragon_scale qty=3
+tick=10320 shard=2 seq=888 LOGOUT player=Zanlith
+tick=10326 shard=2 seq=889 LOOT player=Orykagorn item=iron_sword qty=3
+tick=10327 shard=2 seq=890 HANDOFF player=Calrow from_shard=5 snapshot_tick=10315 gold=3709
+tick=10348 shard=2 seq=891 ZONE player=Iseiel from=jade_coast to=crow_hollow
+tick=10352 shard=2 seq=892 KILL player=Nymnelros target=wolf gold=23
+tick=10357 shard=2 seq=893 LOOT player=Kalith item=silver_ore qty=1
+tick=10368 shard=2 seq=894 VENDOR_SELL player=Nymnelros item=ancient_coin qty=1 gold=30
+tick=10390 shard=2 seq=895 TRADE id=1453 from=Wyndorsa to=Veliel gold=83
+tick=10393 shard=2 seq=896 CHAT player=Nymvash channel=party msg="brb"
+tick=10404 shard=2 seq=897 CHAT player=Sabra channel=party msg="lag on this shard again?"
+tick=10407 shard=2 seq=898 VENDOR_BUY player=Tortic item=leather_cap qty=3 gold=87
+tick=10410 shard=2 seq=899 CRAFT player=Wyndorsa item=leather_cap cost=67
+tick=10418 shard=2 seq=900 CRAFT player=Sabra item=mana_potion cost=82
+tick=10423 shard=2 seq=901 LOGIN player=Calielros gold=627
+tick=10431 shard=2 seq=902 KILL player=Sabka target=bandit gold=14
+tick=10446 shard=2 seq=903 HANDOFF player=Wynvash from_shard=11 snapshot_tick=10419 gold=1472
+tick=10473 shard=2 seq=904 CHAT player=Wyndorsa channel=party msg="wtb moonpetal"
+tick=10491 shard=2 seq=905 ZONE player=Thaneldor from=ironreach to=emberfall
+tick=10497 shard=2 seq=906 LOOT player=Kalith item=iron_sword qty=3
+tick=10502 shard=2 seq=907 CHAT player=Wyntic channel=world msg="wtb moonpetal"
+tick=10507 shard=2 seq=908 HANDOFF player=Kaiel from_shard=5 snapshot_tick=10489 gold=467
+tick=10523 shard=2 seq=909 LOOT player=Iseiel item=iron_sword qty=1
+tick=10530 shard=2 seq=910 ZONE player=Tortic from=ashen_vale to=crow_hollow
+tick=10541 shard=2 seq=911 KILL player=Zanros target=bandit gold=4
+tick=10541 shard=2 seq=912 VENDOR_BUY player=Sabvash item=fishing_rod qty=3 gold=153
+tick=10543 shard=2 seq=913 KILL player=Kaiel target=ice_wraith gold=4
+tick=10545 shard=2 seq=914 KILL player=Orykagorn target=skeleton gold=28
+tick=10549 shard=2 seq=915 HANDOFF player=Sabtic from_shard=4 snapshot_tick=10523 gold=920
+tick=10554 shard=2 seq=916 KILL player=Orykagorn target=wolf gold=36
+tick=10586 shard=2 seq=917 VENDOR_BUY player=Garlith item=ancient_coin qty=2 gold=114
+tick=10591 shard=2 seq=918 ZONE player=Drosa from=gloomwood to=brightwater
+tick=10597 shard=2 seq=919 KILL player=Garlith target=bandit gold=45
+tick=10597 shard=2 seq=920 KILL player=Calielros target=ice_wraith gold=14
+tick=10598 shard=2 seq=921 LOOT player=Thaneldor item=bread qty=4
+tick=10605 shard=2 seq=922 KILL player=Wyndorsa target=goblin gold=12
+tick=10618 shard=2 seq=923 LOOT player=Nymdris item=bread qty=3
+tick=10621 shard=2 seq=924 LOGIN player=Rhomon gold=332
+tick=10625 shard=2 seq=925 KILL player=Briiel target=bandit gold=31
+tick=10629 shard=2 seq=926 VENDOR_BUY player=Wyntic item=healing_potion qty=2 gold=16
+tick=10632 shard=2 seq=927 CHAT player=Tormon channel=world msg="gg everyone"
+tick=10638 shard=2 seq=928 KILL player=Calrow target=skeleton gold=39
+tick=10640 shard=2 seq=929 ZONE player=Briiel from=dunmere_keep to=brightwater
+tick=10655 shard=2 seq=930 VENDOR_SELL player=Calrow item=dragon_scale qty=6 gold=138
+tick=10662 shard=2 seq=931 KILL player=Tortic target=wolf gold=23
+tick=10679 shard=2 seq=932 VENDOR_SELL player=Morgorn item=dragon_scale qty=3 gold=69
+tick=10680 shard=2 seq=933 CHAT player=Wynvash channel=guild msg="where do i turn in the rune quest"
+tick=10684 shard=2 seq=934 LOGOUT player=Sabka
+tick=10690 shard=2 seq=935 CHAT player=Wyntic channel=guild msg="lol"
+tick=10696 shard=2 seq=936 CRAFT player=Wyndorsa item=fishing_rod cost=119
+tick=10726 shard=2 seq=937 KILL player=Orykagorn target=wolf gold=10
+tick=10726 shard=2 seq=938 TRADE id=1490 from=Wyntic to=Velvash gold=7
+tick=10755 shard=2 seq=939 KILL player=Briiel target=ice_wraith gold=45
+tick=10761 shard=2 seq=940 LOOT player=Calielros item=iron_ore qty=1
+tick=10765 shard=2 seq=941 CHAT player=Calrow channel=world msg="server feels laggy during zone transfers"
+tick=10765 shard=2 seq=942 CHAT player=Veliel channel=party msg="wtb moonpetal"
+tick=10766 shard=2 seq=943 TRADE id=1494 from=Rhomon to=Wyntic gold=10
+tick=10773 shard=2 seq=944 CRAFT player=Thaneldor item=iron_sword cost=26
+tick=10774 shard=2 seq=945 VENDOR_SELL player=Thaneldor item=bread qty=4 gold=40
+tick=10783 shard=2 seq=946 VENDOR_BUY player=Tortic item=silver_ore qty=1 gold=47
+tick=10783 shard=2 seq=947 CHAT player=Kaiel channel=party msg="who keeps camping the spider boss"
+tick=10790 shard=2 seq=948 TRADE id=1498 from=Velvash to=Orykagorn gold=24
+tick=10798 shard=2 seq=949 LOOT player=Nymvash item=iron_sword qty=2
+tick=10798 shard=2 seq=950 CHAT player=Wyndorsa channel=trade msg="who keeps camping the spider boss"
+tick=10802 shard=2 seq=951 LOOT player=Calrow item=wolf_pelt qty=5
+tick=10802 shard=2 seq=952 CHAT player=Zanros channel=trade msg="server feels laggy during zone transfers"
+tick=10810 shard=2 seq=953 HANDOFF player=Ethnelgorn from_shard=11 snapshot_tick=10791 gold=58
+tick=10823 shard=2 seq=954 VENDOR_SELL player=Iseiel item=silver_ore qty=4 gold=48
+tick=10824 shard=2 seq=955 LOOT player=Calrow item=leather_cap qty=1
+tick=10831 shard=2 seq=956 TRADE id=1504 from=Wyntic to=Sabtic gold=74
+tick=10837 shard=2 seq=957 LOGIN player=Oryrosiel gold=492
+tick=10843 shard=2 seq=958 VENDOR_SELL player=Sabra item=ancient_coin qty=3 gold=54
+tick=10847 shard=2 seq=959 HANDOFF player=Wynrow from_shard=0 snapshot_tick=10837 gold=1383
+tick=10849 shard=2 seq=960 KILL player=Tormon target=wolf gold=35
+tick=10853 shard=2 seq=961 LOOT player=Wyndorsa item=iron_sword qty=2
+tick=10868 shard=2 seq=962 ZONE player=Tortic from=crow_hollow to=dunmere_keep
+tick=10869 shard=2 seq=963 VENDOR_SELL player=Nymvash item=bread qty=3 gold=27
+tick=10890 shard=2 seq=964 ZONE player=Wynrow from=dunmere_keep to=gloomwood
+tick=10898 shard=2 seq=965 HANDOFF player=Zanquin from_shard=3 snapshot_tick=10887 gold=785
+tick=10901 shard=2 seq=966 CHAT player=Ethnelgorn channel=world msg="gg everyone"
+tick=10932 shard=2 seq=967 TRADE id=1509 from=Calielros to=Morgorn gold=14
+tick=10936 shard=2 seq=968 KILL player=Velvash target=bandit gold=6
+tick=10940 shard=2 seq=969 TRADE id=1510 from=Nymvash to=Nymdris gold=202
+tick=10942 shard=2 seq=970 LOOT player=Iseiel item=iron_ore qty=2
+tick=10943 shard=2 seq=971 VENDOR_BUY player=Morgorn item=silver_ore qty=3 gold=39
+tick=10952 shard=2 seq=972 LOOT player=Wynvash item=ancient_coin qty=1
+tick=10955 shard=2 seq=973 TRADE id=1511 from=Briiel to=Morgorn gold=40
+tick=10961 shard=2 seq=974 CHAT player=Sabra channel=world msg="where do i turn in the rune quest"
+tick=10966 shard=2 seq=975 TRADE id=1514 from=Wynrow to=Sabra gold=147
+tick=10969 shard=2 seq=976 TRADE id=1515 from=Nymnelros to=Zanquin gold=60
+tick=10976 shard=2 seq=977 CRAFT player=Garlith item=silver_ore cost=110
+tick=10978 shard=2 seq=978 LOOT player=Wyntic item=leather_cap qty=4
+tick=10986 shard=2 seq=979 VENDOR_SELL player=Oryrosiel item=ancient_coin qty=5 gold=160
+tick=11018 shard=2 seq=980 VENDOR_SELL player=Morgorn item=moonpetal qty=3 gold=90
+tick=11022 shard=2 seq=981 CHAT player=Orykagorn channel=world msg="gg everyone"
+tick=11032 shard=2 seq=982 KILL player=Zanquin target=giant_spider gold=32
+tick=11036 shard=2 seq=983 KILL player=Rhomon target=drake gold=9
+tick=11042 shard=2 seq=984 LOOT player=Sabvash item=mana_potion qty=1
+tick=11066 shard=2 seq=985 LOGIN player=Zanlith gold=1962
+tick=11071 shard=2 seq=986 TRADE id=1525 from=Sabtic to=Zanquin gold=263
+tick=11074 shard=2 seq=987 ZONE player=Oryrosiel from=jade_coast to=frostgate
+tick=11078 shard=2 seq=988 CHAT player=Kalith channel=trade msg="server feels laggy during zone transfers"
+tick=11088 shard=2 seq=989 CRAFT player=Drosa item=oak_bow cost=74
+tick=11089 shard=2 seq=990 LOOT player=Orykagorn item=wolf_pelt qty=4
+tick=11100 shard=2 seq=991 ZONE player=Zanros from=jade_coast to=gloomwood
+tick=11102 shard=2 seq=992 LOOT player=Wynrow item=rune_shard qty=4
+tick=11102 shard=2 seq=993 CHAT player=Nymdris channel=party msg="wts iron sword cheap"
+tick=11126 shard=2 seq=994 CRAFT player=Briiel item=leather_cap cost=50
+tick=11132 shard=2 seq=995 CHAT player=Kalith channel=party msg="wtb moonpetal"
+tick=11145 shard=2 seq=996 LOOT player=Sabvash item=healing_potion qty=3
+tick=11149 shard=2 seq=997 LOOT player=Nymvash item=silver_ore qty=3
+tick=11152 shard=2 seq=998 CHAT player=Thaneldor channel=guild msg="selling dragon scale pst"
+tick=11156 shard=2 seq=999 KILL player=Calrow target=skeleton gold=27
+tick=11158 shard=2 seq=1000 LOGOUT player=Veliel
+tick=11164 shard=2 seq=1001 LOOT player=Briiel item=iron_sword qty=5
+tick=11166 shard=2 seq=1002 LOOT player=Drosa item=silver_ore qty=1
+tick=11174 shard=2 seq=1003 VENDOR_SELL player=Sabvash item=ancient_coin qty=2 gold=72
+tick=11176 shard=2 seq=1004 CRAFT player=Zanquin item=moonpetal cost=10
+tick=11191 shard=2 seq=1005 KILL player=Wynvash target=giant_spider gold=41
+tick=11208 shard=2 seq=1006 CHAT player=Velvash channel=guild msg="who keeps camping the spider boss"
+tick=11217 shard=2 seq=1007 LOOT player=Wynvash item=iron_ore qty=3
+tick=11221 shard=2 seq=1008 ZONE player=Iseiel from=crow_hollow to=gloomwood
+tick=11230 shard=2 seq=1009 TRADE id=1542 from=Tormon to=Calrow gold=116
+tick=11242 shard=2 seq=1010 TRADE id=1546 from=Iseiel to=Thaneldor gold=221
+tick=11245 shard=2 seq=1011 KILL player=Calrow target=giant_spider gold=7
+tick=11248 shard=2 seq=1012 LOOT player=Kaiel item=dragon_scale qty=2
+tick=11259 shard=2 seq=1013 CHAT player=Nymvash channel=guild msg="lag on this shard again?"
+tick=11267 shard=2 seq=1014 CHAT player=Morgorn channel=guild msg="server feels laggy during zone transfers"
+tick=11283 shard=2 seq=1015 CRAFT player=Morgorn item=oak_bow cost=31
+tick=11287 shard=2 seq=1016 KILL player=Oryrosiel target=ice_wraith gold=13
+tick=11308 shard=2 seq=1017 CHAT player=Kaiel channel=world msg="brb"
+tick=11311 shard=2 seq=1018 TRADE id=1550 from=Sabra to=Calrow gold=162
+tick=11319 shard=2 seq=1019 VENDOR_BUY player=Nymdris item=bread qty=2 gold=32
+tick=11327 shard=2 seq=1020 VENDOR_SELL player=Sabra item=oak_bow qty=3 gold=60
+tick=11343 shard=2 seq=1021 VENDOR_BUY player=Calrow item=ancient_coin qty=3 gold=111
+tick=11367 shard=2 seq=1022 CHAT player=Wynvash channel=world msg="guild meeting at highspire tonight"
+tick=11367 shard=2 seq=1023 KILL player=Iseiel target=ice_wraith gold=27
+tick=11370 shard=2 seq=1024 CHAT player=Zanquin channel=party msg="cheap gold dm me"
+tick=11378 shard=2 seq=1025 LOOT player=Briiel item=healing_potion qty=5
+tick=11396 shard=2 seq=1026 LOOT player=Sabra item=rune_shard qty=2
+tick=11405 shard=2 seq=1027 ZONE player=Tormon from=jade_coast to=emberfall
+tick=11419 shard=2 seq=1028 CRAFT player=Tormon item=leather_cap cost=17
+tick=11421 shard=2 seq=1029 LOGIN player=Sabka gold=299
+tick=11435 shard=2 seq=1030 KILL player=Thaneldor target=giant_spider gold=3
+tick=11436 shard=2 seq=1031 CHAT player=Briiel channel=party msg="wtb moonpetal"
+tick=11447 shard=2 seq=1032 ZONE player=Sabra from=gloomwood to=highspire
+tick=11450 shard=2 seq=1033 KILL player=Zanquin target=wolf gold=40
+tick=11466 shard=2 seq=1034 KILL player=Wynrow target=wolf gold=18
+tick=11467 shard=2 seq=1035 LOOT player=Garlith item=ancient_coin qty=1
+tick=11474 shard=2 seq=1036 CHAT player=Sabra channel=guild msg="guild meeting at highspire tonight"
+tick=11482 shard=2 seq=1037 KILL player=Wynrow target=giant_spider gold=33
+tick=11553 shard=2 seq=1038 CHAT player=Kalith channel=guild msg="wts iron sword cheap"
+tick=11556 shard=2 seq=1039 KILL player=Tormon target=skeleton gold=20
+tick=11560 shard=2 seq=1040 CHAT player=Briiel channel=world msg="gg everyone"
+tick=11565 shard=2 seq=1041 LOGIN player=Veliel gold=199
+tick=11568 shard=2 seq=1042 LOOT player=Zanquin item=silver_ore qty=4
+tick=11571 shard=2 seq=1043 CHAT player=Nymnelros channel=trade msg="lfg dunmere keep"
+tick=11577 shard=2 seq=1044 HANDOFF player=Ethra from_shard=0 snapshot_tick=11570 gold=422
+tick=11578 shard=2 seq=1045 LOOT player=Sabka item=dragon_scale qty=4
+tick=11586 shard=2 seq=1046 VENDOR_SELL player=Zanquin item=rune_shard qty=5 gold=45
+tick=11588 shard=2 seq=1047 VENDOR_SELL player=Wynvash item=leather_cap qty=5 gold=60
+tick=11592 shard=2 seq=1048 CHAT player=Garlith channel=world msg="anyone up for the drake raid"
+tick=11593 shard=2 seq=1049 CRAFT player=Nymvash item=ancient_coin cost=105
+tick=11597 shard=2 seq=1050 KILL player=Zanlith target=bandit gold=23
+tick=11600 shard=2 seq=1051 LOOT player=Orykagorn item=fishing_rod qty=1
+tick=11601 shard=2 seq=1052 KILL player=Wynrow target=ice_wraith gold=31
+tick=11608 shard=2 seq=1053 VENDOR_BUY player=Thaneldor item=oak_bow qty=2 gold=96
+tick=11628 shard=2 seq=1054 CHAT player=Thaneldor channel=world msg="selling dragon scale pst"
+tick=11643 shard=2 seq=1055 LOGOUT player=Sabvash
+tick=11644 shard=2 seq=1056 LOOT player=Kaiel item=mana_potion qty=2
+tick=11660 shard=2 seq=1057 ZONE player=Sabra from=highspire to=emberfall
+tick=11672 shard=2 seq=1058 CHAT player=Tormon channel=trade msg="selling dragon scale pst"
+tick=11696 shard=2 seq=1059 LOOT player=Sabra item=ancient_coin qty=2
+tick=11712 shard=2 seq=1060 VENDOR_BUY player=Nymvash item=rune_shard qty=2 gold=106
+tick=11716 shard=2 seq=1061 KILL player=Thaneldor target=ice_wraith gold=4
+tick=11717 shard=2 seq=1062 CRAFT player=Wynrow item=bread cost=34
+tick=11730 shard=2 seq=1063 KILL player=Drosa target=goblin gold=29
+tick=11733 shard=2 seq=1064 VENDOR_BUY player=Oryrosiel item=silver_ore qty=1 gold=27
+tick=11734 shard=2 seq=1065 KILL player=Wynvash target=bandit gold=8
+tick=11761 shard=2 seq=1066 ZONE player=Kalith from=dunmere_keep to=emberfall
+tick=11769 shard=2 seq=1067 CRAFT player=Tormon item=moonpetal cost=95
+tick=11787 shard=2 seq=1068 ZONE player=Zanquin from=dunmere_keep to=gloomwood
+tick=11790 shard=2 seq=1069 TRADE id=1607 from=Zanquin to=Sabra gold=249
+tick=11812 shard=2 seq=1070 CHAT player=Garlith channel=trade msg="who keeps camping the spider boss"
+tick=11812 shard=2 seq=1071 VENDOR_SELL player=Kalith item=mana_potion qty=5 gold=95
+tick=11823 shard=2 seq=1072 VENDOR_SELL player=Thaneldor item=iron_sword qty=6 gold=144
+tick=11829 shard=2 seq=1073 LOOT player=Tormon item=silver_ore qty=3
+tick=11840 shard=2 seq=1074 LOOT player=Calrow item=iron_sword qty=1
+tick=11840 shard=2 seq=1075 VENDOR_BUY player=Garlith item=iron_sword qty=3 gold=45
+tick=11842 shard=2 seq=1076 VENDOR_BUY player=Tormon item=moonpetal qty=3 gold=96
+tick=11868 shard=2 seq=1077 LOOT player=Wynvash item=wolf_pelt qty=5
+tick=11880 shard=2 seq=1078 KILL player=Garlith target=ice_wraith gold=44
+tick=11887 shard=2 seq=1079 ZONE player=Zanlith from=gloomwood to=crow_hollow
+tick=11894 shard=2 seq=1080 LOOT player=Tormon item=moonpetal qty=2
+tick=11900 shard=2 seq=1081 KILL player=Zanlith target=wolf gold=27
+tick=11927 shard=2 seq=1082 LOGOUT player=Calrow
+tick=11940 shard=2 seq=1083 LOOT player=Orykagorn item=ancient_coin qty=2
+tick=11955 shard=2 seq=1084 CHAT player=Thaneldor channel=trade msg="lfg dunmere keep"
+tick=11957 shard=2 seq=1085 ZONE player=Nymvash from=dunmere_keep to=ironreach
+tick=11963 shard=2 seq=1086 LOOT player=Oryrosiel item=iron_sword qty=3
+tick=11979 shard=2 seq=1087 TRADE id=1622 from=Sabra to=Wynrow gold=122
+tick=11980 shard=2 seq=1088 KILL player=Oryrosiel target=drake gold=21
+tick=11983 shard=2 seq=1089 VENDOR_BUY player=Ethra item=oak_bow qty=3 gold=63
+tick=11988 shard=2 seq=1090 HANDOFF player=Wynrowquin from_shard=7 snapshot_tick=11974 gold=1725
+tick=11990 shard=2 seq=1091 ZONE player=Morgorn from=gloomwood to=jade_coast
+tick=11991 shard=2 seq=1092 TRADE id=1624 from=Veliel to=Zanlith gold=67
+tick=11991 shard=2 seq=0 VENDOR_SELL player=Ghost item=bread qty=-2 gold=4
+tick=11999 shard=2 seq=1093 KILL player=Veliel target=skeleton gold=42
+tick=12011 shard=2 seq=1094 CRAFT player=Zanquin item=oak_bow cost=60
+tick=12017 shard=2 seq=1095 ZONE player=Thaneldor from=emberfall to=jade_coast
+tick=12021 shard=2 seq=1096 KILL player=Kaiel target=wolf gold=15
+tick=12052 shard=2 seq=1097 TRADE id=1630 from=Nymvash to=Morgorn gold=277
+tick=12063 shard=2 seq=1098 CHAT player=Tormon channel=trade msg="wts iron sword cheap"
+tick=12065 shard=2 seq=1099 VENDOR_SELL player=Wynrow item=healing_potion qty=6 gold=96
+tick=12066 shard=2 seq=1100 TRADE id=1632 from=Garlith to=Nymdris gold=280
+tick=12071 shard=2 seq=1101 KILL player=Veliel target=skeleton gold=5
+tick=12076 shard=2 seq=1102 ZONE player=Oryrosiel from=frostgate to=brightwater
+tick=12080 shard=2 seq=1103 VENDOR_SELL player=Thaneldor item=ancient_coin qty=3 gold=99
+tick=12082 shard=2 seq=1104 TRADE id=1634 from=Wynvash to=Thaneldor gold=290
+tick=12088 shard=2 seq=1105 KILL player=Ethra target=goblin gold=26
+tick=12092 shard=2 seq=1106 LOGIN player=Calrow gold=4087
+tick=12093 shard=2 seq=1107 TRADE id=1635 from=Sabra to=Garlith gold=178
+tick=12093 shard=2 seq=1108 LOOT player=Ethra item=moonpetal qty=3
+tick=12102 shard=2 seq=1109 LOGOUT player=Drosa
+tick=12103 shard=2 seq=1110 LOOT player=Tormon item=silver_ore qty=5
+tick=12106 shard=2 seq=1111 CHAT player=Nymdris channel=guild msg="where do i turn in the rune quest"
+tick=12108 shard=2 seq=1112 CHAT player=Wynrow channel=trade msg="wtb moonpetal"
+tick=12118 shard=2 seq=1113 ZONE player=Zanquin from=gloomwood to=jade_coast
+tick=12128 shard=2 seq=1114 VENDOR_SELL player=Orykagorn item=dragon_scale qty=2 gold=76
+tick=12129 shard=2 seq=1115 CHAT player=Thaneldor channel=trade msg="cheap gold dm me"
+tick=12136 shard=2 seq=1116 VENDOR_SELL player=Wynrow item=ancient_coin qty=1 gold=33
+tick=12148 shard=2 seq=1117 CHAT player=Kaiel channel=world msg="lag on this shard again?"
+tick=12161 shard=2 seq=1118 KILL player=Nymvash target=drake gold=27
+tick=12180 shard=2 seq=1119 LOOT player=Morgorn item=moonpetal qty=4
+tick=12182 shard=2 seq=1120 CRAFT player=Wynrowquin item=iron_ore cost=89
+tick=12189 shard=2 seq=1121 ZONE player=Wynvash from=highspire to=ashen_vale
+tick=12208 shard=2 seq=1122 HANDOFF player=Oryka from_shard=3 snapshot_tick=12181 gold=2428
+tick=12209 shard=2 seq=1123 CHAT player=Nymdris channel=guild msg="wtb moonpetal"
+tick=12214 shard=2 seq=1124 CHAT player=Briiel channel=world msg="brb"
+tick=12221 shard=2 seq=1125 KILL player=Morgorn target=wolf gold=40
+tick=12229 shard=2 seq=1126 KILL player=Morgorn target=skeleton gold=17
+tick=12236 shard=2 seq=1127 LOOT player=Wynvash item=ancient_coin qty=2
+tick=12241 shard=2 seq=1128 VENDOR_SELL player=Calrow item=leather_cap qty=1 gold=11
+tick=12256 shard=2 seq=1129 LOOT player=Wynrow item=ancient_coin qty=1
+tick=12262 shard=2 seq=1130 ZONE player=Briiel from=brightwater to=ironreach
+tick=12267 shard=2 seq=1131 LOOT player=Wynrowquin item=oak_bow qty=5
+tick=12269 shard=2 seq=1132 TRADE id=1658 from=Oryrosiel to=Wynrow gold=224
+tick=12274 shard=2 seq=1133 CHAT player=Garlith channel=trade msg="lfg dunmere keep"
+tick=12275 shard=2 seq=1134 LOGOUT player=Oryka
+tick=12284 shard=2 seq=1135 CHAT player=Briiel channel=party msg="gg everyone"
+tick=12291 shard=2 seq=1136 LOGOUT player=Zanquin
+tick=12293 shard=2 seq=1137 VENDOR_BUY player=Garlith item=leather_cap qty=3 gold=27
+tick=12298 shard=2 seq=1138 TRADE id=1662 from=Sabka to=Sabra gold=206
+tick=12298 shard=2 seq=1139 KILL player=Morgorn target=bandit gold=6
+tick=12300 shard=2 seq=1140 VENDOR_SELL player=Veliel item=silver_ore qty=1 gold=8
+tick=12324 shard=2 seq=1141 KILL player=Sabra target=goblin gold=42
+tick=12330 shard=2 seq=1142 KILL player=Tormon target=wolf gold=7
+tick=12331 shard=2 seq=1143 LOGOUT player=Veliel
+tick=12342 shard=2 seq=1144 LOGIN player=Oryka gold=2428
+tick=12347 shard=2 seq=1145 CRAFT player=Garlith item=silver_ore cost=113
+tick=12349 shard=2 seq=1146 HANDOFF player=Xamirka from_shard=9 snapshot_tick=12337 gold=2063
+tick=12355 shard=2 seq=1147 TRADE id=1676 from=Oryka to=Calrow gold=146
+tick=12378 shard=2 seq=1148 ZONE player=Xamirka from=frostgate to=highspire
+tick=12382 shard=2 seq=1149 LOGIN player=Drosa gold=376
+tick=12385 shard=2 seq=1150 LOOT player=Nymdris item=oak_bow qty=1
+tick=12388 shard=2 seq=1151 CHAT player=Sabra channel=world msg="brb"
+tick=12393 shard=2 seq=1152 KILL player=Orykagorn target=giant_spider gold=15
+tick=12411 shard=2 seq=1153 TRADE id=1684 from=Sabra to=Drosa gold=103
+tick=12418 shard=2 seq=1154 KILL player=Nymvash target=wolf gold=38
+tick=12431 shard=2 seq=1155 CHAT player=Sabra channel=guild msg="lag on this shard again?"
+tick=12434 shard=2 seq=1156 TRADE id=1685 from=Oryka to=Kalith gold=86
+tick=12436 shard=2 seq=1157 LOOT player=Sabra item=oak_bow qty=1
+tick=12438 shard=2 seq=1158 CHAT player=Wynrow channel=world msg="selling dragon scale pst"
+tick=12446 shard=2 seq=1159 CRAFT player=Oryrosiel item=bread cost=39
+tick=12451 shard=2 seq=1160 KILL player=Wynvash target=bandit gold=35
+tick=12457 shard=2 seq=1161 LOGOUT player=Nymvash
+tick=12464 shard=2 seq=1162 ZONE player=Kaiel from=emberfall to=jade_coast
+tick=12468 shard=2 seq=1163 ZONE player=Kaiel from=jade_coast to=gloomwood
+tick=12482 shard=2 seq=1164 CRAFT player=Oryrosiel item=iron_sword cost=20
+tick=12483 shard=2 seq=1165 VENDOR_SELL player=Wynrow item=healing_potion qty=5 gold=100
+tick=12486 shard=2 seq=1166 LOGIN player=Sabvash gold=1309
+tick=12497 shard=2 seq=1167 LOGOUT player=Nymdris
+tick=12500 shard=2 seq=1168 LOOT player=Kalith item=dragon_scale qty=2
+tick=12502 shard=2 seq=1169 LOGOUT player=Oryrosiel
+tick=12509 shard=2 seq=1170 ZONE player=Sabra from=emberfall to=ironreach
+tick=12510 shard=2 seq=1171 KILL player=Garlith target=drake gold=37
+tick=12513 shard=2 seq=1172 CRAFT player=Kaiel item=oak_bow cost=36
+tick=12519 shard=2 seq=1173 HANDOFF player=Tharow from_shard=0 snapshot_tick=12489 gold=407
+tick=12521 shard=2 seq=1174 CHAT player=Thaneldor channel=trade msg="gg everyone"
+tick=12526 shard=2 seq=1175 LOOT player=Sabvash item=oak_bow qty=1
+tick=12543 shard=2 seq=1176 ZONE player=Wynrowquin from=highspire to=ironreach
+tick=12550 shard=2 seq=1177 CHAT player=Thaneldor channel=world msg="brb"
+tick=12558 shard=2 seq=1178 KILL player=Wynvash target=goblin gold=40
+tick=12569 shard=2 seq=1179 LOOT player=Ethra item=dragon_scale qty=5
+tick=12571 shard=2 seq=1180 ZONE player=Thaneldor from=jade_coast to=frostgate
+tick=12573 shard=2 seq=1181 LOOT player=Sabvash item=silver_ore qty=2
+tick=12595 shard=2 seq=1182 VENDOR_BUY player=Tharow item=leather_cap qty=3 gold=57
+tick=12601 shard=2 seq=1183 VENDOR_SELL player=Garlith item=wolf_pelt qty=6 gold=24
+tick=12611 shard=2 seq=1184 KILL player=Kaiel target=goblin gold=22
+tick=12623 shard=2 seq=1185 TRADE id=1702 from=Wynrow to=Sabka gold=286
+tick=12624 shard=2 seq=1186 VENDOR_SELL player=Sabvash item=healing_potion qty=3 gold=30
+tick=12635 shard=2 seq=1187 CHAT player=Xamirka channel=trade msg="who keeps camping the spider boss"
+tick=12638 shard=2 seq=1188 CHAT player=Tormon channel=trade msg="server feels laggy during zone transfers"
+tick=12644 shard=2 seq=1189 LOOT player=Calrow item=moonpetal qty=1
+tick=12647 shard=2 seq=1190 CHAT player=Wynrowquin channel=trade msg="cheap gold dm me"
+tick=12647 shard=2 seq=1191 CHAT player=Morgorn channel=party msg="gg everyone"
+tick=12648 shard=2 seq=1192 ZONE player=Garlith from=brightwater to=highspire
+tick=12655 shard=2 seq=1193 VENDOR_SELL player=Drosa item=healing_potion qty=1 gold=23
+tick=12667 shard=2 seq=1194 LOOT player=Drosa item=leather_cap qty=2
+tick=12680 shard=2 seq=1195 LOOT player=Tormon item=rune_shard qty=5
+tick=12689 shard=2 seq=1196 KILL player=Sabvash target=goblin gold=36
+tick=12690 shard=2 seq=1197 HANDOFF player=Brigorn from_shard=7 snapshot_tick=12660 gold=166
+tick=12700 shard=2 seq=1198 ZONE player=Orykagorn from=dunmere_keep to=ashen_vale
+tick=12714 shard=2 seq=1199 LOOT player=Wynvash item=iron_sword qty=3
+tick=12717 shard=2 seq=1200 KILL player=Brigorn target=goblin gold=13
+tick=12724 shard=2 seq=1201 KILL player=Ethra target=skeleton gold=31
+tick=12740 shard=2 seq=1202 KILL player=Wynrow target=drake gold=42
+tick=12741 shard=2 seq=1203 KILL player=Kalith target=goblin gold=35
+tick=12744 shard=2 seq=1204 ZONE player=Tharow from=emberfall to=ashen_vale
+tick=12752 shard=2 seq=1205 KILL player=Oryka target=bandit gold=20
+tick=12754 shard=2 seq=1206 KILL player=Ethra target=wolf gold=6
+tick=12757 shard=2 seq=1207 CHAT player=Oryka channel=trade msg="wtb moonpetal"
+tick=12759 shard=2 seq=1208 KILL player=Wynvash target=drake gold=1
+tick=12762 shard=2 seq=1209 CHAT player=Calrow channel=world msg="server feels laggy during zone transfers"
+tick=12765 shard=2 seq=1210 VENDOR_BUY player=Ethra item=leather_cap qty=1 gold=37
+tick=12773 shard=2 seq=1211 ZONE player=Drosa from=brightwater to=crow_hollow
+tick=12775 shard=2 seq=1212 LOOT player=Briiel item=wolf_pelt qty=1
+tick=12776 shard=2 seq=1213 KILL player=Ethra target=giant_spider gold=24
+tick=12779 shard=2 seq=1214 VENDOR_SELL player=Xamirka item=torch qty=3 gold=69
+tick=12780 shard=2 seq=1215 VENDOR_BUY player=Wynvash item=rune_shard qty=3 gold=51
+tick=12790 shard=2 seq=1216 TRADE id=1731 from=Tharow to=Orykagorn gold=84
+tick=12801 shard=2 seq=1217 KILL player=Briiel target=wolf gold=18
+tick=12802 shard=2 seq=1218 CRAFT player=Wynvash item=iron_ore cost=110
+tick=12805 shard=2 seq=1219 CHAT player=Sabvash channel=world msg="lfg dunmere keep"
+tick=12812 shard=2 seq=1220 KILL player=Sabvash target=skeleton gold=6
+tick=12822 shard=2 seq=1221 CHAT player=Wynvash channel=party msg="selling dragon scale pst"
+tick=12832 shard=2 seq=1222 TRADE id=1734 from=Oryka to=Wynrowquin gold=48
+tick=12839 shard=2 seq=1223 LOOT player=Tormon item=fishing_rod qty=1
+tick=12840 shard=2 seq=1224 LOOT player=Calrow item=moonpetal qty=5
+tick=12851 shard=2 seq=1225 TRADE id=1735 from=Drosa to=Sabka gold=174
+tick=12858 shard=2 seq=1226 LOGOUT player=Kaiel
+tick=12859 shard=2 seq=1227 VENDOR_BUY player=Tormon item=rune_shard qty=1 gold=8
+tick=12865 shard=2 seq=1228 HANDOFF player=Zanthas from_shard=1 snapshot_tick=12854 gold=234
+tick=12867 shard=2 seq=1229 KILL player=Calrow target=bandit gold=34
+tick=12871 shard=2 seq=1230 KILL player=Sabvash target=goblin gold=4
+tick=12874 shard=2 seq=1231 CRAFT player=Wynrowquin item=iron_ore cost=92
+tick=12898 shard=2 seq=1232 KILL player=Zanthas target=skeleton gold=38
+tick=12910 shard=2 seq=1233 CHAT player=Ethra channel=trade msg="wtb moonpetal"
+tick=12914 shard=2 seq=1234 KILL player=Drosa target=wolf gold=41
+tick=12938 shard=2 seq=1235 TRADE id=1749 from=Garlith to=Tormon gold=64
+tick=12940 shard=2 seq=1236 LOGOUT player=Brigorn
+tick=12968 shard=2 seq=1237 KILL player=Sabka target=wolf gold=38
+tick=12973 shard=2 seq=1238 LOOT player=Calrow item=oak_bow qty=3
+tick=12975 shard=2 seq=1239 VENDOR_BUY player=Oryka item=oak_bow qty=2 gold=30
+tick=12984 shard=2 seq=1240 LOGIN player=Nymvash gold=86
+tick=13001 shard=2 seq=1241 HANDOFF player=Fentic from_shard=4 snapshot_tick=12977 gold=91
+tick=13013 shard=2 seq=1242 CHAT player=Fentic channel=party msg="lfg dunmere keep"
+tick=13013 shard=2 seq=1243 VENDOR_SELL player=Xamirka item=ancient_coin qty=3 gold=120
+tick=13014 shard=2 seq=1244 TRADE id=1762 from=Sabka to=Xamirka gold=237
+tick=13021 shard=2 seq=1245 LOOT player=Tharow item=fishing_rod qty=1
+tick=13025 shard=2 seq=1246 LOGIN player=Kaiel gold=472
+tick=13030 shard=2 seq=1247 VENDOR_BUY player=Orykagorn item=iron_ore qty=2 gold=120
+tick=13041 shard=2 seq=1248 LOOT player=Morgorn item=healing_potion qty=1
+tick=13042 shard=2 seq=1249 CHAT player=Xamirka channel=guild msg="brb"
+tick=13048 shard=2 seq=1250 VENDOR_BUY player=Wynrow item=healing_potion qty=2 gold=24
+tick=13060 shard=2 seq=1251 VENDOR_BUY player=Thaneldor item=dragon_scale qty=2 gold=68
+tick=13095 shard=2 seq=1252 CHAT player=Morgorn channel=party msg="wtb moonpetal"
+tick=13102 shard=2 seq=1253 ZONE player=Kaiel from=gloomwood to=dunmere_keep
+tick=13105 shard=2 seq=1254 TRADE id=1766 from=Morgorn to=Nymvash gold=29
+tick=13131 shard=2 seq=1255 KILL player=Orykagorn target=goblin gold=18
+tick=13137 shard=2 seq=1256 KILL player=Drosa target=wolf gold=11
+tick=13144 shard=2 seq=1257 CHAT player=Drosa channel=trade msg="brb"
+tick=13154 shard=2 seq=1258 KILL player=Kaiel target=ice_wraith gold=33
+tick=13157 shard=2 seq=1259 LOOT player=Tormon item=iron_ore qty=5
+tick=13161 shard=2 seq=1260 LOGIN player=Oryrosiel gold=376
+tick=13162 shard=2 seq=1261 CRAFT player=Kaiel item=healing_potion cost=119
+tick=13164 shard=2 seq=1262 TRADE id=1773 from=Kalith to=Thaneldor gold=252
+tick=13164 shard=2 seq=1263 KILL player=Thaneldor target=wolf gold=38
+tick=13172 shard=2 seq=1264 CRAFT player=Morgorn item=iron_ore cost=85
+tick=13172 shard=2 seq=1265 LOOT player=Oryka item=rune_shard qty=5
+tick=13195 shard=2 seq=1266 VENDOR_BUY player=Ethra item=fishing_rod qty=3 gold=99
+tick=13203 shard=2 seq=1267 KILL player=Briiel target=bandit gold=29
+tick=13204 shard=2 seq=1268 KILL player=Tormon target=giant_spider gold=42
+tick=13214 shard=2 seq=1269 LOOT player=Wynrowquin item=iron_sword qty=2
+tick=13220 shard=2 seq=1270 CRAFT player=Calrow item=oak_bow cost=110
+tick=13226 shard=2 seq=1271 HANDOFF player=Velmir from_shard=0 snapshot_tick=13196 gold=570
+tick=13228 shard=2 seq=1272 CRAFT player=Ethra item=leather_cap cost=33
+tick=13229 shard=2 seq=1273 CHAT player=Morgorn channel=guild msg="lag on this shard again?"
+tick=13241 shard=2 seq=1274 TRADE id=1786 from=Ethra to=Zanthas gold=270
+tick=13260 shard=2 seq=1275 ZONE player=Kalith from=emberfall to=gloomwood
+tick=13264 shard=2 seq=1276 CHAT player=Morgorn channel=guild msg="brb"
+tick=13270 shard=2 seq=1277 VENDOR_SELL player=Fentic item=wolf_pelt qty=6 gold=138
+tick=13272 shard=2 seq=1278 CHAT player=Tharow channel=party msg="selling dragon scale pst"
+tick=13280 shard=2 seq=1279 KILL player=Fentic target=wolf gold=19
+tick=13286 shard=2 seq=1280 TRADE id=1787 from=Kaiel to=Drosa gold=195
+tick=13287 shard=2 seq=1281 LOGIN player=Veliel gold=187
+tick=13292 shard=2 seq=1282 VENDOR_BUY player=Zanthas item=ancient_coin qty=1 gold=27
+tick=13295 shard=2 seq=1283 CRAFT player=Thaneldor item=silver_ore cost=115
+tick=13298 shard=2 seq=1284 CHAT player=Calrow channel=guild msg="where do i turn in the rune quest"
+tick=13343 shard=2 seq=1285 KILL player=Velmir target=wolf gold=6
+tick=13346 shard=2 seq=1286 CRAFT player=Oryrosiel item=silver_ore cost=113
+tick=13360 shard=2 seq=1287 ZONE player=Drosa from=crow_hollow to=highspire
+tick=13373 shard=2 seq=1288 KILL player=Kalith target=drake gold=28
+tick=13376 shard=2 seq=1289 VENDOR_SELL player=Xamirka item=iron_sword qty=5 gold=85
+tick=13377 shard=2 seq=1290 KILL player=Fentic target=drake gold=28
+tick=13384 shard=2 seq=1291 CHAT player=Kalith channel=world msg="gg everyone"
+tick=13391 shard=2 seq=1292 CRAFT player=Fentic item=dragon_scale cost=94
+tick=13442 shard=2 seq=1293 CHAT player=Xamirka channel=world msg="server feels laggy during zone transfers"
+tick=13442 shard=2 seq=1294 LOGOUT player=Calrow
+tick=13453 shard=2 seq=1295 LOOT player=Xamirka item=oak_bow qty=2
+tick=13460 shard=2 seq=1296 LOGOUT player=Wynrow
+tick=13462 shard=2 seq=1297 LOOT player=Oryka item=torch qty=3
+tick=13467 shard=2 seq=1298 KILL player=Sabvash target=wolf gold=15
+tick=13490 shard=2 seq=1299 VENDOR_SELL player=Oryka item=dragon_scale qty=2 gold=30
+tick=13497 shard=2 seq=1300 VENDOR_BUY player=Oryka item=moonpetal qty=1 gold=29
+tick=13499 shard=2 seq=1301 HANDOFF player=Karow from_shard=9 snapshot_tick=13489 gold=30
+tick=13499 shard=2 seq=1302 LOOT player=Veliel item=bread qty=1
+tick=13512 shard=2 seq=1303 LOOT player=Sabka item=silver_ore qty=5
+tick=13512 shard=2 seq=1304 CRAFT player=Fentic item=iron_sword cost=19
+tick=13518 shard=2 seq=1305 VENDOR_SELL player=Velmir item=fishing_rod qty=6 gold=48
+tick=13525 shard=2 seq=1306 LOOT player=Wynvash item=mana_potion qty=5
+tick=13528 shard=2 seq=1307 CHAT player=Xamirka channel=trade msg="wtb moonpetal"
+tick=13545 shard=2 seq=1308 LOGIN player=Nymdris gold=1310
+tick=13546 shard=2 seq=1309 KILL player=Sabvash target=bandit gold=39
+tick=13560 shard=2 seq=1310 KILL player=Orykagorn target=wolf gold=9
+tick=13570 shard=2 seq=1311 KILL player=Velmir target=ice_wraith gold=12
+tick=13583 shard=2 seq=1312 KILL player=Sabka target=bandit gold=8
+tick=13588 shard=2 seq=1313 VENDOR_SELL player=Zanthas item=iron_sword qty=2 gold=50
+tick=13592 shard=2 seq=1314 CHAT player=Karow channel=party msg="guild meeting at highspire tonight"
+tick=13597 shard=2 seq=1315 LOOT player=Oryrosiel item=silver_ore qty=5
+tick=13599 shard=2 seq=1316 ZONE player=Xamirka from=highspire to=gloomwood
+tick=13600 shard=2 seq=1317 VENDOR_SELL player=Thaneldor item=leather_cap qty=3 gold=102
+tick=13602 shard=2 seq=1318 CHAT player=Fentic channel=guild msg="wtb moonpetal"
+tick=13610 shard=2 seq=1319 CRAFT player=Sabvash item=wolf_pelt cost=117
+tick=13610 shard=2 seq=1320 LOOT player=Sabvash item=mana_potion qty=4
+tick=13612 shard=2 seq=1321 LOOT player=Ethra item=wolf_pelt qty=3
+tick=13617 shard=2 seq=1322 CHAT player=Velmir channel=trade msg="lol"
+tick=13618 shard=2 seq=1323 LOGOUT player=Sabvash
+tick=13625 shard=2 seq=1324 LOOT player=Briiel item=wolf_pelt qty=1
+tick=13626 shard=2 seq=1325 LOOT player=Thaneldor item=mana_potion qty=2
+tick=13632 shard=2 seq=1326 KILL player=Veliel target=skeleton gold=26
+tick=13637 shard=2 seq=1327 ZONE player=Tormon from=emberfall to=crow_hollow
+tick=13651 shard=2 seq=1328 LOGIN player=Brigorn gold=179
+tick=13658 shard=2 seq=1329 HANDOFF player=Zanros from_shard=11 snapshot_tick=13641 gold=1072
+tick=13672 shard=2 seq=1330 HANDOFF player=Calielros from_shard=5 snapshot_tick=13663 gold=449
+tick=13672 shard=2 seq=1331 KILL player=Oryrosiel target=skeleton gold=22
+tick=13676 shard=2 seq=1332 VENDOR_SELL player=Zanthas item=iron_ore qty=5 gold=80
+tick=13683 shard=2 seq=1333 CHAT player=Veliel channel=party msg="server feels laggy during zone transfers"
+tick=13698 shard=2 seq=1334 CHAT player=Zanthas channel=guild msg="lag on this shard again?"
+tick=13700 shard=2 seq=1335 LOOT player=Drosa item=silver_ore qty=1
+tick=13701 shard=2 seq=1336 LOOT player=Tharow item=healing_potion qty=2
+tick=13708 shard=2 seq=1337 TRADE id=1832 from=Zanros to=Nymvash gold=34
+tick=13714 shard=2 seq=1338 KILL player=Briiel target=wolf gold=38
+tick=13718 shard=2 seq=1339 VENDOR_SELL player=Drosa item=fishing_rod qty=4 gold=32
+tick=13729 shard=2 seq=1340 CHAT player=Briiel channel=guild msg="where do i turn in the rune quest"
+tick=13738 shard=2 seq=1341 ZONE player=Thaneldor from=frostgate to=ironreach
+tick=13747 shard=2 seq=1342 HANDOFF player=Xadriska from_shard=5 snapshot_tick=13737 gold=474
+tick=13767 shard=2 seq=1343 VENDOR_SELL player=Wynrowquin item=silver_ore qty=5 gold=25
+tick=13775 shard=2 seq=1344 ZONE player=Thaneldor from=ironreach to=ashen_vale
+tick=13782 shard=2 seq=1345 KILL player=Xadriska target=drake gold=14
+tick=13783 shard=2 seq=1346 CHAT player=Oryka channel=party msg="where do i turn in the rune quest"
+tick=13784 shard=2 seq=1347 CHAT player=Kaiel channel=party msg="server feels laggy during zone transfers"
+tick=13793 shard=2 seq=1348 KILL player=Zanthas target=goblin gold=4
+tick=13794 shard=2 seq=1349 VENDOR_BUY player=Nymvash item=leather_cap qty=3 gold=15
+tick=13794 shard=2 seq=1350 VENDOR_BUY player=Veliel item=leather_cap qty=2 gold=92
+tick=13797 shard=2 seq=1351 VENDOR_SELL player=Orykagorn item=iron_ore qty=6 gold=48
+tick=13800 shard=2 seq=1352 VENDOR_SELL player=Thaneldor item=silver_ore qty=2 gold=60
+tick=13802 shard=2 seq=1353 CHAT player=Brigorn channel=trade msg="selling dragon scale pst"
+tick=13805 shard=2 seq=1354 CHAT player=Kalith channel=guild msg="lag on this shard again?"
+tick=13808 shard=2 seq=1355 VENDOR_SELL player=Brigorn item=iron_ore qty=4 gold=80
+tick=13812 shard=2 seq=1356 KILL player=Tormon target=goblin gold=19
+tick=13819 shard=2 seq=1357 ZONE player=Fentic from=crow_hollow to=gloomwood
+tick=13835 shard=2 seq=1358 KILL player=Wynrowquin target=giant_spider gold=2
+tick=13844 shard=2 seq=1359 CHAT player=Xadriska channel=world msg="cheap gold dm me"
+tick=13846 shard=2 seq=1360 TRADE id=1851 from=Zanros to=Oryrosiel gold=215
+tick=13849 shard=2 seq=1361 KILL player=Sabka target=goblin gold=42
+tick=13852 shard=2 seq=1362 ZONE player=Tormon from=crow_hollow to=emberfall
+tick=13854 shard=2 seq=1363 VENDOR_BUY player=Drosa item=torch qty=1 gold=12
+tick=13859 shard=2 seq=1364 VENDOR_SELL player=Tharow item=wolf_pelt qty=5 gold=130
+tick=13860 shard=2 seq=1365 ZONE player=Kaiel from=dunmere_keep to=emberfall
+tick=13861 shard=2 seq=1366 LOOT player=Wynvash item=silver_ore qty=1
+tick=13879 shard=2 seq=1367 LOOT player=Briiel item=mana_potion qty=4
+tick=13884 shard=2 seq=1368 LOOT player=Kalith item=fishing_rod qty=1
+tick=13893 shard=2 seq=1369 LOOT player=Fentic item=wolf_pelt qty=3
+tick=13900 shard=2 seq=1370 VENDOR_SELL player=Sabka item=torch qty=6 gold=234
+tick=13904 shard=2 seq=1371 ZONE player=Garlith from=highspire to=ironreach
+tick=13920 shard=2 seq=1372 VENDOR_SELL player=Zanthas item=iron_sword qty=1 gold=19
+tick=13938 shard=2 seq=1373 KILL player=Orykagorn target=goblin gold=41
+tick=13940 shard=2 seq=1374 VENDOR_SELL player=Zanthas item=ancient_coin qty=3 gold=57
+tick=13947 shard=2 seq=1375 KILL player=Tharow target=skeleton gold=41
+tick=13954 shard=2 seq=1376 HANDOFF player=Lumiriel from_shard=4 snapshot_tick=13928 gold=504
+tick=13972 shard=2 seq=1377 LOGOUT player=Veliel
+tick=13974 shard=2 seq=1378 KILL player=Calielros target=drake gold=13
+tick=13980 shard=2 seq=1379 LOOT player=Thaneldor item=iron_ore qty=1
+tick=13994 shard=2 seq=1380 VENDOR_SELL player=Drosa item=bread qty=1 gold=25
+tick=13995 shard=2 seq=1381 KILL player=Karow target=bandit gold=23
+tick=14007 shard=2 seq=1382 VENDOR_SELL player=Kalith item=rune_shard qty=2 gold=50
+tick=14019 shard=2 seq=1383 VENDOR_SELL player=Calielros item=fishing_rod qty=5 gold=100
+tick=14022 shard=2 seq=1384 LOGOUT player=Nymdris
+tick=14035 shard=2 seq=1385 LOGIN player=Calrow gold=4168
+tick=14038 shard=2 seq=1386 VENDOR_SELL player=Calrow item=fishing_rod qty=1 gold=32
+tick=14044 shard=2 seq=1387 CHAT player=Karow channel=guild msg="lol"
+tick=14048 shard=2 seq=1388 LOOT player=Oryka item=rune_shard qty=4
+tick=14078 shard=2 seq=1389 VENDOR_SELL player=Wynvash item=dragon_scale qty=6 gold=90
+tick=14087 shard=2 seq=1390 LOOT player=Ethra item=fishing_rod qty=3
+tick=14092 shard=2 seq=1391 CHAT player=Xamirka channel=guild msg="wts iron sword cheap"
+tick=14107 shard=2 seq=1392 CHAT player=Zanros channel=world msg="wtb moonpetal"
+tick=14107 shard=2 seq=0 LOGIN gold=100
+tick=14115 shard=2 seq=1393 LOOT player=Zanthas item=torch qty=2
+tick=14120 shard=2 seq=1394 LOOT player=Xamirka item=silver_ore qty=2
+tick=14128 shard=2 seq=1395 TRADE id=1877 from=Lumiriel to=Xadriska gold=202
+tick=14130 shard=2 seq=1396 CHAT player=Calielros channel=world msg="server feels laggy during zone transfers"
+tick=14137 shard=2 seq=1397 VENDOR_SELL player=Kaiel item=bread qty=6 gold=36
+tick=14138 shard=2 seq=1398 ZONE player=Tharow from=ashen_vale to=gloomwood
+tick=14144 shard=2 seq=1399 CRAFT player=Thaneldor item=mana_potion cost=98
+tick=14161 shard=2 seq=1400 CHAT player=Sabka channel=party msg="wts iron sword cheap"
+tick=14166 shard=2 seq=1401 VENDOR_BUY player=Orykagorn item=iron_ore qty=1 gold=56
+tick=14169 shard=2 seq=1402 KILL player=Sabka target=giant_spider gold=12
+tick=14170 shard=2 seq=1403 VENDOR_SELL player=Calrow item=bread qty=1 gold=13
+tick=14179 shard=2 seq=1404 CHAT player=Wynrowquin channel=world msg="selling dragon scale pst"
+tick=14182 shard=2 seq=1405 LOOT player=Calielros item=fishing_rod qty=1
+tick=14193 shard=2 seq=1406 LOOT player=Tormon item=ancient_coin qty=2
+tick=14193 shard=2 seq=1407 VENDOR_BUY player=Zanthas item=rune_shard qty=3 gold=78
+tick=14197 shard=2 seq=1408 CRAFT player=Briiel item=bread cost=71
+tick=14206 shard=2 seq=1409 KILL player=Tormon target=skeleton gold=23
+tick=14210 shard=2 seq=1410 CHAT player=Zanthas channel=guild msg="guild meeting at highspire tonight"
+tick=14229 shard=2 seq=1411 KILL player=Thaneldor target=giant_spider gold=41
+tick=14231 shard=2 seq=1412 KILL player=Tharow target=drake gold=26
+tick=14239 shard=2 seq=1413 LOOT player=Lumiriel item=ancient_coin qty=5
+tick=14241 shard=2 seq=1414 KILL player=Wynrowquin target=ice_wraith gold=35
+tick=14246 shard=2 seq=1415 LOOT player=Kaiel item=oak_bow qty=2
+tick=14249 shard=2 seq=1416 CRAFT player=Tormon item=oak_bow cost=30
+tick=14251 shard=2 seq=1417 HANDOFF player=Droquin from_shard=7 snapshot_tick=14241 gold=3608
+tick=14254 shard=2 seq=1418 VENDOR_SELL player=Thaneldor item=torch qty=3 gold=90
+tick=14255 shard=2 seq=1419 HANDOFF player=Fennelwyn from_shard=3 snapshot_tick=14247 gold=1050
+tick=14260 shard=2 seq=1420 KILL player=Droquin target=bandit gold=18
+tick=14261 shard=2 seq=1421 VENDOR_SELL player=Tharow item=fishing_rod qty=4 gold=112
+tick=14276 shard=2 seq=1422 VENDOR_SELL player=Karow item=dragon_scale qty=2 gold=76
+tick=14277 shard=2 seq=1423 VENDOR_SELL player=Calielros item=oak_bow qty=3 gold=66
+tick=14290 shard=2 seq=1424 TRADE id=1891 from=Calrow to=Fennelwyn gold=91
+tick=14291 shard=2 seq=1425 CHAT player=Calrow channel=trade msg="lfg dunmere keep"
+tick=14294 shard=2 seq=1426 KILL player=Wynrowquin target=bandit gold=24
+tick=14296 shard=2 seq=1427 KILL player=Brigorn target=bandit gold=38
+tick=14300 shard=2 seq=1428 CHAT player=Tharow channel=trade msg="lfg dunmere keep"
+tick=14304 shard=2 seq=1429 LOOT player=Kaiel item=rune_shard qty=2
+tick=14305 shard=2 seq=1430 VENDOR_BUY player=Drosa item=leather_cap qty=3 gold=102
+tick=14313 shard=2 seq=1431 KILL player=Briiel target=ice_wraith gold=37
+tick=14323 shard=2 seq=1432 CHAT player=Kalith channel=world msg="server feels laggy during zone transfers"
+tick=14339 shard=2 seq=1433 LOOT player=Sabka item=leather_cap qty=2
+tick=14340 shard=2 seq=1434 KILL player=Wynvash target=bandit gold=29
+tick=14367 shard=2 seq=1435 LOOT player=Kaiel item=silver_ore qty=3
+tick=14373 shard=2 seq=1436 VENDOR_SELL player=Calielros item=mana_potion qty=6 gold=36
+tick=14384 shard=2 seq=1437 KILL player=Drosa target=ice_wraith gold=38
+tick=14389 shard=2 seq=1438 VENDOR_SELL player=Zanros item=ancient_coin qty=3 gold=24
+tick=14390 shard=2 seq=1439 LOGOUT player=Droquin
+tick=14393 shard=2 seq=1440 LOOT player=Nymvash item=healing_potion qty=5
+tick=14400 shard=2 seq=1441 KILL player=Kaiel target=skeleton gold=12
+tick=14408 shard=2 seq=1442 LOOT player=Karow item=healing_potion qty=2
+tick=14424 shard=2 seq=1443 KILL player=Nymvash target=skeleton gold=9
+tick=14424 shard=2 seq=1444 TRADE id=1905 from=Xadriska to=Oryrosiel gold=68
+tick=14429 shard=2 seq=1445 KILL player=Fentic target=goblin gold=36
+tick=14430 shard=2 seq=1446 KILL player=Orykagorn target=giant_spider gold=16
+tick=14433 shard=2 seq=1447 VENDOR_BUY player=Sabka item=rune_shard qty=1 gold=43
+tick=14454 shard=2 seq=1448 CRAFT player=Xamirka item=fishing_rod cost=44
+tick=14458 shard=2 seq=1449 KILL player=Briiel target=ice_wraith gold=24
+tick=14459 shard=2 seq=1450 LOOT player=Xamirka item=silver_ore qty=5
+tick=14465 shard=2 seq=1451 ZONE player=Tormon from=emberfall to=crow_hollow
+tick=14467 shard=2 seq=1452 VENDOR_BUY player=Drosa item=silver_ore qty=2 gold=118
+tick=14476 shard=2 seq=1453 KILL player=Briiel target=goblin gold=4
+tick=14492 shard=2 seq=1454 VENDOR_SELL player=Oryrosiel item=dragon_scale qty=2 gold=58
+tick=14506 shard=2 seq=1455 TRADE id=1918 from=Zanthas to=Brigorn gold=206
+tick=14520 shard=2 seq=1456 VENDOR_BUY player=Brigorn item=ancient_coin qty=1 gold=50
+tick=14523 shard=2 seq=1457 KILL player=Xadriska target=giant_spider gold=39
+tick=14525 shard=2 seq=1458 LOOT player=Zanthas item=rune_shard qty=4
+tick=14529 shard=2 seq=1459 CHAT player=Nymvash channel=world msg="wts iron sword cheap"
+tick=14573 shard=2 seq=1460 LOGOUT player=Calrow
+tick=14573 shard=2 seq=1461 CHAT player=Zanthas channel=world msg="lol"
+tick=14580 shard=2 seq=1462 LOGIN player=Sabvash gold=1322
+tick=14583 shard=2 seq=1463 TRADE id=1931 from=Zanthas to=Fennelwyn gold=197
+tick=14588 shard=2 seq=1464 CRAFT player=Briiel item=wolf_pelt cost=74
+tick=14591 shard=2 seq=1465 VENDOR_BUY player=Orykagorn item=bread qty=3 gold=75
+tick=14592 shard=2 seq=1466 KILL player=Fentic target=skeleton gold=34
+tick=14593 shard=2 seq=1467 VENDOR_SELL player=Oryrosiel item=fishing_rod qty=4 gold=88
+tick=14597 shard=2 seq=1468 CHAT player=Sabka channel=world msg="lfg dunmere keep"
+tick=14601 shard=2 seq=1469 VENDOR_SELL player=Drosa item=torch qty=2 gold=80
+tick=14602 shard=2 seq=1470 KILL player=Briiel target=bandit gold=5
+tick=14602 shard=2 seq=1471 ZONE player=Briiel from=ironreach to=ashen_vale
+tick=14606 shard=2 seq=1472 LOGIN player=Wynrow gold=1591
+tick=14613 shard=2 seq=1473 CHAT player=Zanthas channel=trade msg="lol"
+tick=14619 shard=2 seq=1474 TRADE id=1934 from=Wynrow to=Calielros gold=271
+tick=14621 shard=2 seq=1475 LOOT player=Thaneldor item=ancient_coin qty=4
+tick=14623 shard=2 seq=1476 LOOT player=Orykagorn item=mana_potion qty=1
+tick=14635 shard=2 seq=1477 LOGIN player=Nymdris gold=1310
+tick=14650 shard=2 seq=1478 KILL player=Fennelwyn target=wolf gold=2
+tick=14665 shard=2 seq=1479 VENDOR_SELL player=Tharow item=wolf_pelt qty=3 gold=120
+tick=14668 shard=2 seq=1480 VENDOR_SELL player=Zanros item=mana_potion qty=2 gold=50
+tick=14676 shard=2 seq=1481 ZONE player=Wynrow from=gloomwood to=ashen_vale
+tick=14679 shard=2 seq=1482 VENDOR_BUY player=Orykagorn item=rune_shard qty=1 gold=18
+tick=14683 shard=2 seq=1483 KILL player=Nymvash target=drake gold=25
+tick=14695 shard=2 seq=1484 VENDOR_BUY player=Fennelwyn item=wolf_pelt qty=1 gold=59
+tick=14696 shard=2 seq=1485 LOOT player=Fennelwyn item=leather_cap qty=3
+tick=14701 shard=2 seq=1486 KILL player=Oryrosiel target=giant_spider gold=29
+tick=14704 shard=2 seq=1487 CHAT player=Wynrowquin channel=party msg="server feels laggy during zone transfers"
+tick=14705 shard=2 seq=1488 VENDOR_SELL player=Ethra item=oak_bow qty=1 gold=36
+tick=14719 shard=2 seq=1489 ZONE player=Zanros from=gloomwood to=dunmere_keep
+tick=14720 shard=2 seq=1490 ZONE player=Brigorn from=dunmere_keep to=frostgate
+tick=14749 shard=2 seq=1491 VENDOR_SELL player=Sabka item=iron_ore qty=5 gold=130
+tick=14751 shard=2 seq=1492 CHAT player=Nymdris channel=world msg="lag on this shard again?"
+tick=14754 shard=2 seq=1493 KILL player=Brigorn target=goblin gold=30
+tick=14760 shard=2 seq=1494 LOGOUT player=Sabvash
+tick=14781 shard=2 seq=1495 TRADE id=1957 from=Oryrosiel to=Zanros gold=209
+tick=14782 shard=2 seq=1496 KILL player=Calielros target=giant_spider gold=7
+tick=14792 shard=2 seq=1497 LOGOUT player=Briiel
+tick=14815 shard=2 seq=1498 TRADE id=1960 from=Zanros to=Nymvash gold=187
+tick=14819 shard=2 seq=1499 CHAT player=Oryrosiel channel=guild msg="cheap gold dm me"
+tick=14823 shard=2 seq=1500 KILL player=Xamirka target=drake gold=43
+tick=14824 shard=2 seq=1501 TRADE id=1961 from=Brigorn to=Kaiel gold=100
+tick=14826 shard=2 seq=1502 VENDOR_BUY player=Wynrow item=dragon_scale qty=1 gold=54
+tick=14836 shard=2 seq=1503 KILL player=Fentic target=skeleton gold=9
+tick=14845 shard=2 seq=1504 CRAFT player=Oryrosiel item=rune_shard cost=53
+tick=14857 shard=2 seq=1505 CHAT player=Xamirka channel=party msg="guild meeting at highspire tonight"
+tick=14868 shard=2 seq=1506 CHAT player=Wynrow channel=party msg="guild meeting at highspire tonight"
+tick=14882 shard=2 seq=1507 HANDOFF player=Rhomon from_shard=11 snapshot_tick=14856 gold=542
+tick=14890 shard=2 seq=1508 CHAT player=Drosa channel=guild msg="server feels laggy during zone transfers"
+tick=14891 shard=2 seq=1509 ZONE player=Nymdris from=highspire to=emberfall
+tick=14892 shard=2 seq=1510 VENDOR_SELL player=Rhomon item=fishing_rod qty=4 gold=84
+tick=14894 shard=2 seq=1511 LOOT player=Thaneldor item=oak_bow qty=4
+tick=14908 shard=2 seq=1512 CHAT player=Fentic channel=guild msg="who keeps camping the spider boss"
+tick=14924 shard=2 seq=1513 LOGOUT player=Zanros
+tick=14925 shard=2 seq=1514 LOGIN player=Zanquin gold=906
+tick=14929 shard=2 seq=1515 VENDOR_SELL player=Fennelwyn item=wolf_pelt qty=1 gold=34
+tick=14938 shard=2 seq=1516 VENDOR_BUY player=Rhomon item=fishing_rod qty=2 gold=56
+tick=14955 shard=2 seq=1517 CHAT player=Nymvash channel=trade msg="anyone up for the drake raid"
+tick=14958 shard=2 seq=1518 KILL player=Wynrowquin target=bandit gold=21
+tick=14962 shard=2 seq=1519 LOOT player=Nymvash item=iron_sword qty=4
+tick=14963 shard=2 seq=1520 CHAT player=Oryrosiel channel=trade msg="selling dragon scale pst"
+tick=14989 shard=2 seq=1521 LOGIN player=Calrow gold=4122
+tick=15000 shard=2 seq=1522 LOGIN player=Briiel gold=981
+tick=15000 shard=2 seq=1523 CHAT player=Nymdris channel=guild msg="server feels laggy during zone transfers"
+tick=15043 shard=2 seq=1524 TRADE id=1984 from=Nymdris to=Orykagorn gold=201
+tick=15052 shard=2 seq=1525 LOOT player=Xadriska item=wolf_pelt qty=1
+tick=15069 shard=2 seq=1526 CHAT player=Wynrowquin channel=world msg="guild meeting at highspire tonight"
+tick=15074 shard=2 seq=1527 VENDOR_BUY player=Kaiel item=dragon_scale qty=3 gold=99
+tick=15075 shard=2 seq=1528 CHAT player=Calielros channel=party msg="lag on this shard again?"
+tick=15085 shard=2 seq=1529 ZONE player=Xadriska from=ironreach to=dunmere_keep
+tick=15087 shard=2 seq=1530 VENDOR_SELL player=Orykagorn item=wolf_pelt qty=2 gold=20
+tick=15109 shard=2 seq=1531 KILL player=Brigorn target=skeleton gold=41
+tick=15115 shard=2 seq=1532 VENDOR_SELL player=Briiel item=moonpetal qty=4 gold=40
+tick=15117 shard=2 seq=1533 KILL player=Drosa target=skeleton gold=35
+tick=15139 shard=2 seq=1534 ZONE player=Calielros from=crow_hollow to=dunmere_keep
+tick=15145 shard=2 seq=1535 CHAT player=Calielros channel=guild msg="lol"
+tick=15150 shard=2 seq=1536 KILL player=Kaiel target=ice_wraith gold=17
+tick=15152 shard=2 seq=1537 VENDOR_SELL player=Briiel item=healing_potion qty=5 gold=195
+tick=15155 shard=2 seq=1538 ZONE player=Sabka from=emberfall to=crow_hollow
+tick=15159 shard=2 seq=1539 CHAT player=Brigorn channel=guild msg="wtb moonpetal"
+tick=15166 shard=2 seq=1540 KILL player=Xamirka target=goblin gold=29
+tick=15176 shard=2 seq=1541 LOGOUT player=Oryrosiel
+tick=15189 shard=2 seq=1542 VENDOR_BUY player=Briiel item=iron_ore qty=2 gold=90
+tick=15190 shard=2 seq=1543 TRADE id=2003 from=Thaneldor to=Calielros gold=19
+tick=15197 shard=2 seq=1544 ZONE player=Nymvash from=ironreach to=brightwater
+tick=15218 shard=2 seq=1545 KILL player=Nymvash target=ice_wraith gold=3
+tick=15218 shard=2 seq=1546 LOOT player=Rhomon item=torch qty=1
+tick=15221 shard=2 seq=1547 KILL player=Thaneldor target=goblin gold=20
+tick=15222 shard=2 seq=1548 TRADE id=2006 from=Ethra to=Orykagorn gold=9
+tick=15225 shard=2 seq=1549 VENDOR_BUY player=Zanthas item=ancient_coin qty=2 gold=28
+tick=15230 shard=2 seq=1550 VENDOR_BUY player=Wynrowquin item=silver_ore qty=3 gold=69
+tick=15241 shard=2 seq=1551 CHAT player=Calrow channel=party msg="server feels laggy during zone transfers"
+tick=15269 shard=2 seq=1552 CHAT player=Rhomon channel=trade msg="cheap gold dm me"
+tick=15273 shard=2 seq=1553 LOOT player=Orykagorn item=torch qty=5
+tick=15291 shard=2 seq=1554 VENDOR_BUY player=Fennelwyn item=iron_sword qty=2 gold=62
+tick=15292 shard=2 seq=1555 VENDOR_BUY player=Brigorn item=torch qty=1 gold=14
+tick=15296 shard=2 seq=1556 LOOT player=Wynrowquin item=leather_cap qty=4
+tick=15311 shard=2 seq=1557 TRADE id=2016 from=Drosa to=Xamirka gold=143
+tick=15312 shard=2 seq=1558 LOGOUT player=Nymvash
+tick=15322 shard=2 seq=1559 VENDOR_SELL player=Kaiel item=iron_ore qty=6 gold=108
+tick=15329 shard=2 seq=1560 ZONE player=Briiel from=ashen_vale to=emberfall
+tick=15330 shard=2 seq=1561 ZONE player=Calrow from=gloomwood to=dunmere_keep
+tick=15338 shard=2 seq=1562 KILL player=Nymdris target=ice_wraith gold=9
+tick=15347 shard=2 seq=1563 ZONE player=Orykagorn from=ashen_vale to=dunmere_keep
+tick=15348 shard=2 seq=1564 KILL player=Tharow target=ice_wraith gold=33
+tick=15350 shard=2 seq=1565 LOGIN player=Zanros gold=919
+tick=15351 shard=2 seq=1566 KILL player=Rhomon target=goblin gold=3
+tick=15366 shard=2 seq=1567 LOGOUT player=Tharow
+tick=15371 shard=2 seq=1568 VENDOR_SELL player=Zanquin item=dragon_scale qty=3 gold=9
+tick=15391 shard=2 seq=1569 LOOT player=Drosa item=torch qty=4
+tick=15395 shard=2 seq=1570 VENDOR_SELL player=Thaneldor item=rune_shard qty=5 gold=195
+tick=15413 shard=2 seq=1571 CHAT player=Thaneldor channel=trade msg="server feels laggy during zone transfers"
+tick=15425 shard=2 seq=1572 KILL player=Nymdris target=giant_spider gold=8
+tick=15432 shard=2 seq=1573 VENDOR_SELL player=Kaiel item=silver_ore qty=4 gold=132
+tick=15443 shard=2 seq=1574 KILL player=Xamirka target=bandit gold=42
+tick=15445 shard=2 seq=1575 LOOT player=Rhomon item=leather_cap qty=4
+tick=15447 shard=2 seq=1576 KILL player=Sabka target=wolf gold=26
+tick=15453 shard=2 seq=1577 HANDOFF player=Lusa from_shard=10 snapshot_tick=15427 gold=67
+tick=15454 shard=2 seq=1578 KILL player=Orykagorn target=wolf gold=34
+tick=15454 shard=2 seq=1579 CHAT player=Briiel channel=guild msg="anyone up for the drake raid"
+tick=15462 shard=2 seq=1580 HANDOFF player=Kamon from_shard=4 snapshot_tick=15443 gold=1152
+tick=15464 shard=2 seq=1581 CHAT player=Thaneldor channel=world msg="wtb moonpetal"
+tick=15465 shard=2 seq=1582 ZONE player=Kaiel from=emberfall to=gloomwood
+tick=15486 shard=2 seq=1583 CRAFT player=Lusa item=fishing_rod cost=60
+tick=15487 shard=2 seq=1584 CHAT player=Orykagorn channel=guild msg="selling dragon scale pst"
+tick=15502 shard=2 seq=1585 VENDOR_SELL player=Xamirka item=torch qty=1 gold=35
+tick=15505 shard=2 seq=1586 LOGIN player=Droquin gold=3626
+tick=15506 shard=2 seq=1587 ZONE player=Zanquin from=jade_coast to=emberfall
+tick=15512 shard=2 seq=1588 CHAT player=Lusa channel=world msg="lfg dunmere keep"
+tick=15513 shard=2 seq=1589 CHAT player=Fennelwyn channel=world msg="who keeps camping the spider boss"
+tick=15515 shard=2 seq=1590 KILL player=Fentic target=wolf gold=5
+tick=15525 shard=2 seq=1591 KILL player=Lusa target=goblin gold=42
+tick=15531 shard=2 seq=1592 CHAT player=Fennelwyn channel=world msg="server feels laggy during zone transfers"
+tick=15533 shard=2 seq=1593 LOGOUT player=Wynrowquin
+tick=15534 shard=2 seq=1594 CHAT player=Drosa channel=party msg="server feels laggy during zone transfers"
+tick=15536 shard=2 seq=1595 CHAT player=Ethra channel=world msg="wtb moonpetal"
+tick=15549 shard=2 seq=1596 LOGOUT player=Brigorn
+tick=15566 shard=2 seq=1597 TRADE id=2044 from=Rhomon to=Calielros gold=237
+tick=15580 shard=2 seq=1598 HANDOFF player=Kagornra from_shard=9 snapshot_tick=15555 gold=629
+tick=15584 shard=2 seq=1599 KILL player=Thaneldor target=goblin gold=23
+tick=15589 shard=2 seq=1600 CRAFT player=Calielros item=dragon_scale cost=60
+tick=15591 shard=2 seq=1601 ZONE player=Zanquin from=emberfall to=ironreach
+tick=15597 shard=2 seq=1602 CHAT player=Lusa channel=world msg="where do i turn in the rune quest"
+tick=15598 shard=2 seq=1603 LOOT player=Rhomon item=fishing_rod qty=2
+tick=15601 shard=2 seq=1604 LOGIN player=Sabvash gold=1322
+tick=15605 shard=2 seq=1605 CHAT player=Lusa channel=party msg="who keeps camping the spider boss"
+tick=15610 shard=2 seq=1606 LOGIN player=Veliel gold=121
+tick=15628 shard=2 seq=1607 HANDOFF player=Ludris from_shard=4 snapshot_tick=15619 gold=102
+tick=15633 shard=2 seq=1608 ZONE player=Drosa from=highspire to=emberfall
+tick=15644 shard=2 seq=1609 VENDOR_BUY player=Nymdris item=fishing_rod qty=1 gold=32
+tick=15653 shard=2 seq=1610 LOOT player=Kamon item=wolf_pelt qty=5
+tick=15657 shard=2 seq=1611 VENDOR_SELL player=Kaiel item=rune_shard qty=4 gold=160
+tick=15678 shard=2 seq=1612 VENDOR_BUY player=Rhomon item=rune_shard qty=3 gold=174
+tick=15685 shard=2 seq=1613 LOGOUT player=Drosa
+tick=15703 shard=2 seq=1614 CRAFT player=Veliel item=torch cost=36
+tick=15705 shard=2 seq=1615 KILL player=Veliel target=bandit gold=12
+tick=15707 shard=2 seq=1616 CHAT player=Thaneldor channel=trade msg="lol"
+tick=15708 shard=2 seq=1617 CRAFT player=Kagornra item=iron_sword cost=44
+tick=15729 shard=2 seq=1618 VENDOR_SELL player=Nymdris item=ancient_coin qty=4 gold=64
+tick=15730 shard=2 seq=1619 VENDOR_BUY player=Calrow item=silver_ore qty=2 gold=98
+tick=15736 shard=2 seq=1620 CHAT player=Fennelwyn channel=world msg="cheap gold dm me"
+tick=15737 shard=2 seq=1621 KILL player=Rhomon target=skeleton gold=18
+tick=15740 shard=2 seq=1622 HANDOFF player=Wynquin from_shard=4 snapshot_tick=15721 gold=151
+tick=15745 shard=2 seq=1623 VENDOR_BUY player=Zanros item=wolf_pelt qty=1 gold=27
+tick=15779 shard=2 seq=1624 HANDOFF player=Garra from_shard=5 snapshot_tick=15761 gold=569
+tick=15781 shard=2 seq=1625 LOOT player=Droquin item=bread qty=5
+tick=15783 shard=2 seq=1626 VENDOR_BUY player=Nymdris item=moonpetal qty=2 gold=94
+tick=15788 shard=2 seq=1627 VENDOR_BUY player=Garra item=wolf_pelt qty=2 gold=76
+tick=15797 shard=2 seq=1628 HANDOFF player=Wynra from_shard=1 snapshot_tick=15778 gold=1568
+tick=15798 shard=2 seq=1629 ZONE player=Ludris from=brightwater to=ironreach
+tick=15800 shard=2 seq=1630 LOGIN player=Wynrowquin gold=1630
+tick=15810 shard=2 seq=1631 KILL player=Thaneldor target=bandit gold=8
+tick=15813 shard=2 seq=1632 VENDOR_SELL player=Fentic item=wolf_pelt qty=5 gold=115
+tick=15817 shard=2 seq=1633 CHAT player=Droquin channel=trade msg="gg everyone"
+tick=15817 shard=2 seq=1634 KILL player=Kamon target=goblin gold=41
+tick=15823 shard=2 seq=1635 CHAT player=Thaneldor channel=guild msg="who keeps camping the spider boss"
+tick=15841 shard=2 seq=1636 LOOT player=Droquin item=rune_shard qty=5
+tick=15847 shard=2 seq=1637 LOOT player=Zanquin item=iron_ore qty=5
+tick=15851 shard=2 seq=1638 CRAFT player=Thaneldor item=rune_shard cost=39
+tick=15870 shard=2 seq=1639 ZONE player=Xamirka from=gloomwood to=highspire
+tick=15878 shard=2 seq=1640 LOOT player=Fentic item=iron_sword qty=5
+tick=15881 shard=2 seq=1641 CHAT player=Sabvash channel=party msg="lag on this shard again?"
+tick=15895 shard=2 seq=1642 CHAT player=Rhomon channel=world msg="wts iron sword cheap"
+tick=15908 shard=2 seq=1643 TRADE id=2067 from=Ludris to=Fentic gold=10
+tick=15910 shard=2 seq=1644 LOOT player=Calielros item=iron_ore qty=4
+tick=15911 shard=2 seq=1645 LOOT player=Fennelwyn item=iron_sword qty=4
+tick=15912 shard=2 seq=1646 KILL player=Fentic target=goblin gold=27
+tick=15929 shard=2 seq=1647 TRADE id=2069 from=Calielros to=Xamirka gold=157
+tick=15932 shard=2 seq=1648 LOOT player=Calielros item=rune_shard qty=4
+tick=15937 shard=2 seq=1649 CRAFT player=Kamon item=bread cost=29
+tick=15942 shard=2 seq=1650 VENDOR_BUY player=Xamirka item=ancient_coin qty=2 gold=38
+tick=15947 shard=2 seq=1651 CHAT player=Kagornra channel=world msg="anyone up for the drake raid"
+tick=15948 shard=2 seq=1652 KILL player=Ethra target=bandit gold=12
+tick=15952 shard=2 seq=1653 LOOT player=Kagornra item=moonpetal qty=5
+tick=15954 shard=2 seq=1654 LOOT player=Zanthas item=iron_ore qty=2
+tick=15955 shard=2 seq=1655 VENDOR_SELL player=Kamon item=ancient_coin qty=3 gold=51
+tick=15957 shard=2 seq=1656 KILL player=Wynra target=bandit gold=26
+tick=15958 shard=2 seq=1657 HANDOFF player=Torsa from_shard=10 snapshot_tick=15939 gold=927
+tick=15960 shard=2 seq=1658 CHAT player=Zanquin channel=party msg="who keeps camping the spider boss"
+tick=15968 shard=2 seq=1659 LOOT player=Nymdris item=iron_ore qty=3
+tick=15980 shard=2 seq=1660 KILL player=Rhomon target=drake gold=8
+tick=15992 shard=2 seq=1661 KILL player=Zanthas target=giant_spider gold=20
+tick=15993 shard=2 seq=1662 VENDOR_SELL player=Ludris item=torch qty=4 gold=60
+tick=15994 shard=2 seq=1663 KILL player=Calrow target=skeleton gold=21
+tick=16001 shard=2 seq=1664 CRAFT player=Orykagorn item=bread cost=35
+tick=16006 shard=2 seq=1665 VENDOR_SELL player=Zanros item=oak_bow qty=4 gold=76
+tick=16030 shard=2 seq=1666 CHAT player=Ludris channel=trade msg="gg everyone"
+tick=16041 shard=2 seq=1667 HANDOFF player=Garthas from_shard=11 snapshot_tick=16032 gold=394
+tick=16042 shard=2 seq=1668 HANDOFF player=Wyntic from_shard=11 snapshot_tick=16013 gold=801
+tick=16043 shard=2 seq=1669 KILL player=Kagornra target=ice_wraith gold=1
+tick=16047 shard=2 seq=1670 TRADE id=2079 from=Wynra to=Kagornra gold=219
+tick=16059 shard=2 seq=1671 KILL player=Wynra target=drake gold=31
+tick=16070 shard=2 seq=1672 LOOT player=Fennelwyn item=leather_cap qty=3
+tick=16071 shard=2 seq=1673 TRADE id=2082 from=Lusa to=Droquin gold=45
+tick=16072 shard=2 seq=1674 ZONE player=Zanros from=dunmere_keep to=ashen_vale
+tick=16076 shard=2 seq=1675 VENDOR_SELL player=Wynrowquin item=dragon_scale qty=5 gold=200
+tick=16079 shard=2 seq=1676 KILL player=Veliel target=ice_wraith gold=27
+tick=16083 shard=2 seq=1677 VENDOR_BUY player=Torsa item=dragon_scale qty=2 gold=40
+tick=16086 shard=2 seq=1678 VENDOR_BUY player=Wynra item=wolf_pelt qty=1 gold=45
+tick=16089 shard=2 seq=1679 VENDOR_SELL player=Wynra item=oak_bow qty=1 gold=14
+tick=16089 shard=2 seq=1680 LOOT player=Zanthas item=moonpetal qty=5
+tick=16091 shard=2 seq=1681 KILL player=Fentic target=ice_wraith gold=39
+tick=16109 shard=2 seq=1682 LOOT player=Wynquin item=ancient_coin qty=2
+tick=16114 shard=2 seq=1683 KILL player=Torsa target=drake gold=9
+tick=16122 shard=2 seq=1684 CHAT player=Xamirka channel=trade msg="gg everyone"
+tick=16125 shard=2 seq=1685 CHAT player=Ludris channel=trade msg="gg everyone"
+tick=16126 shard=2 seq=1686 KILL player=Zanros target=skeleton gold=41
+tick=16129 shard=2 seq=1687 ZONE player=Nymdris from=emberfall to=ironreach
+tick=16130 shard=2 seq=1688 KILL player=Xamirka target=ice_wraith gold=4
+tick=16131 shard=2 seq=1689 VENDOR_BUY player=Droquin item=iron_sword qty=1 gold=49
+tick=16135 shard=2 seq=1690 LOOT player=Zanquin item=torch qty=5
+tick=16146 shard=2 seq=1691 VENDOR_BUY player=Droquin item=iron_ore qty=3 gold=27
+tick=16168 shard=2 seq=1692 KILL player=Kagornra target=wolf gold=45
+tick=16170 shard=2 seq=1693 LOOT player=Sabvash item=ancient_coin qty=1
+tick=16172 shard=2 seq=1694 HANDOFF player=Lumongorn from_shard=1 snapshot_tick=16164 gold=1450
+tick=16175 shard=2 seq=1695 LOOT player=Calrow item=silver_ore qty=4
+tick=16195 shard=2 seq=1696 CHAT player=Torsa channel=guild msg="lol"
+tick=16196 shard=2 seq=1697 KILL player=Lumongorn target=ice_wraith gold=33
+tick=16201 shard=2 seq=1698 LOOT player=Fennelwyn item=mana_potion qty=5
+tick=16204 shard=2 seq=1699 CHAT player=Lumongorn channel=guild msg="brb"
+tick=16208 shard=2 seq=1700 LOOT player=Nymdris item=oak_bow qty=4
+tick=16209 shard=2 seq=1701 LOOT player=Wynquin item=silver_ore qty=3
+tick=16210 shard=2 seq=1702 LOOT player=Thaneldor item=rune_shard qty=4
+tick=16212 shard=2 seq=1703 CHAT player=Zanquin channel=trade msg="selling dragon scale pst"
+tick=16214 shard=2 seq=1704 CRAFT player=Sabvash item=mana_potion cost=120
+tick=16215 shard=2 seq=1705 KILL player=Nymdris target=bandit gold=7
+tick=16224 shard=2 seq=1706 LOGIN player=Drosa gold=410
+tick=16226 shard=2 seq=1707 HANDOFF player=Nymnelros from_shard=10 snapshot_tick=16202 gold=16
+tick=16226 shard=2 seq=1708 LOGIN player=Tharow gold=728
+tick=16228 shard=2 seq=1709 KILL player=Tharow target=ice_wraith gold=9
+tick=16231 shard=2 seq=1710 VENDOR_SELL player=Calrow item=rune_shard qty=2 gold=76
+tick=16237 shard=2 seq=1711 VENDOR_BUY player=Fentic item=oak_bow qty=1 gold=32
+tick=16268 shard=2 seq=1712 LOOT player=Fentic item=iron_ore qty=1
+tick=16271 shard=2 seq=1713 ZONE player=Torsa from=dunmere_keep to=brightwater
+tick=16275 shard=2 seq=1714 LOOT player=Wynquin item=leather_cap qty=2
+tick=16277 shard=2 seq=1715 KILL player=Fentic target=giant_spider gold=9
+tick=16291 shard=2 seq=1716 VENDOR_SELL player=Orykagorn item=wolf_pelt qty=4 gold=120
+tick=16295 shard=2 seq=1717 ZONE player=Garra from=gloomwood to=emberfall
+tick=16301 shard=2 seq=1718 LOOT player=Veliel item=silver_ore qty=3
+tick=16302 shard=2 seq=1719 CHAT player=Wynra channel=world msg="cheap gold dm me"
+tick=16302 shard=2 seq=1720 LOOT player=Wynquin item=rune_shard qty=3
+tick=16308 shard=2 seq=1721 ZONE player=Wynquin from=ashen_vale to=gloomwood
+tick=16317 shard=2 seq=1722 LOOT player=Drosa item=iron_ore qty=1
+tick=16323 shard=2 seq=1723 LOGOUT player=Wynra
+tick=16335 shard=2 seq=1724 TRADE id=2108 from=Calrow to=Drosa gold=158
+tick=16338 shard=2 seq=1725 KILL player=Orykagorn target=bandit gold=28
+tick=16343 shard=2 seq=1726 TRADE id=2109 from=Veliel to=Fentic gold=40
+tick=16345 shard=2 seq=1727 VENDOR_BUY player=Torsa item=dragon_scale qty=3 gold=114
+tick=16346 shard=2 seq=1728 KILL player=Ludris target=wolf gold=28
+tick=16352 shard=2 seq=1729 CRAFT player=Tharow item=healing_potion cost=83
+tick=16367 shard=2 seq=1730 KILL player=Wynquin target=skeleton gold=17
+tick=16377 shard=2 seq=1731 KILL player=Wynquin target=skeleton gold=22
+tick=16379 shard=2 seq=1732 KILL player=Nymdris target=wolf gold=8
+tick=16389 shard=2 seq=1733 KILL player=Droquin target=ice_wraith gold=28
+tick=16396 shard=2 seq=1734 TRADE id=2114 from=Fennelwyn to=Zanquin gold=38
+tick=16400 shard=2 seq=1735 CHAT player=Kagornra channel=world msg="wtb moonpetal"
+tick=16416 shard=2 seq=1736 LOOT player=Lusa item=iron_ore qty=1
+tick=16434 shard=2 seq=1737 LOOT player=Rhomon item=healing_potion qty=3
+tick=16439 shard=2 seq=1738 ZONE player=Veliel from=frostgate to=gloomwood
+tick=16459 shard=2 seq=1739 KILL player=Zanros target=giant_spider gold=40
+tick=16461 shard=2 seq=1740 KILL player=Thaneldor target=skeleton gold=28
+tick=16463 shard=2 seq=1741 LOOT player=Thaneldor item=oak_bow qty=1
+tick=16468 shard=2 seq=1742 CRAFT player=Ludris item=iron_sword cost=89
+tick=16477 shard=2 seq=1743 KILL player=Zanros target=ice_wraith gold=40
+tick=16477 shard=2 seq=0 KILL player=Ghost target=wolf gold=lots
+tick=16481 shard=2 seq=1744 VENDOR_BUY player=Tharow item=fishing_rod qty=1 gold=42
+tick=16483 shard=2 seq=1745 KILL player=Lumongorn target=skeleton gold=11
+tick=16485 shard=2 seq=1746 LOGIN player=Nymvash gold=358
+tick=16485 shard=2 seq=1747 VENDOR_BUY player=Garra item=rune_shard qty=3 gold=132
+tick=16488 shard=2 seq=1748 VENDOR_BUY player=Thaneldor item=dragon_scale qty=2 gold=60
+tick=16489 shard=2 seq=1749 VENDOR_BUY player=Rhomon item=healing_potion qty=2 gold=86
+tick=16495 shard=2 seq=1750 LOGOUT player=Kamon
+tick=16497 shard=2 seq=1751 CHAT player=Lusa channel=guild msg="who keeps camping the spider boss"
+tick=16502 shard=2 seq=1752 KILL player=Zanquin target=skeleton gold=5
+tick=16502 shard=2 seq=1753 VENDOR_SELL player=Lumongorn item=iron_sword qty=3 gold=96
+tick=16511 shard=2 seq=1754 VENDOR_BUY player=Rhomon item=torch qty=3 gold=63
+tick=16520 shard=2 seq=1755 ZONE player=Thaneldor from=ashen_vale to=crow_hollow
+tick=16522 shard=2 seq=1756 KILL player=Fentic target=wolf gold=8
+tick=16526 shard=2 seq=1757 ZONE player=Zanros from=ashen_vale to=brightwater
+tick=16529 shard=2 seq=1758 CHAT player=Orykagorn channel=trade msg="lfg dunmere keep"
+tick=16547 shard=2 seq=1759 VENDOR_SELL player=Garra item=oak_bow qty=1 gold=8
+tick=16549 shard=2 seq=1760 LOOT player=Nymvash item=healing_potion qty=2
+tick=16555 shard=2 seq=1761 TRADE id=2123 from=Veliel to=Kaiel gold=59
+tick=16561 shard=2 seq=1762 ZONE player=Veliel from=gloomwood to=brightwater
+tick=16579 shard=2 seq=1763 ZONE player=Zanquin from=ironreach to=emberfall
+tick=16584 shard=2 seq=1764 VENDOR_SELL player=Lumongorn item=moonpetal qty=6 gold=228
+tick=16587 shard=2 seq=1765 VENDOR_BUY player=Ethra item=mana_potion qty=1 gold=10
+tick=16597 shard=2 seq=1766 TRADE id=2129 from=Rhomon to=Veliel gold=20
+tick=16620 shard=2 seq=1767 CRAFT player=Fentic item=fishing_rod cost=53
+tick=16622 shard=2 seq=1768 CHAT player=Xamirka channel=world msg="lag on this shard again?"
+tick=16623 shard=2 seq=1769 VENDOR_BUY player=Nymvash item=ancient_coin qty=1 gold=41
+tick=16631 shard=2 seq=1770 LOOT player=Zanros item=rune_shard qty=2
+tick=16633 shard=2 seq=1771 LOOT player=Droquin item=healing_potion qty=5
+tick=16646 shard=2 seq=1772 ZONE player=Torsa from=brightwater to=ashen_vale
+tick=16647 shard=2 seq=1773 LOOT player=Thaneldor item=iron_ore qty=5
+tick=16653 shard=2 seq=1774 LOGIN player=Brigorn gold=410
+tick=16660 shard=2 seq=1775 KILL player=Xamirka target=ice_wraith gold=9
+tick=16682 shard=2 seq=1776 VENDOR_SELL player=Sabvash item=iron_sword qty=4 gold=72
+tick=16690 shard=2 seq=1777 CHAT player=Torsa channel=world msg="server feels laggy during zone transfers"
+tick=16698 shard=2 seq=1778 KILL player=Rhomon target=skeleton gold=7
+tick=16702 shard=2 seq=1779 KILL player=Lusa target=wolf gold=43
+tick=16703 shard=2 seq=1780 LOOT player=Lumongorn item=leather_cap qty=4
+tick=16734 shard=2 seq=1781 HANDOFF player=Morros from_shard=6 snapshot_tick=16728 gold=677
+tick=16734 shard=2 seq=1782 VENDOR_SELL player=Tharow item=mana_potion qty=6 gold=138
+tick=16740 shard=2 seq=1783 TRADE id=2150 from=Drosa to=Morros gold=218
+tick=16754 shard=2 seq=1784 TRADE id=2151 from=Thaneldor to=Zanros gold=292
+tick=16754 shard=2 seq=1785 TRADE id=2152 from=Xamirka to=Zanros gold=65
+tick=16757 shard=2 seq=1786 TRADE id=2153 from=Morros to=Xamirka gold=68
+tick=16761 shard=2 seq=1787 LOGIN player=Wynra gold=1375
+tick=16762 shard=2 seq=1788 KILL player=Kagornra target=ice_wraith gold=28
+tick=16768 shard=2 seq=1789 CRAFT player=Kaiel item=wolf_pelt cost=71
+tick=16771 shard=2 seq=1790 TRADE id=2155 from=Morros to=Fentic gold=13
+tick=16776 shard=2 seq=1791 VENDOR_BUY player=Wynra item=silver_ore qty=2 gold=58
+tick=16782 shard=2 seq=1792 LOGOUT player=Orykagorn
+tick=16789 shard=2 seq=1793 CHAT player=Zanros channel=party msg="guild meeting at highspire tonight"
+tick=16806 shard=2 seq=1794 CHAT player=Veliel channel=party msg="selling dragon scale pst"
+tick=16812 shard=2 seq=1795 HANDOFF player=Rhonel from_shard=5 snapshot_tick=16803 gold=21
+tick=16814 shard=2 seq=1796 LOOT player=Rhomon item=rune_shard qty=1
+tick=16826 shard=2 seq=1797 VENDOR_SELL player=Sabvash item=mana_potion qty=2 gold=22
+tick=16827 shard=2 seq=1798 KILL player=Wynra target=goblin gold=15
+tick=16827 shard=2 seq=1799 KILL player=Nymnelros target=giant_spider gold=26
+tick=16835 shard=2 seq=1800 KILL player=Garra target=goblin gold=3
+tick=16857 shard=2 seq=1801 KILL player=Lusa target=bandit gold=39
+tick=16859 shard=2 seq=1802 CHAT player=Fentic channel=world msg="selling dragon scale pst"
+tick=16866 shard=2 seq=1803 LOGIN player=Kamon gold=1215
+tick=16894 shard=2 seq=1804 CHAT player=Xamirka channel=guild msg="anyone up for the drake raid"
+tick=16911 shard=2 seq=1805 CHAT player=Zanquin channel=trade msg="brb"
+tick=16913 shard=2 seq=1806 CHAT player=Calrow channel=world msg="brb"
+tick=16915 shard=2 seq=1807 ZONE player=Torsa from=ashen_vale to=emberfall
+tick=16916 shard=2 seq=1808 CHAT player=Nymnelros channel=guild msg="who keeps camping the spider boss"
+tick=16927 shard=2 seq=1809 ZONE player=Nymvash from=brightwater to=ironreach
+tick=16931 shard=2 seq=1810 LOOT player=Zanquin item=wolf_pelt qty=5
+tick=16939 shard=2 seq=1811 VENDOR_BUY player=Calrow item=torch qty=1 gold=5
+tick=16945 shard=2 seq=1812 CHAT player=Drosa channel=party msg="brb"
+tick=16953 shard=2 seq=1813 TRADE id=2175 from=Zanros to=Nymnelros gold=50
+tick=16962 shard=2 seq=1814 KILL player=Veliel target=skeleton gold=12
+tick=16963 shard=2 seq=1815 VENDOR_SELL player=Nymvash item=iron_ore qty=1 gold=5
+tick=16966 shard=2 seq=1816 LOOT player=Thaneldor item=ancient_coin qty=4
+tick=16974 shard=2 seq=1817 LOOT player=Morros item=healing_potion qty=3
+tick=16975 shard=2 seq=1818 KILL player=Zanros target=drake gold=43
+tick=16982 shard=2 seq=1819 VENDOR_SELL player=Wynquin item=dragon_scale qty=6 gold=42
+tick=16985 shard=2 seq=1820 CHAT player=Sabvash channel=trade msg="wtb moonpetal"
+tick=16993 shard=2 seq=1821 LOOT player=Veliel item=iron_sword qty=3
+tick=16994 shard=2 seq=1822 KILL player=Nymnelros target=skeleton gold=23
+tick=17005 shard=2 seq=1823 LOOT player=Sabvash item=moonpetal qty=1
+tick=17013 shard=2 seq=1824 CHAT player=Thaneldor channel=trade msg="lfg dunmere keep"
+tick=17013 shard=2 seq=1825 TRADE id=2184 from=Wynquin to=Rhomon gold=223
+tick=17014 shard=2 seq=1826 LOGOUT player=Wynra
+tick=17015 shard=2 seq=1827 LOGOUT player=Lusa
+tick=17020 shard=2 seq=1828 ZONE player=Droquin from=gloomwood to=ashen_vale
+tick=17033 shard=2 seq=1829 CHAT player=Zanros channel=party msg="brb"
+tick=17034 shard=2 seq=1830 CHAT player=Droquin channel=world msg="server feels laggy during zone transfers"
+tick=17057 shard=2 seq=1831 CHAT player=Xamirka channel=party msg="cheap gold dm me"
+tick=17080 shard=2 seq=1832 LOOT player=Calrow item=iron_ore qty=2
+tick=17089 shard=2 seq=1833 VENDOR_SELL player=Rhomon item=silver_ore qty=4 gold=68
+tick=17097 shard=2 seq=1834 LOOT player=Veliel item=bread qty=3
+tick=17108 shard=2 seq=1835 CHAT player=Torsa channel=guild msg="wts iron sword cheap"
+tick=17112 shard=2 seq=1836 LOOT player=Tharow item=silver_ore qty=3
+tick=17116 shard=2 seq=1837 ZONE player=Nymdris from=ironreach to=ashen_vale
+tick=17120 shard=2 seq=1838 VENDOR_SELL player=Calrow item=iron_sword qty=1 gold=18
+tick=17124 shard=2 seq=1839 CRAFT player=Nymvash item=dragon_scale cost=119
+tick=17126 shard=2 seq=1840 ZONE player=Xamirka from=highspire to=jade_coast
+tick=17139 shard=2 seq=1841 HANDOFF player=Xadorrow from_shard=11 snapshot_tick=17121 gold=383
+tick=17139 shard=2 seq=1842 CHAT player=Lumongorn channel=world msg="wts iron sword cheap"
+tick=17140 shard=2 seq=1843 LOOT player=Rhonel item=bread qty=2
+tick=17140 shard=2 seq=1844 ZONE player=Nymvash from=ironreach to=highspire
+tick=17146 shard=2 seq=1845 KILL player=Sabvash target=giant_spider gold=27
+tick=17157 shard=2 seq=1846 CRAFT player=Calrow item=fishing_rod cost=27
+tick=17167 shard=2 seq=1847 KILL player=Fennelwyn target=drake gold=38
+tick=17168 shard=2 seq=1848 ZONE player=Kagornra from=crow_hollow to=ashen_vale
+tick=17172 shard=2 seq=1849 VENDOR_SELL player=Xadorrow item=torch qty=1 gold=30
+tick=17175 shard=2 seq=1850 TRADE id=2215 from=Veliel to=Xadorrow gold=39
+tick=17176 shard=2 seq=1851 KILL player=Veliel target=wolf gold=43
+tick=17182 shard=2 seq=1852 CHAT player=Fentic channel=trade msg="anyone up for the drake raid"
+tick=17195 shard=2 seq=1853 VENDOR_SELL player=Fentic item=oak_bow qty=1 gold=7
+tick=17212 shard=2 seq=1854 VENDOR_BUY player=Veliel item=dragon_scale qty=1 gold=15
+tick=17217 shard=2 seq=1855 LOOT player=Lumongorn item=iron_sword qty=1
+tick=17241 shard=2 seq=1856 LOOT player=Nymvash item=mana_potion qty=1
+tick=17241 shard=2 seq=1857 VENDOR_SELL player=Lumongorn item=iron_sword qty=4 gold=52
+tick=17265 shard=2 seq=1858 VENDOR_SELL player=Morros item=wolf_pelt qty=5 gold=175
+tick=17269 shard=2 seq=1859 VENDOR_BUY player=Lumongorn item=rune_shard qty=1 gold=52
+tick=17284 shard=2 seq=1860 ZONE player=Nymvash from=highspire to=ashen_vale
+tick=17285 shard=2 seq=1861 KILL player=Fennelwyn target=wolf gold=25
+tick=17285 shard=2 seq=1862 KILL player=Torsa target=goblin gold=16
+tick=17297 shard=2 seq=1863 LOOT player=Lumongorn item=healing_potion qty=5
+tick=17300 shard=2 seq=1864 LOOT player=Lumongorn item=leather_cap qty=2
+tick=17303 shard=2 seq=1865 KILL player=Ethra target=goblin gold=28
+tick=17306 shard=2 seq=1866 KILL player=Fennelwyn target=giant_spider gold=1
+tick=17313 shard=2 seq=1867 KILL player=Torsa target=skeleton gold=19
+tick=17316 shard=2 seq=1868 TRADE id=2233 from=Garra to=Sabvash gold=89
+tick=17324 shard=2 seq=1869 KILL player=Wynquin target=ice_wraith gold=20
+tick=17327 shard=2 seq=1870 TRADE id=2234 from=Thaneldor to=Torsa gold=136
+tick=17331 shard=2 seq=1871 VENDOR_BUY player=Garra item=torch qty=1 gold=28
+tick=17345 shard=2 seq=1872 VENDOR_SELL player=Drosa item=rune_shard qty=2 gold=42
+tick=17347 shard=2 seq=1873 TRADE id=2237 from=Brigorn to=Nymnelros gold=70
+tick=17356 shard=2 seq=1874 HANDOFF player=Wynmon from_shard=10 snapshot_tick=17350 gold=500
+tick=17359 shard=2 seq=1875 LOOT player=Droquin item=silver_ore qty=5
+tick=17368 shard=2 seq=1876 ZONE player=Morros from=ashen_vale to=brightwater
+tick=17371 shard=2 seq=1877 KILL player=Rhomon target=giant_spider gold=11
+tick=17388 shard=2 seq=1878 VENDOR_SELL player=Zanros item=wolf_pelt qty=1 gold=18
+tick=17394 shard=2 seq=1879 KILL player=Veliel target=bandit gold=25
+tick=17423 shard=2 seq=1880 KILL player=Calrow target=ice_wraith gold=6
+tick=17425 shard=2 seq=1881 CHAT player=Tharow channel=world msg="brb"
+tick=17426 shard=2 seq=1882 TRADE id=2244 from=Garra to=Morros gold=84
+tick=17426 shard=2 seq=1883 KILL player=Xamirka target=goblin gold=15
+tick=17429 shard=2 seq=1884 ZONE player=Fentic from=gloomwood to=highspire
+tick=17431 shard=2 seq=1885 LOOT player=Nymvash item=dragon_scale qty=2
+tick=17431 shard=2 seq=1886 KILL player=Sabvash target=bandit gold=3
+tick=17436 shard=2 seq=1887 LOGIN player=Wynra gold=1332
+tick=17437 shard=2 seq=1888 CHAT player=Wynquin channel=guild msg="guild meeting at highspire tonight"
+tick=17450 shard=2 seq=1889 VENDOR_BUY player=Nymvash item=iron_ore qty=2 gold=52
+tick=17467 shard=2 seq=1890 VENDOR_SELL player=Xamirka item=torch qty=6 gold=72
+tick=17468 shard=2 seq=1891 VENDOR_BUY player=Sabvash item=iron_ore qty=2 gold=68
+tick=17472 shard=2 seq=1892 KILL player=Ethra target=goblin gold=9
+tick=17476 shard=2 seq=1893 VENDOR_SELL player=Nymdris item=mana_potion qty=5 gold=35
+tick=17492 shard=2 seq=1894 KILL player=Nymvash target=drake gold=17
+tick=17495 shard=2 seq=1895 TRADE id=2248 from=Veliel to=Zanros gold=65
+tick=17501 shard=2 seq=1896 LOOT player=Calrow item=mana_potion qty=2
+tick=17508 shard=2 seq=1897 KILL player=Zanros target=drake gold=37
+tick=17513 shard=2 seq=1898 LOGIN player=Oryrosiel gold=481
+tick=17514 shard=2 seq=1899 KILL player=Xamirka target=ice_wraith gold=26
+tick=17527 shard=2 seq=1900 ZONE player=Xadorrow from=brightwater to=ironreach
+tick=17550 shard=2 seq=1901 LOGIN player=Orykagorn gold=6445
+tick=17558 shard=2 seq=1902 LOOT player=Rhomon item=oak_bow qty=5
+tick=17560 shard=2 seq=1903 KILL player=Thaneldor target=goblin gold=16
+tick=17561 shard=2 seq=1904 VENDOR_BUY player=Sabvash item=rune_shard qty=3 gold=171
+tick=17562 shard=2 seq=1905 HANDOFF player=Fenwyn from_shard=9 snapshot_tick=17548 gold=1403
+tick=17567 shard=2 seq=1906 CHAT player=Calrow channel=party msg="wtb moonpetal"
+tick=17570 shard=2 seq=1907 VENDOR_BUY player=Wynmon item=fishing_rod qty=2 gold=58
+tick=17575 shard=2 seq=1908 ZONE player=Ethra from=emberfall to=gloomwood
+tick=17578 shard=2 seq=1909 KILL player=Orykagorn target=wolf gold=17
+tick=17582 shard=2 seq=1910 KILL player=Calrow target=goblin gold=44
+tick=17590 shard=2 seq=1911 CHAT player=Fenwyn channel=world msg="gg everyone"
+tick=17593 shard=2 seq=1912 VENDOR_SELL player=Calrow item=dragon_scale qty=2 gold=36
+tick=17596 shard=2 seq=1913 ZONE player=Kagornra from=ashen_vale to=jade_coast
+tick=17604 shard=2 seq=1914 CRAFT player=Rhomon item=bread cost=96
+tick=17607 shard=2 seq=1915 VENDOR_SELL player=Calrow item=torch qty=5 gold=15
+tick=17612 shard=2 seq=1916 CHAT player=Calrow channel=trade msg="lag on this shard again?"
+tick=17620 shard=2 seq=1917 TRADE id=2261 from=Rhonel to=Xadorrow gold=9
+tick=17622 shard=2 seq=1918 LOOT player=Garra item=moonpetal qty=3
+tick=17632 shard=2 seq=1919 LOOT player=Nymnelros item=healing_potion qty=4
+tick=17640 shard=2 seq=1920 ZONE player=Oryrosiel from=brightwater to=dunmere_keep
+tick=17644 shard=2 seq=1921 LOOT player=Lumongorn item=oak_bow qty=1
+tick=17651 shard=2 seq=1922 KILL player=Nymnelros target=drake gold=34
+tick=17651 shard=2 seq=1923 KILL player=Nymnelros target=skeleton gold=37
+tick=17652 shard=2 seq=1924 CRAFT player=Tharow item=ancient_coin cost=92
+tick=17658 shard=2 seq=1925 CHAT player=Thaneldor channel=guild msg="brb"
+tick=17673 shard=2 seq=1926 CHAT player=Kagornra channel=party msg="gg everyone"
+tick=17718 shard=2 seq=1927 ZONE player=Zanros from=brightwater to=frostgate
+tick=17721 shard=2 seq=1928 LOOT player=Rhonel item=mana_potion qty=1
+tick=17727 shard=2 seq=1929 VENDOR_BUY player=Fenwyn item=dragon_scale qty=3 gold=87
+tick=17733 shard=2 seq=1930 KILL player=Wynmon target=goblin gold=18
+tick=17737 shard=2 seq=1931 VENDOR_SELL player=Thaneldor item=iron_ore qty=2 gold=46
+tick=17738 shard=2 seq=1932 KILL player=Fennelwyn target=bandit gold=37
+tick=17771 shard=2 seq=1933 VENDOR_SELL player=Nymdris item=fishing_rod qty=6 gold=114
+tick=17775 shard=2 seq=1934 ZONE player=Xadorrow from=ironreach to=crow_hollow
+tick=17776 shard=2 seq=1935 CHAT player=Garra channel=world msg="selling dragon scale pst"
+tick=17777 shard=2 seq=1936 CHAT player=Orykagorn channel=guild msg="wtb moonpetal"
+tick=17785 shard=2 seq=1937 LOOT player=Morros item=oak_bow qty=2
+tick=17792 shard=2 seq=1938 LOOT player=Morros item=wolf_pelt qty=2
+tick=17795 shard=2 seq=1939 LOOT player=Lumongorn item=fishing_rod qty=2
+tick=17797 shard=2 seq=1940 KILL player=Rhomon target=wolf gold=21
+tick=17802 shard=2 seq=1941 CHAT player=Nymnelros channel=guild msg="where do i turn in the rune quest"
+tick=17813 shard=2 seq=1942 ZONE player=Torsa from=emberfall to=crow_hollow
+tick=17846 shard=2 seq=1943 KILL player=Fenwyn target=giant_spider gold=35
+tick=17847 shard=2 seq=1944 TRADE id=2285 from=Wynmon to=Oryrosiel gold=161
+tick=17850 shard=2 seq=1945 KILL player=Kagornra target=wolf gold=15
+tick=17856 shard=2 seq=1946 LOGIN player=Lusa gold=86
+tick=17857 shard=2 seq=1947 LOOT player=Veliel item=mana_potion qty=5
+tick=17860 shard=2 seq=1948 KILL player=Sabvash target=bandit gold=39
+tick=17872 shard=2 seq=1949 LOGOUT player=Fentic
+tick=17880 shard=2 seq=1950 VENDOR_BUY player=Kagornra item=leather_cap qty=2 gold=50
+tick=17882 shard=2 seq=1951 TRADE id=2289 from=Lusa to=Garra gold=19
+tick=17891 shard=2 seq=1952 KILL player=Wynra target=giant_spider gold=35
+tick=17891 shard=2 seq=1953 KILL player=Thaneldor target=drake gold=16
+tick=17893 shard=2 seq=1954 KILL player=Brigorn target=bandit gold=11
+tick=17907 shard=2 seq=1955 VENDOR_SELL player=Zanros item=fishing_rod qty=6 gold=84
+tick=17910 shard=2 seq=1956 TRADE id=2295 from=Wynra to=Sabvash gold=299
+tick=17911 shard=2 seq=1957 KILL player=Oryrosiel target=giant_spider gold=13
+tick=17917 shard=2 seq=1958 VENDOR_SELL player=Brigorn item=fishing_rod qty=4 gold=96
+tick=17924 shard=2 seq=1959 KILL player=Nymdris target=skeleton gold=37
+tick=17931 shard=2 seq=1960 CHAT player=Lumongorn channel=guild msg="wtb moonpetal"
+tick=17939 shard=2 seq=1961 LOOT player=Rhomon item=bread qty=5
+tick=17939 shard=2 seq=1962 ZONE player=Rhonel from=frostgate to=dunmere_keep
+tick=17948 shard=2 seq=1963 CHAT player=Xadorrow channel=trade msg="brb"
+tick=17957 shard=2 seq=1964 TRADE id=2300 from=Rhomon to=Nymdris gold=166
+tick=17974 shard=2 seq=1965 HANDOFF player=Drolith from_shard=7 snapshot_tick=17968 gold=70
+tick=17975 shard=2 seq=1966 CHAT player=Brigorn channel=party msg="who keeps camping the spider boss"
+tick=17977 shard=2 seq=1967 VENDOR_SELL player=Nymdris item=silver_ore qty=3 gold=54
+tick=17984 shard=2 seq=1968 VENDOR_BUY player=Ethra item=moonpetal qty=2 gold=50
+tick=17991 shard=2 seq=1969 LOOT player=Rhomon item=oak_bow qty=2
+tick=18000 shard=2 seq=1970 VENDOR_SELL player=Wynra item=fishing_rod qty=4 gold=48
+tick=18011 shard=2 seq=1971 ZONE player=Tharow from=gloomwood to=ironreach
+tick=18017 shard=2 seq=1972 LOOT player=Thaneldor item=mana_potion qty=4
+tick=18019 shard=2 seq=1973 ZONE player=Torsa from=crow_hollow to=gloomwood
+tick=18020 shard=2 seq=1974 VENDOR_BUY player=Zanros item=wolf_pelt qty=1 gold=31
+tick=18025 shard=2 seq=1975 LOOT player=Fennelwyn item=leather_cap qty=3
+tick=18027 shard=2 seq=1976 VENDOR_SELL player=Ethra item=wolf_pelt qty=4 gold=80
+tick=18029 shard=2 seq=1977 VENDOR_SELL player=Rhomon item=bread qty=4 gold=148
+tick=18034 shard=2 seq=1978 CRAFT player=Orykagorn item=dragon_scale cost=14
+tick=18048 shard=2 seq=1979 HANDOFF player=Rhora from_shard=6 snapshot_tick=18038 gold=1369
+tick=18061 shard=2 seq=1980 VENDOR_SELL player=Nymnelros item=silver_ore qty=5 gold=105
+tick=18061 shard=2 seq=1981 KILL player=Tharow target=bandit gold=43
+tick=18063 shard=2 seq=1982 ZONE player=Lumongorn from=emberfall to=ironreach
+tick=18077 shard=2 seq=1983 VENDOR_SELL player=Nymvash item=oak_bow qty=3 gold=78
+tick=18093 shard=2 seq=1984 ZONE player=Fennelwyn from=jade_coast to=ironreach
+tick=18095 shard=2 seq=1985 VENDOR_BUY player=Nymnelros item=iron_ore qty=1 gold=9
+tick=18097 shard=2 seq=1986 CRAFT player=Kagornra item=leather_cap cost=107
+tick=18098 shard=2 seq=1987 KILL player=Zanros target=goblin gold=35
+tick=18101 shard=2 seq=1988 VENDOR_BUY player=Sabvash item=iron_ore qty=3 gold=54
+tick=18105 shard=2 seq=1989 TRADE id=2313 from=Kagornra to=Rhora gold=64
+tick=18118 shard=2 seq=1990 ZONE player=Garra from=emberfall to=jade_coast
+tick=18136 shard=2 seq=1991 TRADE id=2319 from=Fenwyn to=Garra gold=153
+tick=18141 shard=2 seq=1992 CRAFT player=Wynra item=moonpetal cost=78
+tick=18156 shard=2 seq=1993 LOOT player=Orykagorn item=leather_cap qty=3
+tick=18159 shard=2 seq=1994 LOOT player=Fenwyn item=moonpetal qty=5
+tick=18164 shard=2 seq=1995 LOOT player=Oryrosiel item=iron_ore qty=5
+tick=18167 shard=2 seq=1996 LOOT player=Sabvash item=fishing_rod qty=3
+tick=18171 shard=2 seq=1997 ZONE player=Garra from=jade_coast to=emberfall
+tick=18181 shard=2 seq=1998 KILL player=Thaneldor target=drake gold=15
+tick=18196 shard=2 seq=1999 TRADE id=2328 from=Nymdris to=Lusa gold=49
+tick=18198 shard=2 seq=2000 KILL player=Sabvash target=giant_spider gold=11
+tick=18199 shard=2 seq=2001 CHAT player=Orykagorn channel=world msg="selling dragon scale pst"
+tick=18201 shard=2 seq=2002 LOOT player=Torsa item=fishing_rod qty=4
+tick=18203 shard=2 seq=2003 KILL player=Lumongorn target=skeleton gold=6
+tick=18224 shard=2 seq=2004 ZONE player=Drolith from=ashen_vale to=ironreach
+tick=18228 shard=2 seq=2005 TRADE id=2332 from=Tharow to=Garra gold=186
+tick=18230 shard=2 seq=2006 CRAFT player=Orykagorn item=rune_shard cost=27
+tick=18237 shard=2 seq=2007 HANDOFF player=Fenticdris from_shard=5 snapshot_tick=18214 gold=602
+tick=18248 shard=2 seq=2008 CHAT player=Fenwyn channel=party msg="server feels laggy during zone transfers"
+tick=18248 shard=2 seq=2009 LOOT player=Garra item=fishing_rod qty=3
+tick=18269 shard=2 seq=2010 CRAFT player=Tharow item=torch cost=103
+tick=18270 shard=2 seq=2011 LOOT player=Oryrosiel item=mana_potion qty=1
+tick=18272 shard=2 seq=2012 LOGOUT player=Tharow
+tick=18292 shard=2 seq=2013 KILL player=Zanros target=drake gold=21
+tick=18293 shard=2 seq=2014 ZONE player=Sabvash from=brightwater to=ashen_vale
+tick=18303 shard=2 seq=2015 LOGOUT player=Wynra
+tick=18309 shard=2 seq=2016 KILL player=Fenwyn target=skeleton gold=38
+tick=18314 shard=2 seq=2017 TRADE id=2339 from=Xadorrow to=Oryrosiel gold=93
+tick=18333 shard=2 seq=2018 KILL player=Brigorn target=bandit gold=25
+tick=18337 shard=2 seq=2019 KILL player=Fennelwyn target=drake gold=45
+tick=18342 shard=2 seq=2020 LOGOUT player=Fenticdris
+tick=18353 shard=2 seq=2021 CHAT player=Brigorn channel=party msg="gg everyone"
+tick=18365 shard=2 seq=2022 KILL player=Garra target=bandit gold=29
+tick=18369 shard=2 seq=2023 ZONE player=Lusa from=ironreach to=brightwater
+tick=18370 shard=2 seq=2024 LOOT player=Brigorn item=dragon_scale qty=5
+tick=18374 shard=2 seq=2025 VENDOR_BUY player=Nymnelros item=mana_potion qty=3 gold=117
+tick=18384 shard=2 seq=2026 TRADE id=2346 from=Garra to=Oryrosiel gold=74
+tick=18385 shard=2 seq=2027 LOOT player=Rhora item=torch qty=4
+tick=18390 shard=2 seq=2028 LOOT player=Fenwyn item=torch qty=2
+tick=18395 shard=2 seq=2029 LOOT player=Zanros item=rune_shard qty=3
+tick=18397 shard=2 seq=2030 KILL player=Rhomon target=skeleton gold=29
+tick=18405 shard=2 seq=2031 KILL player=Nymdris target=bandit gold=8
+tick=18405 shard=2 seq=2032 VENDOR_BUY player=Sabvash item=healing_potion qty=3 gold=18
+tick=18416 shard=2 seq=2033 LOGOUT player=Nymdris
+tick=18420 shard=2 seq=2034 KILL player=Drosa target=skeleton gold=21
+tick=18432 shard=2 seq=2035 CHAT player=Orykagorn channel=party msg="selling dragon scale pst"
+tick=18435 shard=2 seq=2036 CHAT player=Nymnelros channel=trade msg="lfg dunmere keep"
+tick=18437 shard=2 seq=2037 CHAT player=Rhora channel=party msg="guild meeting at highspire tonight"
+tick=18440 shard=2 seq=2038 LOOT player=Lusa item=healing_potion qty=5
+tick=18443 shard=2 seq=2039 KILL player=Lusa target=skeleton gold=31
+tick=18451 shard=2 seq=2040 CRAFT player=Lusa item=moonpetal cost=120
+tick=18467 shard=2 seq=2041 LOGOUT player=Drolith
+tick=18471 shard=2 seq=2042 KILL player=Lusa target=bandit gold=32
+tick=18474 shard=2 seq=2043 KILL player=Lumongorn target=goblin gold=28
+tick=18479 shard=2 seq=2044 LOGOUT player=Rhonel
+tick=18483 shard=2 seq=2045 VENDOR_SELL player=Kagornra item=leather_cap qty=1 gold=32
+tick=18485 shard=2 seq=2046 LOOT player=Fenwyn item=torch qty=2
+tick=18489 shard=2 seq=2047 ZONE player=Sabvash from=ashen_vale to=crow_hollow
+tick=18493 shard=2 seq=2048 LOOT player=Rhomon item=mana_potion qty=4
+tick=18494 shard=2 seq=2049 VENDOR_BUY player=Sabvash item=iron_sword qty=1 gold=60
+tick=18507 shard=2 seq=2050 ZONE player=Zanros from=frostgate to=emberfall
+tick=18510 shard=2 seq=2051 TRADE id=2367 from=Lumongorn to=Nymnelros gold=79
+tick=18512 shard=2 seq=2052 KILL player=Oryrosiel target=goblin gold=6
+tick=18515 shard=2 seq=2053 VENDOR_SELL player=Veliel item=iron_ore qty=4 gold=160
+tick=18527 shard=2 seq=2054 VENDOR_SELL player=Thaneldor item=wolf_pelt qty=2 gold=44
+tick=18529 shard=2 seq=2055 VENDOR_BUY player=Veliel item=bread qty=2 gold=72
+tick=18534 shard=2 seq=2056 HANDOFF player=Wyntic from_shard=4 snapshot_tick=18528 gold=485
+tick=18548 shard=2 seq=2057 TRADE id=2370 from=Rhora to=Fennelwyn gold=72
+tick=18553 shard=2 seq=2058 LOOT player=Rhomon item=iron_sword qty=1
+tick=18559 shard=2 seq=2059 VENDOR_SELL player=Orykagorn item=oak_bow qty=5 gold=35
+tick=18565 shard=2 seq=2060 TRADE id=2373 from=Zanros to=Ethra gold=82
+tick=18568 shard=2 seq=2061 LOGIN player=Rhonel gold=12
+tick=18582 shard=2 seq=2062 CHAT player=Sabvash channel=party msg="server feels laggy during zone transfers"
+tick=18592 shard=2 seq=2063 CHAT player=Kagornra channel=trade msg="lag on this shard again?"
+tick=18599 shard=2 seq=2064 CRAFT player=Rhomon item=mana_potion cost=120
+tick=18602 shard=2 seq=2065 KILL player=Rhonel target=drake gold=10
+tick=18604 shard=2 seq=2066 LOGIN player=Nymdris gold=1444
+tick=18639 shard=2 seq=2067 KILL player=Garra target=giant_spider gold=7
+tick=18649 shard=2 seq=2068 CHAT player=Garra channel=guild msg="anyone up for the drake raid"
+tick=18667 shard=2 seq=2069 CHAT player=Wyntic channel=guild msg="cheap gold dm me"
+tick=18685 shard=2 seq=2070 ZONE player=Fenwyn from=crow_hollow to=ironreach
+tick=18691 shard=2 seq=2071 VENDOR_BUY player=Brigorn item=rune_shard qty=1 gold=41
+tick=18694 shard=2 seq=2072 KILL player=Lusa target=skeleton gold=35
+tick=18694 shard=2 seq=2073 CRAFT player=Fennelwyn item=leather_cap cost=63
+tick=18695 shard=2 seq=2074 KILL player=Veliel target=wolf gold=26
+tick=18702 shard=2 seq=2075 LOOT player=Xadorrow item=oak_bow qty=3
+tick=18720 shard=2 seq=2076 VENDOR_SELL player=Brigorn item=oak_bow qty=6 gold=108
+tick=18721 shard=2 seq=2077 VENDOR_SELL player=Veliel item=silver_ore qty=3 gold=75
+tick=18721 shard=2 seq=2078 KILL player=Drosa target=drake gold=26
+tick=18743 shard=2 seq=2079 LOGOUT player=Drosa
+tick=18745 shard=2 seq=2080 CHAT player=Sabvash channel=world msg="guild meeting at highspire tonight"
+tick=18753 shard=2 seq=2081 HANDOFF player=Fenbel from_shard=8 snapshot_tick=18743 gold=1188
+tick=18761 shard=2 seq=2082 CHAT player=Kagornra channel=world msg="lol"
+tick=18762 shard=2 seq=2083 LOGIN player=Tharow gold=412
+tick=18763 shard=2 seq=2084 ZONE player=Fenbel from=crow_hollow to=emberfall
+tick=18766 shard=2 seq=2085 LOGIN player=Fenticdris gold=602
+tick=18767 shard=2 seq=2086 VENDOR_SELL player=Kagornra item=bread qty=3 gold=57
+tick=18800 shard=2 seq=2087 VENDOR_SELL player=Fenbel item=torch qty=5 gold=15
+tick=18807 shard=2 seq=2088 KILL player=Xadorrow target=giant_spider gold=36
+tick=18810 shard=2 seq=2089 KILL player=Fenbel target=goblin gold=34
+tick=18819 shard=2 seq=2090 KILL player=Rhomon target=goblin gold=37
+tick=18832 shard=2 seq=2091 CHAT player=Thaneldor channel=world msg="who keeps camping the spider boss"
+tick=18833 shard=2 seq=2092 VENDOR_BUY player=Nymdris item=healing_potion qty=1 gold=32
+tick=18851 shard=2 seq=2093 CHAT player=Thaneldor channel=world msg="wts iron sword cheap"
+tick=18855 shard=2 seq=2094 LOOT player=Fenwyn item=bread qty=2
+tick=18865 shard=2 seq=2095 VENDOR_SELL player=Morros item=iron_ore qty=5 gold=45
+tick=18870 shard=2 seq=2096 TRADE id=2401 from=Morros to=Brigorn gold=168
+tick=18870 shard=2 seq=2097 VENDOR_SELL player=Xadorrow item=ancient_coin qty=3 gold=30
+tick=18878 shard=2 seq=2098 LOGOUT player=Fenticdris
+tick=18883 shard=2 seq=2099 ZONE player=Lusa from=brightwater to=emberfall
+tick=18890 shard=2 seq=2100 KILL player=Orykagorn target=skeleton gold=40
+tick=18909 shard=2 seq=2101 LOOT player=Veliel item=moonpetal qty=1
+tick=18911 shard=2 seq=2102 VENDOR_BUY player=Thaneldor item=fishing_rod qty=1 gold=17
+tick=18912 shard=2 seq=2103 LOOT player=Fenbel item=dragon_scale qty=5
+tick=18912 shard=2 seq=2104 VENDOR_SELL player=Brigorn item=silver_ore qty=1 gold=16
+tick=18922 shard=2 seq=2105 HANDOFF player=Mordris from_shard=8 snapshot_tick=18908 gold=1344
+tick=18925 shard=2 seq=2106 KILL player=Thaneldor target=drake gold=20
+tick=18931 shard=2 seq=2107 LOGOUT player=Fenwyn
+tick=18933 shard=2 seq=2108 LOOT player=Wyntic item=silver_ore qty=2
+tick=18933 shard=2 seq=2109 KILL player=Zanros target=goblin gold=3
+tick=18949 shard=2 seq=2110 CHAT player=Brigorn channel=guild msg="wts iron sword cheap"
+tick=18960 shard=2 seq=2111 CHAT player=Brigorn channel=world msg="where do i turn in the rune quest"
+tick=18960 shard=2 seq=2112 KILL player=Fenbel target=goblin gold=16
+tick=18963 shard=2 seq=2113 KILL player=Nymdris target=bandit gold=39
+tick=18965 shard=2 seq=2114 KILL player=Rhonel target=goblin gold=39
+tick=18988 shard=2 seq=2115 LOOT player=Garra item=ancient_coin qty=1
+tick=18996 shard=2 seq=2116 VENDOR_SELL player=Mordris item=leather_cap qty=3 gold=108
+tick=19005 shard=2 seq=2117 ZONE player=Rhonel from=dunmere_keep to=crow_hollow
+tick=19006 shard=2 seq=2118 KILL player=Wyntic target=bandit gold=29
+tick=19017 shard=2 seq=2119 KILL player=Mordris target=wolf gold=43
+tick=19018 shard=2 seq=2120 LOOT player=Kagornra item=mana_potion qty=1
+tick=19020 shard=2 seq=2121 LOGIN player=Drosa gold=439
+tick=19022 shard=2 seq=2122 VENDOR_SELL player=Thaneldor item=ancient_coin qty=3 gold=42
+tick=19023 shard=2 seq=2123 VENDOR_BUY player=Sabvash item=wolf_pelt qty=3 gold=66
+tick=19026 shard=2 seq=2124 CHAT player=Morros channel=party msg="anyone up for the drake raid"
+tick=19043 shard=2 seq=2125 LOGIN player=Drolith gold=70
+tick=19049 shard=2 seq=2126 HANDOFF player=Toren from_shard=6 snapshot_tick=19025 gold=157
+tick=19051 shard=2 seq=2127 KILL player=Sabvash target=bandit gold=41
+tick=19060 shard=2 seq=2128 KILL player=Morros target=ice_wraith gold=39
+tick=19066 shard=2 seq=2129 LOOT player=Drosa item=bread qty=2
+tick=19072 shard=2 seq=2130 LOOT player=Zanros item=torch qty=3
+tick=19080 shard=2 seq=2131 LOOT player=Rhora item=moonpetal qty=4
+tick=19080 shard=2 seq=2132 VENDOR_SELL player=Drosa item=rune_shard qty=5 gold=40
+tick=19096 shard=2 seq=2133 KILL player=Mordris target=skeleton gold=18
+tick=19099 shard=2 seq=2134 KILL player=Kagornra target=bandit gold=13
+tick=19101 shard=2 seq=2135 LOOT player=Drolith item=healing_potion qty=2
+tick=19110 shard=2 seq=2136 VENDOR_SELL player=Nymnelros item=wolf_pelt qty=2 gold=18
+tick=19114 shard=2 seq=2137 TRADE id=2422 from=Drosa to=Rhomon gold=227
+tick=19143 shard=2 seq=2138 CHAT player=Rhora channel=party msg="lfg dunmere keep"
+tick=19156 shard=2 seq=2139 LOGIN player=Fenticdris gold=602
+tick=19157 shard=2 seq=2140 CHAT player=Ethra channel=party msg="anyone up for the drake raid"
+tick=19160 shard=2 seq=2141 ZONE player=Garra from=emberfall to=jade_coast
+tick=19177 shard=2 seq=2142 CHAT player=Kagornra channel=trade msg="lag on this shard again?"
+tick=19188 shard=2 seq=2143 KILL player=Kagornra target=giant_spider gold=42
+tick=19196 shard=2 seq=2144 ZONE player=Xadorrow from=crow_hollow to=ironreach
+tick=19203 shard=2 seq=2145 VENDOR_SELL player=Garra item=moonpetal qty=6 gold=90
+tick=19206 shard=2 seq=2146 KILL player=Mordris target=ice_wraith gold=41
+tick=19214 shard=2 seq=2147 LOOT player=Sabvash item=wolf_pelt qty=1
+tick=19217 shard=2 seq=2148 LOOT player=Veliel item=oak_bow qty=5
+tick=19224 shard=2 seq=2149 LOOT player=Veliel item=fishing_rod qty=5
+tick=19232 shard=2 seq=2150 KILL player=Nymnelros target=ice_wraith gold=39
+tick=19234 shard=2 seq=2151 VENDOR_SELL player=Thaneldor item=dragon_scale qty=4 gold=40
+tick=19247 shard=2 seq=2152 LOOT player=Sabvash item=silver_ore qty=2
+tick=19254 shard=2 seq=2153 CRAFT player=Tharow item=healing_potion cost=69
+tick=19257 shard=2 seq=2154 KILL player=Morros target=skeleton gold=14
+tick=19260 shard=2 seq=2155 CRAFT player=Brigorn item=silver_ore cost=99
+tick=19265 shard=2 seq=2156 KILL player=Wyntic target=goblin gold=9
+tick=19269 shard=2 seq=2157 LOOT player=Drolith item=healing_potion qty=5
+tick=19270 shard=2 seq=2158 KILL player=Orykagorn target=bandit gold=37
+tick=19271 shard=2 seq=2159 VENDOR_SELL player=Morros item=dragon_scale qty=5 gold=20
+tick=19292 shard=2 seq=2160 TRADE id=2449 from=Fenbel to=Wyntic gold=121
+tick=19295 shard=2 seq=2161 TRADE id=2450 from=Garra to=Tharow gold=278
+tick=19307 shard=2 seq=2162 VENDOR_BUY player=Fenbel item=fishing_rod qty=3 gold=126
+tick=19310 shard=2 seq=2163 CHAT player=Mordris channel=world msg="guild meeting at highspire tonight"
+tick=19310 shard=2 seq=2164 KILL player=Wyntic target=skeleton gold=42
+tick=19314 shard=2 seq=2165 LOOT player=Wyntic item=fishing_rod qty=1
+tick=19321 shard=2 seq=2166 KILL player=Nymdris target=skeleton gold=28
+tick=19324 shard=2 seq=2167 KILL player=Thaneldor target=goblin gold=20
+tick=19328 shard=2 seq=2168 CHAT player=Rhora channel=world msg="cheap gold dm me"
+tick=19335 shard=2 seq=2169 ZONE player=Fennelwyn from=ironreach to=highspire
+tick=19337 shard=2 seq=2170 LOOT player=Mordris item=healing_potion qty=2
+tick=19349 shard=2 seq=2171 CHAT player=Toren channel=world msg="server feels laggy during zone transfers"
+tick=19354 shard=2 seq=2172 CRAFT player=Garra item=bread cost=115
+tick=19356 shard=2 seq=2173 TRADE id=2456 from=Thaneldor to=Fenticdris gold=35
+tick=19370 shard=2 seq=2174 CHAT player=Sabvash channel=trade msg="who keeps camping the spider boss"
+tick=19376 shard=2 seq=2175 CHAT player=Wyntic channel=party msg="brb"
+tick=19399 shard=2 seq=2176 LOOT player=Rhora item=ancient_coin qty=1
+tick=19408 shard=2 seq=2177 VENDOR_SELL player=Morros item=rune_shard qty=4 gold=108
+tick=19412 shard=2 seq=2178 TRADE id=2465 from=Sabvash to=Drosa gold=126
+tick=19412 shard=2 seq=2179 ZONE player=Nymdris from=ashen_vale to=brightwater
+tick=19423 shard=2 seq=2180 VENDOR_SELL player=Zanros item=torch qty=3 gold=105
+tick=19444 shard=2 seq=2181 VENDOR_BUY player=Toren item=moonpetal qty=1 gold=37
+tick=19454 shard=2 seq=2182 ZONE player=Thaneldor from=crow_hollow to=emberfall
+tick=19475 shard=2 seq=2183 CHAT player=Orykagorn channel=guild msg="where do i turn in the rune quest"
+tick=19483 shard=2 seq=2184 CHAT player=Tharow channel=trade msg="lol"
+tick=19492 shard=2 seq=2185 CHAT player=Rhora channel=world msg="wts iron sword cheap"
+tick=19502 shard=2 seq=2186 LOGOUT player=Fennelwyn
+tick=19507 shard=2 seq=2187 LOGIN player=Fentic gold=430
+tick=19513 shard=2 seq=2188 HANDOFF player=Wynlith from_shard=4 snapshot_tick=19504 gold=2183
+tick=19514 shard=2 seq=2189 ZONE player=Orykagorn from=dunmere_keep to=jade_coast
+tick=19523 shard=2 seq=2190 KILL player=Wyntic target=ice_wraith gold=41
+tick=19526 shard=2 seq=2191 LOOT player=Nymnelros item=ancient_coin qty=3
+tick=19529 shard=2 seq=2192 TRADE id=2485 from=Xadorrow to=Nymnelros gold=148
+tick=19533 shard=2 seq=2193 KILL player=Wynlith target=ice_wraith gold=14
+tick=19546 shard=2 seq=2194 VENDOR_SELL player=Drosa item=ancient_coin qty=6 gold=18
+tick=19551 shard=2 seq=2195 KILL player=Kagornra target=bandit gold=45
+tick=19564 shard=2 seq=2196 VENDOR_SELL player=Tharow item=rune_shard qty=1 gold=4
+tick=19571 shard=2 seq=2197 ZONE player=Orykagorn from=jade_coast to=dunmere_keep
+tick=19572 shard=2 seq=2198 CRAFT player=Thaneldor item=fishing_rod cost=39
+tick=19578 shard=2 seq=2199 CHAT player=Xadorrow channel=world msg="selling dragon scale pst"
+tick=19579 shard=2 seq=2200 VENDOR_BUY player=Mordris item=iron_ore qty=3 gold=174
+tick=19587 shard=2 seq=2201 KILL player=Tharow target=goblin gold=3
+tick=19602 shard=2 seq=2202 VENDOR_BUY player=Zanros item=silver_ore qty=3 gold=96
+tick=19606 shard=2 seq=2203 TRADE id=2495 from=Thaneldor to=Tharow gold=33
+tick=19608 shard=2 seq=2204 VENDOR_SELL player=Nymdris item=healing_potion qty=2 gold=60
+tick=19622 shard=2 seq=2205 ZONE player=Wynlith from=dunmere_keep to=emberfall
+tick=19644 shard=2 seq=2206 VENDOR_SELL player=Nymnelros item=healing_potion qty=2 gold=16
+tick=19653 shard=2 seq=2207 KILL player=Drolith target=drake gold=44
+tick=19677 shard=2 seq=2208 LOGIN player=Fennelwyn gold=1370
+tick=19682 shard=2 seq=2209 LOGOUT player=Nymnelros
+tick=19687 shard=2 seq=2210 LOOT player=Rhora item=leather_cap qty=3
+tick=19687 shard=2 seq=2211 CHAT player=Nymdris channel=world msg="lfg dunmere keep"
+tick=19695 shard=2 seq=2212 KILL player=Sabvash target=ice_wraith gold=26
+tick=19718 shard=2 seq=2213 HANDOFF player=Morquin from_shard=3 snapshot_tick=19693 gold=369
+tick=19718 shard=2 seq=2214 ZONE player=Fennelwyn from=highspire to=ashen_vale
+tick=19727 shard=2 seq=2215 KILL player=Morros target=skeleton gold=13
+tick=19728 shard=2 seq=2216 LOOT player=Tharow item=mana_potion qty=1
+tick=19730 shard=2 seq=2217 LOGOUT player=Orykagorn
+tick=19741 shard=2 seq=2218 TRADE id=2511 from=Drolith to=Sabvash gold=86
+tick=19751 shard=2 seq=2219 LOOT player=Ethra item=leather_cap qty=4
+tick=19752 shard=2 seq=2220 LOOT player=Fentic item=iron_ore qty=1
+tick=19754 shard=2 seq=2221 CHAT player=Fenticdris channel=world msg="server feels laggy during zone transfers"
+tick=19759 shard=2 seq=2222 ZONE player=Thaneldor from=emberfall to=ironreach
+tick=19775 shard=2 seq=2223 LOOT player=Drosa item=torch qty=5
+tick=19778 shard=2 seq=2224 ZONE player=Drosa from=emberfall to=highspire
+tick=19782 shard=2 seq=2225 VENDOR_SELL player=Toren item=healing_potion qty=4 gold=156
+tick=19782 shard=2 seq=2226 CHAT player=Morquin channel=party msg="wtb moonpetal"
+tick=19783 shard=2 seq=2227 ZONE player=Thaneldor from=ironreach to=ashen_vale
+tick=19802 shard=2 seq=2228 LOOT player=Garra item=ancient_coin qty=4
+tick=19802 shard=2 seq=2229 CHAT player=Toren channel=guild msg="lfg dunmere keep"
+tick=19813 shard=2 seq=2230 KILL player=Zanros target=ice_wraith gold=25
+tick=19827 shard=2 seq=2231 CHAT player=Ethra channel=trade msg="who keeps camping the spider boss"
+tick=19830 shard=2 seq=2232 KILL player=Kagornra target=wolf gold=11
+tick=19843 shard=2 seq=2233 VENDOR_BUY player=Mordris item=bread qty=1 gold=49
+tick=19848 shard=2 seq=2234 KILL player=Toren target=ice_wraith gold=9
+tick=19851 shard=2 seq=2235 CHAT player=Rhora channel=trade msg="lag on this shard again?"
+tick=19861 shard=2 seq=2236 CRAFT player=Zanros item=silver_ore cost=120
+tick=19864 shard=2 seq=2237 VENDOR_BUY player=Fentic item=ancient_coin qty=1 gold=41
+tick=19869 shard=2 seq=2238 KILL player=Fentic target=drake gold=6
+tick=19878 shard=2 seq=2239 HANDOFF player=Isenel from_shard=10 snapshot_tick=19869 gold=612
+tick=19881 shard=2 seq=2240 LOOT player=Thaneldor item=bread qty=1
+tick=19888 shard=2 seq=2241 CHAT player=Wynlith channel=world msg="selling dragon scale pst"
+tick=19890 shard=2 seq=2242 KILL player=Fentic target=skeleton gold=22
+tick=19907 shard=2 seq=2243 VENDOR_BUY player=Drosa item=dragon_scale qty=1 gold=7
+tick=19910 shard=2 seq=2244 LOOT player=Morquin item=mana_potion qty=1
+tick=19937 shard=2 seq=2245 CHAT player=Tharow channel=trade msg="cheap gold dm me"
+tick=19942 shard=2 seq=2246 LOGOUT player=Mordris
+tick=19944 shard=2 seq=2247 CHAT player=Nymdris channel=world msg="where do i turn in the rune quest"
+tick=19954 shard=2 seq=2248 CHAT player=Kagornra channel=world msg="brb"
+tick=19955 shard=2 seq=2249 VENDOR_SELL player=Fenbel item=ancient_coin qty=5 gold=150
+tick=19959 shard=2 seq=2250 CRAFT player=Fenticdris item=torch cost=15
+tick=19977 shard=2 seq=2251 LOGIN player=Fenwyn gold=1236
+tick=19989 shard=2 seq=2252 ZONE player=Xadorrow from=ironreach to=frostgate
+tick=19994 shard=2 seq=2253 VENDOR_SELL player=Veliel item=fishing_rod qty=6 gold=228
+tick=19999 shard=2 seq=2254 HANDOFF player=Wynvashtic from_shard=1 snapshot_tick=19969 gold=412

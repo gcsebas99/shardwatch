@@ -1,0 +1,24 @@
+{
+  "players": [
+    {"name": "Ash", "gold": 990, "zone": null, "online": true, "event_count": 4},
+    {"name": "Bo", "gold": 505, "zone": "frostgate", "online": true, "event_count": 3},
+    {"name": "Cy", "gold": 60, "zone": null, "online": false, "event_count": 2},
+    {"name": "Dee", "gold": 2400, "zone": "highspire", "online": true, "event_count": 3},
+    {"name": "Bob", "gold": 505, "zone": null, "online": false, "event_count": 1}
+  ],
+  "alerts": [
+    {"detector": "large_trade", "player": "Dee", "tick": 4, "severity": "high", "detail": "sent 4500 gold"},
+    {"detector": "velocity", "player": "Bo", "tick": 4, "severity": "medium", "detail": "received 4500 gold"},
+    {"detector": "large_trade", "player": "Dee", "tick": 6, "severity": "medium", "detail": "sent 2100 gold"}
+  ],
+  "mismatches": [
+    {"player": "Ash", "tick": 8, "shard": 2, "from_shard": 1, "snapshot_tick": 3, "carried": 1000, "expected": 600, "duped": 400}
+  ],
+  "supply": [
+    {"tick": 0, "total_gold": 1000},
+    {"tick": 500, "total_gold": 1500},
+    {"tick": 1000, "total_gold": 1400},
+    {"tick": 1500, "total_gold": 2400},
+    {"tick": 2000, "total_gold": 2900}
+  ]
+}

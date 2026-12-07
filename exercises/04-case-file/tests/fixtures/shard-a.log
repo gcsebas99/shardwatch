@@ -1,0 +1,8 @@
+tick=1 shard=1 seq=1 LOGIN player=Brimir gold=5000
+tick=1 shard=1 seq=2 LOGIN player=Calwyn gold=100
+tick=2 shard=1 seq=3 KILL player=Calwyn target=wolf gold=20
+tick=3 shard=1 seq=4 TRADE id=1 from=Brimir to=Calwyn gold=2500
+tick=4 shard=1 seq=5 ZONE player=Calwyn from=ironreach to=gloomwood
+not a real line
+tick=6 shard=1 seq=6 TRADE id=2 from=Calwyn to=Brimir gold=100
+tick=7 shard=1 seq=7 CHAT player=Brimir channel=world msg="see you on shard two"

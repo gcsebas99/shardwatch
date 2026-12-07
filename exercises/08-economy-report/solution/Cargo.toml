@@ -1,0 +1,19 @@
+[package]
+name = "shardwatch-native"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lib]
+# The Python module name: `import shardwatch_native`. Must match the #[pymodule].
+name = "shardwatch_native"
+# cdylib = the shared library Python imports; rlib = so `cargo test` can use the crate.
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# abi3: one compiled module works on every CPython >= 3.10
+pyo3 = { version = "0.30", features = ["abi3-py310"] }
+rayon = "1"
+
+[profile.release]
+lto = "thin"

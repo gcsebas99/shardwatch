@@ -1,0 +1,5 @@
+tick=1 shard=1 seq=1 LOGIN player=Ash gold=1000
+tick=1 shard=1 seq=2 LOGIN player=Bo gold=100
+tick=2 shard=1 seq=3 KILL player=Bo target=wolf gold=5
+tick=5 shard=1 seq=4 TRADE id=1 from=Ash to=Bo gold=400
+tick=6 shard=1 seq=5 CHAT player=Bo channel=world msg="ty"

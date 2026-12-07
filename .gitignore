@@ -1,0 +1,21 @@
+# Rust
+target/
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Big generated datasets (python3 tools/generate_logs.py --scale N --out data/big)
+data/big/
+
+# Exercise 06 local database
+*.db
+*.db-shm
+*.db-wal
+
+# Editors / OS
+.DS_Store
+.idea/
+*.swp

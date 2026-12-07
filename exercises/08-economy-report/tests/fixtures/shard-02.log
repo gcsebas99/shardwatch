@@ -1,0 +1,4 @@
+tick=1 shard=2 seq=1 HANDOFF player=Cy from_shard=7 snapshot_tick=0 gold=50
+tick=8 shard=2 seq=2 HANDOFF player=Ash from_shard=1 snapshot_tick=3 gold=1000
+tick=12 shard=2 seq=3 HANDOFF player=Bo from_shard=1 snapshot_tick=9 gold=505
+tick=13 shard=2 seq=4 TRADE id=2 from=Ash to=Cy gold=10

@@ -1,0 +1,6 @@
+tick=2 shard=3 seq=1 LOGIN player=Dee gold=9000
+tick=2 shard=3 seq=2 LOGIN player=Eve gold=100
+tick=3 shard=3 seq=3 LOGIN player=Fay gold=0
+tick=4 shard=3 seq=4 TRADE id=10 from=Dee to=Eve gold=4500
+tick=6 shard=3 seq=5 TRADE id=11 from=Dee to=Fay gold=2100
+tick=7 shard=3 seq=6 LOGOUT player=Fay

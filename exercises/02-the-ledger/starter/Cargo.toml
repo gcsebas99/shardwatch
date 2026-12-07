@@ -1,0 +1,12 @@
+[package]
+name = "shardwatch"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+# std only again. This exercise is about ownership, not crates.
+
+[[test]]
+name = "acceptance"
+path = "../tests/acceptance.rs"

@@ -1,0 +1,5 @@
+tick=1 shard=2 seq=1 LOGIN player=Orsa gold=50
+tick=5 shard=2 seq=2 TRADE id=3 from=Orsa to=Orsa gold=1
+tick=9 shard=2 seq=3 HANDOFF player=Brimir from_shard=1 snapshot_tick=8 gold=2600
+tick=10 shard=2 seq=4 TRADE id=4 from=Brimir to=Orsa gold=600
+tick=11 shard=2 seq=5 LOGOUT player=Orsa

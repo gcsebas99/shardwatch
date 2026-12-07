@@ -1,0 +1,3707 @@
+{
+ "players": [
+  {
+   "name": "Vexmira",
+   "gold": 18179,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 1993
+  },
+  {
+   "name": "Rhoen",
+   "gold": 12058,
+   "zone": "brightwater",
+   "online": false,
+   "event_count": 93
+  },
+  {
+   "name": "Ethdorvash",
+   "gold": 7882,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 106
+  },
+  {
+   "name": "Orykagorn",
+   "gold": 6533,
+   "zone": "dunmere_keep",
+   "online": false,
+   "event_count": 118
+  },
+  {
+   "name": "Isethas",
+   "gold": 6230,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Morensa",
+   "gold": 6177,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 132
+  },
+  {
+   "name": "Hearthbank",
+   "gold": 5742,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 138
+  },
+  {
+   "name": "Lunel",
+   "gold": 5208,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 135
+  },
+  {
+   "name": "Morbelthas",
+   "gold": 5186,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 110
+  },
+  {
+   "name": "Zanmirtic",
+   "gold": 4026,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 98
+  },
+  {
+   "name": "Kagorn",
+   "gold": 3768,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Droquin",
+   "gold": 3600,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 116
+  },
+  {
+   "name": "Xagorn",
+   "gold": 3520,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 126
+  },
+  {
+   "name": "Xamirka",
+   "gold": 3484,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 117
+  },
+  {
+   "name": "Rhovash",
+   "gold": 3262,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 124
+  },
+  {
+   "name": "Nymthas",
+   "gold": 3079,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Sabros",
+   "gold": 2957,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 108
+  },
+  {
+   "name": "Sabiel",
+   "gold": 2818,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 140
+  },
+  {
+   "name": "Morbel",
+   "gold": 2651,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 93
+  },
+  {
+   "name": "Fenen",
+   "gold": 2606,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 112
+  },
+  {
+   "name": "Isemon",
+   "gold": 2510,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 105
+  },
+  {
+   "name": "Drovash",
+   "gold": 2452,
+   "zone": "ashen_vale",
+   "online": false,
+   "event_count": 113
+  },
+  {
+   "name": "Velros",
+   "gold": 2396,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 129
+  },
+  {
+   "name": "Britic",
+   "gold": 2307,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 123
+  },
+  {
+   "name": "Wynlith",
+   "gold": 2197,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 96
+  },
+  {
+   "name": "Thaieliel",
+   "gold": 2162,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 118
+  },
+  {
+   "name": "Droros",
+   "gold": 2149,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 116
+  },
+  {
+   "name": "Orrin_Goldhand",
+   "gold": 2100,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 926
+  },
+  {
+   "name": "Droen",
+   "gold": 2059,
+   "zone": "jade_coast",
+   "online": false,
+   "event_count": 90
+  },
+  {
+   "name": "Oryrow",
+   "gold": 2058,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 93
+  },
+  {
+   "name": "Zanvash",
+   "gold": 2058,
+   "zone": "dunmere_keep",
+   "online": false,
+   "event_count": 99
+  },
+  {
+   "name": "Lumongorn",
+   "gold": 1992,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 118
+  },
+  {
+   "name": "Kabel",
+   "gold": 1980,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 101
+  },
+  {
+   "name": "Kamon",
+   "gold": 1962,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 128
+  },
+  {
+   "name": "Mordrisrow",
+   "gold": 1962,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 108
+  },
+  {
+   "name": "Garquin",
+   "gold": 1932,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 139
+  },
+  {
+   "name": "Ethdor",
+   "gold": 1929,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 113
+  },
+  {
+   "name": "Drodris",
+   "gold": 1907,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 130
+  },
+  {
+   "name": "Brisa",
+   "gold": 1880,
+   "zone": "crow_hollow",
+   "online": false,
+   "event_count": 112
+  },
+  {
+   "name": "Velbel",
+   "gold": 1872,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 118
+  },
+  {
+   "name": "Nymraros",
+   "gold": 1859,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 121
+  },
+  {
+   "name": "Wynvash",
+   "gold": 1838,
+   "zone": "ashen_vale",
+   "online": false,
+   "event_count": 104
+  },
+  {
+   "name": "Oryka",
+   "gold": 1825,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 147
+  },
+  {
+   "name": "Iselithen",
+   "gold": 1791,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Brithas",
+   "gold": 1769,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 99
+  },
+  {
+   "name": "Mormir",
+   "gold": 1692,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 120
+  },
+  {
+   "name": "Sabwyn",
+   "gold": 1679,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 121
+  },
+  {
+   "name": "Tortic",
+   "gold": 1637,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 111
+  },
+  {
+   "name": "Calmon",
+   "gold": 1630,
+   "zone": "ironreach",
+   "online": false,
+   "event_count": 103
+  },
+  {
+   "name": "Xaiel",
+   "gold": 1583,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 99
+  },
+  {
+   "name": "Wynros",
+   "gold": 1561,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 111
+  },
+  {
+   "name": "Wynielka",
+   "gold": 1560,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 113
+  },
+  {
+   "name": "Velwyn",
+   "gold": 1554,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 133
+  },
+  {
+   "name": "Velmon",
+   "gold": 1541,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 118
+  },
+  {
+   "name": "Nymdris",
+   "gold": 1539,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 114
+  },
+  {
+   "name": "Zansa",
+   "gold": 1533,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 141
+  },
+  {
+   "name": "Orynelros",
+   "gold": 1516,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 120
+  },
+  {
+   "name": "Zanros",
+   "gold": 1503,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 105
+  },
+  {
+   "name": "Brienrow",
+   "gold": 1440,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 116
+  },
+  {
+   "name": "Rhobel",
+   "gold": 1439,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 124
+  },
+  {
+   "name": "Calros",
+   "gold": 1427,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Lutic",
+   "gold": 1423,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 118
+  },
+  {
+   "name": "Xawyn",
+   "gold": 1406,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Luwyn",
+   "gold": 1398,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Orywyn",
+   "gold": 1391,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 132
+  },
+  {
+   "name": "Fennelwyn",
+   "gold": 1370,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Rhora",
+   "gold": 1361,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Katic",
+   "gold": 1356,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 101
+  },
+  {
+   "name": "Sabvash",
+   "gold": 1354,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 100
+  },
+  {
+   "name": "Mordris",
+   "gold": 1331,
+   "zone": "ironreach",
+   "online": false,
+   "event_count": 122
+  },
+  {
+   "name": "Oryenmon",
+   "gold": 1301,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 120
+  },
+  {
+   "name": "Wynbellith",
+   "gold": 1286,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 119
+  },
+  {
+   "name": "Nymrow",
+   "gold": 1276,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Fenwyn",
+   "gold": 1236,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Oryrosiel",
+   "gold": 1223,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 102
+  },
+  {
+   "name": "Ethmonsa",
+   "gold": 1222,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 114
+  },
+  {
+   "name": "Iseen",
+   "gold": 1215,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 79
+  },
+  {
+   "name": "Gargorn",
+   "gold": 1205,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 117
+  },
+  {
+   "name": "Calnelwyn",
+   "gold": 1176,
+   "zone": "jade_coast",
+   "online": false,
+   "event_count": 93
+  },
+  {
+   "name": "Wynrowquin",
+   "gold": 1166,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Caldor",
+   "gold": 1158,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 113
+  },
+  {
+   "name": "Fenbel",
+   "gold": 1156,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 132
+  },
+  {
+   "name": "Calkadris",
+   "gold": 1150,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 113
+  },
+  {
+   "name": "Morros",
+   "gold": 1144,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Garros",
+   "gold": 1139,
+   "zone": "frostgate",
+   "online": false,
+   "event_count": 120
+  },
+  {
+   "name": "Morvashmir",
+   "gold": 1134,
+   "zone": "brightwater",
+   "online": false,
+   "event_count": 81
+  },
+  {
+   "name": "Iseiel",
+   "gold": 1128,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 96
+  },
+  {
+   "name": "Ethrow",
+   "gold": 1123,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Orymir",
+   "gold": 1117,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 118
+  },
+  {
+   "name": "Oryroswyn",
+   "gold": 1097,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 87
+  },
+  {
+   "name": "Ethsavash",
+   "gold": 1090,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Isedris",
+   "gold": 1076,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 89
+  },
+  {
+   "name": "Mortic",
+   "gold": 1067,
+   "zone": "jade_coast",
+   "online": false,
+   "event_count": 122
+  },
+  {
+   "name": "Velmondris",
+   "gold": 1052,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 102
+  },
+  {
+   "name": "Wynra",
+   "gold": 1038,
+   "zone": "emberfall",
+   "online": false,
+   "event_count": 107
+  },
+  {
+   "name": "Ethnelgorn",
+   "gold": 1029,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 121
+  },
+  {
+   "name": "Torrosbel",
+   "gold": 1027,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 110
+  },
+  {
+   "name": "Nymsa",
+   "gold": 1013,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 105
+  },
+  {
+   "name": "Torsa",
+   "gold": 1000,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 105
+  },
+  {
+   "name": "Luiel",
+   "gold": 996,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Xanelthas",
+   "gold": 992,
+   "zone": "crow_hollow",
+   "online": false,
+   "event_count": 108
+  },
+  {
+   "name": "Sabka",
+   "gold": 985,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 97
+  },
+  {
+   "name": "Bribel",
+   "gold": 983,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 89
+  },
+  {
+   "name": "Bridrisen",
+   "gold": 971,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Brinel",
+   "gold": 964,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Isewyn",
+   "gold": 958,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 105
+  },
+  {
+   "name": "Wyndorsa",
+   "gold": 942,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 123
+  },
+  {
+   "name": "Torros",
+   "gold": 934,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 121
+  },
+  {
+   "name": "Morgorn",
+   "gold": 928,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 126
+  },
+  {
+   "name": "Zanquin",
+   "gold": 928,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 92
+  },
+  {
+   "name": "Brigorn",
+   "gold": 916,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Wynrowiel",
+   "gold": 909,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Torthas",
+   "gold": 908,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 99
+  },
+  {
+   "name": "Fenradris",
+   "gold": 893,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 97
+  },
+  {
+   "name": "Thaneldor",
+   "gold": 889,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 123
+  },
+  {
+   "name": "Tharowdris",
+   "gold": 889,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 133
+  },
+  {
+   "name": "Mordor",
+   "gold": 876,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 133
+  },
+  {
+   "name": "Kagornra",
+   "gold": 872,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Kathasgorn",
+   "gold": 861,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 102
+  },
+  {
+   "name": "Vellith",
+   "gold": 860,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 110
+  },
+  {
+   "name": "Oryra",
+   "gold": 846,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 123
+  },
+  {
+   "name": "Calka",
+   "gold": 816,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Calen",
+   "gold": 785,
+   "zone": "gloomwood",
+   "online": false,
+   "event_count": 99
+  },
+  {
+   "name": "Torquin",
+   "gold": 783,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Rhomonvash",
+   "gold": 764,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 100
+  },
+  {
+   "name": "Velka",
+   "gold": 756,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Thakaka",
+   "gold": 736,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 105
+  },
+  {
+   "name": "Kamir",
+   "gold": 734,
+   "zone": "crow_hollow",
+   "online": false,
+   "event_count": 108
+  },
+  {
+   "name": "Sabdortic",
+   "gold": 734,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 129
+  },
+  {
+   "name": "Nymsanel",
+   "gold": 725,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 112
+  },
+  {
+   "name": "Oryquin",
+   "gold": 723,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 110
+  },
+  {
+   "name": "Fenticros",
+   "gold": 700,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 114
+  },
+  {
+   "name": "Oryvash",
+   "gold": 693,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 108
+  },
+  {
+   "name": "Xavashlith",
+   "gold": 690,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 100
+  },
+  {
+   "name": "Ethnel",
+   "gold": 683,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 131
+  },
+  {
+   "name": "Calielros",
+   "gold": 681,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 121
+  },
+  {
+   "name": "Rhodormon",
+   "gold": 661,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 130
+  },
+  {
+   "name": "Tharow",
+   "gold": 661,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 112
+  },
+  {
+   "name": "Lubel",
+   "gold": 643,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 106
+  },
+  {
+   "name": "Garlith",
+   "gold": 629,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 90
+  },
+  {
+   "name": "Fenticdris",
+   "gold": 622,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Bridris",
+   "gold": 616,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Zandor",
+   "gold": 616,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Isenel",
+   "gold": 612,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 120
+  },
+  {
+   "name": "Ludor",
+   "gold": 612,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 82
+  },
+  {
+   "name": "Velnel",
+   "gold": 592,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 91
+  },
+  {
+   "name": "Garen",
+   "gold": 586,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Xaen",
+   "gold": 583,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 111
+  },
+  {
+   "name": "Velmir",
+   "gold": 575,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 111
+  },
+  {
+   "name": "Luka",
+   "gold": 567,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 100
+  },
+  {
+   "name": "Fenthas",
+   "gold": 566,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 114
+  },
+  {
+   "name": "Lumiriel",
+   "gold": 546,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 108
+  },
+  {
+   "name": "Wynmir",
+   "gold": 546,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 102
+  },
+  {
+   "name": "Ethquin",
+   "gold": 544,
+   "zone": "dunmere_keep",
+   "online": false,
+   "event_count": 126
+  },
+  {
+   "name": "Brimon",
+   "gold": 537,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 101
+  },
+  {
+   "name": "Nymnelros",
+   "gold": 535,
+   "zone": "emberfall",
+   "online": false,
+   "event_count": 106
+  },
+  {
+   "name": "Zanwyn",
+   "gold": 534,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 119
+  },
+  {
+   "name": "Garmon",
+   "gold": 532,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Velthas",
+   "gold": 530,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 101
+  },
+  {
+   "name": "Fenka",
+   "gold": 522,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 94
+  },
+  {
+   "name": "Tormon",
+   "gold": 522,
+   "zone": "gloomwood",
+   "online": false,
+   "event_count": 126
+  },
+  {
+   "name": "Wynthas",
+   "gold": 518,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 111
+  },
+  {
+   "name": "Garnel",
+   "gold": 515,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 102
+  },
+  {
+   "name": "Iseticbel",
+   "gold": 512,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 110
+  },
+  {
+   "name": "Briros",
+   "gold": 509,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Xarow",
+   "gold": 509,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 81
+  },
+  {
+   "name": "Velgorn",
+   "gold": 508,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Ethros",
+   "gold": 503,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Wynmon",
+   "gold": 500,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 121
+  },
+  {
+   "name": "Wynvashrow",
+   "gold": 499,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 84
+  },
+  {
+   "name": "Wyntic",
+   "gold": 487,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 110
+  },
+  {
+   "name": "Karow",
+   "gold": 484,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 115
+  },
+  {
+   "name": "Dromon",
+   "gold": 483,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 122
+  },
+  {
+   "name": "Zanbel",
+   "gold": 464,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 118
+  },
+  {
+   "name": "Garthas",
+   "gold": 442,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 89
+  },
+  {
+   "name": "Orynel",
+   "gold": 441,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 100
+  },
+  {
+   "name": "Kaendris",
+   "gold": 440,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 122
+  },
+  {
+   "name": "Isegorn",
+   "gold": 426,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 99
+  },
+  {
+   "name": "Veliel",
+   "gold": 423,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 93
+  },
+  {
+   "name": "Garrow",
+   "gold": 422,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 92
+  },
+  {
+   "name": "Fentic",
+   "gold": 417,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 132
+  },
+  {
+   "name": "Wynvashtic",
+   "gold": 412,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Ethenquin",
+   "gold": 398,
+   "zone": "jade_coast",
+   "online": false,
+   "event_count": 107
+  },
+  {
+   "name": "Wynen",
+   "gold": 398,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Nymlith",
+   "gold": 396,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 101
+  },
+  {
+   "name": "Drosa",
+   "gold": 389,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 114
+  },
+  {
+   "name": "Rhomon",
+   "gold": 387,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 119
+  },
+  {
+   "name": "Orydor",
+   "gold": 379,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 119
+  },
+  {
+   "name": "Thadris",
+   "gold": 371,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 117
+  },
+  {
+   "name": "Morquin",
+   "gold": 369,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 114
+  },
+  {
+   "name": "Xadriska",
+   "gold": 368,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 130
+  },
+  {
+   "name": "Thaen",
+   "gold": 361,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 99
+  },
+  {
+   "name": "Nymvash",
+   "gold": 344,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 112
+  },
+  {
+   "name": "Calbel",
+   "gold": 336,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 122
+  },
+  {
+   "name": "Rhodor",
+   "gold": 327,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 123
+  },
+  {
+   "name": "Iseka",
+   "gold": 323,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 97
+  },
+  {
+   "name": "Sabra",
+   "gold": 321,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 132
+  },
+  {
+   "name": "Ludordris",
+   "gold": 301,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 137
+  },
+  {
+   "name": "Xadorrow",
+   "gold": 286,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 120
+  },
+  {
+   "name": "Toren",
+   "gold": 285,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 106
+  },
+  {
+   "name": "Drothas",
+   "gold": 282,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 97
+  },
+  {
+   "name": "Mornelrow",
+   "gold": 268,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 106
+  },
+  {
+   "name": "Brimir",
+   "gold": 256,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 118
+  },
+  {
+   "name": "Orydris",
+   "gold": 254,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 138
+  },
+  {
+   "name": "Isebel",
+   "gold": 246,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 105
+  },
+  {
+   "name": "Rholith",
+   "gold": 228,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 134
+  },
+  {
+   "name": "Tornel",
+   "gold": 228,
+   "zone": "highspire",
+   "online": true,
+   "event_count": 85
+  },
+  {
+   "name": "Orytic",
+   "gold": 220,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 102
+  },
+  {
+   "name": "Oryen",
+   "gold": 219,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 108
+  },
+  {
+   "name": "Calsa",
+   "gold": 215,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 102
+  },
+  {
+   "name": "Kathas",
+   "gold": 210,
+   "zone": "crow_hollow",
+   "online": false,
+   "event_count": 125
+  },
+  {
+   "name": "Sabquin",
+   "gold": 205,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 126
+  },
+  {
+   "name": "Fenielquin",
+   "gold": 198,
+   "zone": "dunmere_keep",
+   "online": false,
+   "event_count": 122
+  },
+  {
+   "name": "Dromir",
+   "gold": 192,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 122
+  },
+  {
+   "name": "Ethdris",
+   "gold": 189,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 124
+  },
+  {
+   "name": "Garra",
+   "gold": 188,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 112
+  },
+  {
+   "name": "Ethra",
+   "gold": 185,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 101
+  },
+  {
+   "name": "Nymdor",
+   "gold": 181,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 118
+  },
+  {
+   "name": "Rhowyn",
+   "gold": 173,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 106
+  },
+  {
+   "name": "Isequin",
+   "gold": 167,
+   "zone": "dunmere_keep",
+   "online": false,
+   "event_count": 92
+  },
+  {
+   "name": "Caldris",
+   "gold": 166,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Ethmon",
+   "gold": 164,
+   "zone": "ironreach",
+   "online": false,
+   "event_count": 116
+  },
+  {
+   "name": "Lulith",
+   "gold": 158,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 121
+  },
+  {
+   "name": "Garrowsa",
+   "gold": 154,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 110
+  },
+  {
+   "name": "Xalith",
+   "gold": 146,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 140
+  },
+  {
+   "name": "Calvash",
+   "gold": 141,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 107
+  },
+  {
+   "name": "Isedor",
+   "gold": 132,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 92
+  },
+  {
+   "name": "Kawyn",
+   "gold": 128,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 125
+  },
+  {
+   "name": "Briiel",
+   "gold": 122,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 115
+  },
+  {
+   "name": "Droka",
+   "gold": 119,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Velgornmir",
+   "gold": 119,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 121
+  },
+  {
+   "name": "Drotic",
+   "gold": 113,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 95
+  },
+  {
+   "name": "Wynquin",
+   "gold": 108,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 111
+  },
+  {
+   "name": "Rhogornros",
+   "gold": 103,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 86
+  },
+  {
+   "name": "Garmir",
+   "gold": 101,
+   "zone": "dunmere_keep",
+   "online": true,
+   "event_count": 89
+  },
+  {
+   "name": "Ethen",
+   "gold": 99,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 108
+  },
+  {
+   "name": "Nymra",
+   "gold": 96,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 102
+  },
+  {
+   "name": "Wynrow",
+   "gold": 95,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Lusa",
+   "gold": 94,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 104
+  },
+  {
+   "name": "Isesa",
+   "gold": 93,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 108
+  },
+  {
+   "name": "Rhonel",
+   "gold": 93,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 99
+  },
+  {
+   "name": "Zanwynrow",
+   "gold": 78,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Ethbelmon",
+   "gold": 77,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Kaiel",
+   "gold": 76,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 115
+  },
+  {
+   "name": "Kalith",
+   "gold": 74,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 97
+  },
+  {
+   "name": "Zanthas",
+   "gold": 72,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 116
+  },
+  {
+   "name": "Quillon",
+   "gold": 67,
+   "zone": "gloomwood",
+   "online": true,
+   "event_count": 1079
+  },
+  {
+   "name": "Calrow",
+   "gold": 56,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 135
+  },
+  {
+   "name": "Luthas",
+   "gold": 56,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 116
+  },
+  {
+   "name": "Daskward",
+   "gold": 46,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 831
+  },
+  {
+   "name": "Velquin",
+   "gold": 38,
+   "zone": "frostgate",
+   "online": true,
+   "event_count": 112
+  },
+  {
+   "name": "Velra",
+   "gold": 37,
+   "zone": "brightwater",
+   "online": true,
+   "event_count": 109
+  },
+  {
+   "name": "Orysa",
+   "gold": 35,
+   "zone": "dunmere_keep",
+   "online": false,
+   "event_count": 109
+  },
+  {
+   "name": "Thasa",
+   "gold": 34,
+   "zone": "emberfall",
+   "online": true,
+   "event_count": 102
+  },
+  {
+   "name": "Zanlith",
+   "gold": 33,
+   "zone": "dunmere_keep",
+   "online": false,
+   "event_count": 136
+  },
+  {
+   "name": "Drolith",
+   "gold": 28,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 99
+  },
+  {
+   "name": "Ethielra",
+   "gold": 21,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 103
+  },
+  {
+   "name": "Ludris",
+   "gold": 20,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 105
+  },
+  {
+   "name": "Nymquinros",
+   "gold": 13,
+   "zone": "frostgate",
+   "online": false,
+   "event_count": 104
+  },
+  {
+   "name": "Mordrisra",
+   "gold": 12,
+   "zone": "ashen_vale",
+   "online": false,
+   "event_count": 92
+  },
+  {
+   "name": "Karos",
+   "gold": 10,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 94
+  },
+  {
+   "name": "Iseros",
+   "gold": 0,
+   "zone": "ashen_vale",
+   "online": true,
+   "event_count": 115
+  },
+  {
+   "name": "Kagornmir",
+   "gold": 0,
+   "zone": "crow_hollow",
+   "online": true,
+   "event_count": 87
+  },
+  {
+   "name": "Sabtic",
+   "gold": 0,
+   "zone": "jade_coast",
+   "online": true,
+   "event_count": 92
+  },
+  {
+   "name": "Velvash",
+   "gold": 0,
+   "zone": "ironreach",
+   "online": true,
+   "event_count": 99
+  }
+ ],
+ "alerts": [
+  {
+   "detail": "sent 2484 gold to Orykagorn in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 112
+  },
+  {
+   "detail": "sent 3999 gold to Ethdorvash in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 231
+  },
+  {
+   "detail": "received 3999 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Ethdorvash",
+   "severity": "medium",
+   "tick": 231
+  },
+  {
+   "detail": "sent 2983 gold to Orykagorn in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 364
+  },
+  {
+   "detail": "received 5467 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orykagorn",
+   "severity": "medium",
+   "tick": 364
+  },
+  {
+   "detail": "sent 3638 gold to Ethdorvash in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 385
+  },
+  {
+   "detail": "received 3638 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Ethdorvash",
+   "severity": "medium",
+   "tick": 385
+  },
+  {
+   "detail": "paid 5 different players in 29 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 540
+  },
+  {
+   "detail": "paid 5 different players in 29 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 694
+  },
+  {
+   "detail": "paid 5 different players in 12 ticks",
+   "detector": "fan_out",
+   "player": "Daskward",
+   "severity": "high",
+   "tick": 824
+  },
+  {
+   "detail": "received 3088 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Quillon",
+   "severity": "medium",
+   "tick": 981
+  },
+  {
+   "detail": "paid 5 different players in 9 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1017
+  },
+  {
+   "detail": "sent 2694 gold to Ethdris in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 1036
+  },
+  {
+   "detail": "sent 2802 gold to Calrow in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 1218
+  },
+  {
+   "detail": "paid 5 different players in 12 ticks",
+   "detector": "fan_out",
+   "player": "Daskward",
+   "severity": "high",
+   "tick": 1279
+  },
+  {
+   "detail": "paid 5 different players in 25 ticks",
+   "detector": "fan_out",
+   "player": "Daskward",
+   "severity": "high",
+   "tick": 1305
+  },
+  {
+   "detail": "sent 2122 gold to Calen in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 1309
+  },
+  {
+   "detail": "paid 5 different players in 12 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1349
+  },
+  {
+   "detail": "sent 2004 gold to Xanelthas in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 1365
+  },
+  {
+   "detail": "sent 2100 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Xanelthas",
+   "severity": "medium",
+   "tick": 1400
+  },
+  {
+   "detail": "received 3080 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 1400
+  },
+  {
+   "detail": "paid 5 different players in 9 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1458
+  },
+  {
+   "detail": "paid 5 different players in 10 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1494
+  },
+  {
+   "detail": "paid 5 different players in 18 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1513
+  },
+  {
+   "detail": "paid 5 different players in 31 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1547
+  },
+  {
+   "detail": "paid 5 different players in 10 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1557
+  },
+  {
+   "detail": "received 4039 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Quillon",
+   "severity": "medium",
+   "tick": 1622
+  },
+  {
+   "detail": "paid 5 different players in 12 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1636
+  },
+  {
+   "detail": "paid 5 different players in 6 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1644
+  },
+  {
+   "detail": "sent 3615 gold to Fenen in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 1715
+  },
+  {
+   "detail": "received 3615 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Fenen",
+   "severity": "medium",
+   "tick": 1715
+  },
+  {
+   "detail": "paid 5 different players in 13 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1770
+  },
+  {
+   "detail": "paid 5 different players in 16 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 1789
+  },
+  {
+   "detail": "received 3416 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Quillon",
+   "severity": "medium",
+   "tick": 1970
+  },
+  {
+   "detail": "sent 2197 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Calen",
+   "severity": "medium",
+   "tick": 2030
+  },
+  {
+   "detail": "sent 3051 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Fenen",
+   "severity": "medium",
+   "tick": 2072
+  },
+  {
+   "detail": "received 5969 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 2072
+  },
+  {
+   "detail": "received 3018 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Quillon",
+   "severity": "medium",
+   "tick": 2120
+  },
+  {
+   "detail": "sent 3759 gold to Xanelthas in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 2128
+  },
+  {
+   "detail": "received 3911 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Xanelthas",
+   "severity": "medium",
+   "tick": 2128
+  },
+  {
+   "detail": "paid 5 different players in 6 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2141
+  },
+  {
+   "detail": "sent 2169 gold to Velbel in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 2184
+  },
+  {
+   "detail": "paid 5 different players in 51 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2196
+  },
+  {
+   "detail": "paid 5 different players in 12 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2329
+  },
+  {
+   "detail": "paid 5 different players in 9 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2396
+  },
+  {
+   "detail": "paid 5 different players in 15 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2472
+  },
+  {
+   "detail": "paid 5 different players in 10 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2544
+  },
+  {
+   "detail": "paid 5 different players in 30 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2578
+  },
+  {
+   "detail": "sent 2193 gold to Quillon in one trade",
+   "detector": "large_trade",
+   "player": "Vexmira",
+   "severity": "medium",
+   "tick": 2598
+  },
+  {
+   "detail": "received 3399 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Quillon",
+   "severity": "medium",
+   "tick": 2598
+  },
+  {
+   "detail": "paid 5 different players in 13 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2673
+  },
+  {
+   "detail": "sent 2426 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Ethdris",
+   "severity": "medium",
+   "tick": 2674
+  },
+  {
+   "detail": "received 5305 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 2674
+  },
+  {
+   "detail": "sent 2866 gold to Calrow in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 2702
+  },
+  {
+   "detail": "sent 2391 gold to Fenen in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 2716
+  },
+  {
+   "detail": "sent 3708 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Calrow",
+   "severity": "medium",
+   "tick": 2765
+  },
+  {
+   "detail": "received 3708 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 2765
+  },
+  {
+   "detail": "sent 2172 gold to Daskward in one trade",
+   "detector": "large_trade",
+   "player": "Vexmira",
+   "severity": "medium",
+   "tick": 2795
+  },
+  {
+   "detail": "paid 5 different players in 11 ticks",
+   "detector": "fan_out",
+   "player": "Daskward",
+   "severity": "high",
+   "tick": 2832
+  },
+  {
+   "detail": "paid 5 different players in 6 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2834
+  },
+  {
+   "detail": "sent 3408 gold to Calrow in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 2849
+  },
+  {
+   "detail": "received 6274 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Calrow",
+   "severity": "medium",
+   "tick": 2849
+  },
+  {
+   "detail": "sent 2206 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Velgornmir",
+   "severity": "medium",
+   "tick": 2877
+  },
+  {
+   "detail": "paid 5 different players in 7 ticks",
+   "detector": "fan_out",
+   "player": "Daskward",
+   "severity": "high",
+   "tick": 2905
+  },
+  {
+   "detail": "paid 5 different players in 13 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2953
+  },
+  {
+   "detail": "paid 5 different players in 6 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2960
+  },
+  {
+   "detail": "sent 2428 gold to Garros in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 2961
+  },
+  {
+   "detail": "paid 5 different players in 28 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 2988
+  },
+  {
+   "detail": "sent 2372 gold to Quillon in one trade",
+   "detector": "large_trade",
+   "player": "Vexmira",
+   "severity": "medium",
+   "tick": 3061
+  },
+  {
+   "detail": "received 4349 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Quillon",
+   "severity": "medium",
+   "tick": 3061
+  },
+  {
+   "detail": "paid 5 different players in 12 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3085
+  },
+  {
+   "detail": "sent 3081 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Xanelthas",
+   "severity": "medium",
+   "tick": 3178
+  },
+  {
+   "detail": "received 5287 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 3178
+  },
+  {
+   "detail": "sent 2270 gold to Quillon in one trade",
+   "detector": "large_trade",
+   "player": "Vexmira",
+   "severity": "medium",
+   "tick": 3311
+  },
+  {
+   "detail": "received 4157 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Quillon",
+   "severity": "medium",
+   "tick": 3311
+  },
+  {
+   "detail": "paid 5 different players in 12 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3365
+  },
+  {
+   "detail": "sent 2255 gold to Tharow in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 3381
+  },
+  {
+   "detail": "paid 5 different players in 14 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3472
+  },
+  {
+   "detail": "paid 5 different players in 56 ticks",
+   "detector": "fan_out",
+   "player": "Daskward",
+   "severity": "high",
+   "tick": 3493
+  },
+  {
+   "detail": "paid 5 different players in 34 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3510
+  },
+  {
+   "detail": "paid 5 different players in 24 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3535
+  },
+  {
+   "detail": "paid 5 different players in 53 ticks",
+   "detector": "fan_out",
+   "player": "Daskward",
+   "severity": "high",
+   "tick": 3549
+  },
+  {
+   "detail": "paid 5 different players in 12 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3715
+  },
+  {
+   "detail": "paid 5 different players in 56 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3773
+  },
+  {
+   "detail": "paid 5 different players in 5 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3779
+  },
+  {
+   "detail": "paid 5 different players in 55 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3835
+  },
+  {
+   "detail": "paid 5 different players in 19 ticks",
+   "detector": "fan_out",
+   "player": "Quillon",
+   "severity": "high",
+   "tick": 3857
+  },
+  {
+   "detail": "sent 2272 gold to Dromir in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 3962
+  },
+  {
+   "detail": "sent 2261 gold to Orysa in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 4242
+  },
+  {
+   "detail": "sent 2106 gold to Tharow in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 5117
+  },
+  {
+   "detail": "received 3018 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 5369
+  },
+  {
+   "detail": "sent 2266 gold to Droen in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 5404
+  },
+  {
+   "detail": "sent 2174 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Droen",
+   "severity": "medium",
+   "tick": 5726
+  },
+  {
+   "detail": "sent 2716 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Orysa",
+   "severity": "medium",
+   "tick": 5761
+  },
+  {
+   "detail": "received 5182 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 5761
+  },
+  {
+   "detail": "sent 2750 gold to Sabiel in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 5915
+  },
+  {
+   "detail": "received 3552 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 6139
+  },
+  {
+   "detail": "sent 2130 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Calrow",
+   "severity": "medium",
+   "tick": 6272
+  },
+  {
+   "detail": "sent 3944 gold to Lunel in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 6377
+  },
+  {
+   "detail": "received 3986 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Lunel",
+   "severity": "medium",
+   "tick": 6377
+  },
+  {
+   "detail": "received 3010 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 6489
+  },
+  {
+   "detail": "sent 2014 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Ethdris",
+   "severity": "medium",
+   "tick": 7077
+  },
+  {
+   "detail": "sent 3641 gold to Rhoen in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 7770
+  },
+  {
+   "detail": "received 3751 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Rhoen",
+   "severity": "medium",
+   "tick": 7770
+  },
+  {
+   "detail": "sent 2969 gold to Rhovash in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 7791
+  },
+  {
+   "detail": "received 3033 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Rhovash",
+   "severity": "medium",
+   "tick": 7791
+  },
+  {
+   "detail": "sent 2329 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Tharow",
+   "severity": "medium",
+   "tick": 7875
+  },
+  {
+   "detail": "received 4099 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 7875
+  },
+  {
+   "detail": "sent 2621 gold to Sabros in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 8568
+  },
+  {
+   "detail": "sent 3499 gold to Droquin in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 9219
+  },
+  {
+   "detail": "received 3499 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Droquin",
+   "severity": "medium",
+   "tick": 9219
+  },
+  {
+   "detail": "received 3378 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 9254
+  },
+  {
+   "detail": "sent 2114 gold to Dromir in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 9625
+  },
+  {
+   "detail": "sent 2031 gold to Isethas in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 10395
+  },
+  {
+   "detail": "sent 2365 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Dromir",
+   "severity": "medium",
+   "tick": 10402
+  },
+  {
+   "detail": "received 4297 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 10402
+  },
+  {
+   "detail": "sent 2207 gold to Sabwyn in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 10689
+  },
+  {
+   "detail": "sent 2005 gold to Orydris in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 11102
+  },
+  {
+   "detail": "sent 3957 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Droquin",
+   "severity": "medium",
+   "tick": 11417
+  },
+  {
+   "detail": "received 6020 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 11417
+  },
+  {
+   "detail": "sent 2354 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Garros",
+   "severity": "medium",
+   "tick": 11739
+  },
+  {
+   "detail": "sent 2865 gold to Isethas in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 12397
+  },
+  {
+   "detail": "sent 3659 gold to Morensa in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 12635
+  },
+  {
+   "detail": "received 3659 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Morensa",
+   "severity": "medium",
+   "tick": 12635
+  },
+  {
+   "detail": "sent 3435 gold to Droquin in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 12670
+  },
+  {
+   "detail": "received 3435 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Droquin",
+   "severity": "medium",
+   "tick": 12670
+  },
+  {
+   "detail": "sent 3799 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Isethas",
+   "severity": "medium",
+   "tick": 12691
+  },
+  {
+   "detail": "received 4854 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 12691
+  },
+  {
+   "detail": "sent 2864 gold to Rhomonvash in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 12698
+  },
+  {
+   "detail": "sent 2070 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Rhomonvash",
+   "severity": "medium",
+   "tick": 13195
+  },
+  {
+   "detail": "received 3603 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 13195
+  },
+  {
+   "detail": "sent 3700 gold to Rhoen in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 13489
+  },
+  {
+   "detail": "received 3933 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Rhoen",
+   "severity": "medium",
+   "tick": 13489
+  },
+  {
+   "detail": "sent 2254 gold to Britic in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 14035
+  },
+  {
+   "detail": "sent 2108 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Zanlith",
+   "severity": "medium",
+   "tick": 14084
+  },
+  {
+   "detail": "received 4130 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 14084
+  },
+  {
+   "detail": "sent 3919 gold to Kagorn in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 14371
+  },
+  {
+   "detail": "received 3919 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Kagorn",
+   "severity": "medium",
+   "tick": 14371
+  },
+  {
+   "detail": "received 3787 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 14378
+  },
+  {
+   "detail": "sent 3485 gold to Zanlith in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 14574
+  },
+  {
+   "detail": "received 3485 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Zanlith",
+   "severity": "medium",
+   "tick": 14574
+  },
+  {
+   "detail": "sent 2708 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Kagorn",
+   "severity": "medium",
+   "tick": 14602
+  },
+  {
+   "detail": "received 4418 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 14602
+  },
+  {
+   "detail": "sent 3092 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Zanlith",
+   "severity": "medium",
+   "tick": 14721
+  },
+  {
+   "detail": "received 3092 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 14721
+  },
+  {
+   "detail": "sent 3732 gold to Kagorn in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 15015
+  },
+  {
+   "detail": "received 3732 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Kagorn",
+   "severity": "medium",
+   "tick": 15015
+  },
+  {
+   "detail": "sent 3173 gold to Orydris in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 15134
+  },
+  {
+   "detail": "received 3173 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orydris",
+   "severity": "medium",
+   "tick": 15134
+  },
+  {
+   "detail": "received 3645 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 15141
+  },
+  {
+   "detail": "sent 2562 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Orydris",
+   "severity": "medium",
+   "tick": 15393
+  },
+  {
+   "detail": "sent 2071 gold to Orydris in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 15547
+  },
+  {
+   "detail": "sent 2048 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Kagorn",
+   "severity": "medium",
+   "tick": 15610
+  },
+  {
+   "detail": "received 4610 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 15610
+  },
+  {
+   "detail": "sent 3330 gold to Rholith in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 15722
+  },
+  {
+   "detail": "received 3414 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Rholith",
+   "severity": "medium",
+   "tick": 15722
+  },
+  {
+   "detail": "sent 2093 gold to Kagornmir in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 16177
+  },
+  {
+   "detail": "sent 3033 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Rholith",
+   "severity": "medium",
+   "tick": 16590
+  },
+  {
+   "detail": "received 4122 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 16590
+  },
+  {
+   "detail": "sent 3829 gold to Zanmirtic in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 17073
+  },
+  {
+   "detail": "received 3829 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Zanmirtic",
+   "severity": "medium",
+   "tick": 17073
+  },
+  {
+   "detail": "sent 2421 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Britic",
+   "severity": "medium",
+   "tick": 17199
+  },
+  {
+   "detail": "received 5034 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 17199
+  },
+  {
+   "detail": "sent 3863 gold to Isethas in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 17591
+  },
+  {
+   "detail": "received 3863 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Isethas",
+   "severity": "medium",
+   "tick": 17591
+  },
+  {
+   "detail": "sent 3115 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Orydris",
+   "severity": "medium",
+   "tick": 17668
+  },
+  {
+   "detail": "received 3327 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 17668
+  },
+  {
+   "detail": "sent 3859 gold to Rhoen in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 17829
+  },
+  {
+   "detail": "received 3859 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Rhoen",
+   "severity": "medium",
+   "tick": 17829
+  },
+  {
+   "detail": "received 6312 gold from players but earned only 1004",
+   "detector": "hoarder",
+   "player": "Droen",
+   "severity": "low",
+   "tick": 18234
+  },
+  {
+   "detail": "received 3179 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 18620
+  },
+  {
+   "detail": "sent 2230 gold to Isethas in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 18662
+  },
+  {
+   "detail": "sent 3070 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Calrow",
+   "severity": "medium",
+   "tick": 18725
+  },
+  {
+   "detail": "received 3701 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 18725
+  },
+  {
+   "detail": "sent 2600 gold to Briiel in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 18809
+  },
+  {
+   "detail": "received 14127 gold from players but earned only 844",
+   "detector": "hoarder",
+   "player": "Rhoen",
+   "severity": "low",
+   "tick": 19119
+  },
+  {
+   "detail": "sent 2643 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Briiel",
+   "severity": "medium",
+   "tick": 19285
+  },
+  {
+   "detail": "received 3542 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 19285
+  },
+  {
+   "detail": "received 8518 gold from players but earned only 1578",
+   "detector": "hoarder",
+   "player": "Orydris",
+   "severity": "low",
+   "tick": 19398
+  },
+  {
+   "detail": "received 6361 gold from players but earned only 1242",
+   "detector": "hoarder",
+   "player": "Xanelthas",
+   "severity": "low",
+   "tick": 19440
+  },
+  {
+   "detail": "sent 2552 gold to Morbel in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 19523
+  },
+  {
+   "detail": "sent 2221 gold to Britic in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 19572
+  },
+  {
+   "detail": "received 6486 gold from players but earned only 1803",
+   "detector": "hoarder",
+   "player": "Morensa",
+   "severity": "low",
+   "tick": 19670
+  },
+  {
+   "detail": "sent 2173 gold to Orrin_Goldhand in one trade",
+   "detector": "large_trade",
+   "player": "Kagornmir",
+   "severity": "medium",
+   "tick": 19684
+  },
+  {
+   "detail": "received 3438 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 19684
+  },
+  {
+   "detail": "received 5339 gold from players but earned only 1387",
+   "detector": "hoarder",
+   "player": "Zanmirtic",
+   "severity": "low",
+   "tick": 19714
+  },
+  {
+   "detail": "received 6246 gold from players but earned only 1311",
+   "detector": "hoarder",
+   "player": "Orykagorn",
+   "severity": "low",
+   "tick": 19730
+  },
+  {
+   "detail": "received 5265 gold from players but earned only 1341",
+   "detector": "hoarder",
+   "player": "Britic",
+   "severity": "low",
+   "tick": 19770
+  },
+  {
+   "detail": "received 5777 gold from players but earned only 1765",
+   "detector": "hoarder",
+   "player": "Dromir",
+   "severity": "low",
+   "tick": 19791
+  },
+  {
+   "detail": "received 8906 gold from players but earned only 922",
+   "detector": "hoarder",
+   "player": "Ethdorvash",
+   "severity": "low",
+   "tick": 19817
+  },
+  {
+   "detail": "sent 3816 gold to Morbelthas in one trade",
+   "detector": "large_trade",
+   "player": "Orrin_Goldhand",
+   "severity": "medium",
+   "tick": 19845
+  },
+  {
+   "detail": "received 3816 gold within 500 ticks",
+   "detector": "velocity",
+   "player": "Morbelthas",
+   "severity": "medium",
+   "tick": 19845
+  },
+  {
+   "detail": "received 5294 gold from players but earned only 1821",
+   "detector": "hoarder",
+   "player": "Morbelthas",
+   "severity": "low",
+   "tick": 19849
+  },
+  {
+   "detail": "received 6950 gold from players but earned only 1282",
+   "detector": "hoarder",
+   "player": "Fenen",
+   "severity": "low",
+   "tick": 19866
+  },
+  {
+   "detail": "received 9865 gold from players but earned only 1344",
+   "detector": "hoarder",
+   "player": "Calrow",
+   "severity": "low",
+   "tick": 19869
+  },
+  {
+   "detail": "received 5142 gold from players but earned only 1609",
+   "detector": "hoarder",
+   "player": "Zanlith",
+   "severity": "low",
+   "tick": 19895
+  },
+  {
+   "detail": "received 5035 gold from players but earned only 1411",
+   "detector": "hoarder",
+   "player": "Garros",
+   "severity": "low",
+   "tick": 19918
+  },
+  {
+   "detail": "received 5039 gold from players but earned only 1207",
+   "detector": "hoarder",
+   "player": "Tharow",
+   "severity": "low",
+   "tick": 19937
+  },
+  {
+   "detail": "received 6190 gold from players but earned only 1983",
+   "detector": "hoarder",
+   "player": "Ethdris",
+   "severity": "low",
+   "tick": 19947
+  },
+  {
+   "detail": "received 7676 gold from players but earned only 1179",
+   "detector": "hoarder",
+   "player": "Droquin",
+   "severity": "low",
+   "tick": 19972
+  },
+  {
+   "detail": "received 6248 gold from players but earned only 1151",
+   "detector": "hoarder",
+   "player": "Lunel",
+   "severity": "low",
+   "tick": 19977
+  },
+  {
+   "detail": "received 11713 gold from players but earned only 880",
+   "detector": "hoarder",
+   "player": "Isethas",
+   "severity": "low",
+   "tick": 19978
+  },
+  {
+   "detail": "received 5150 gold from players but earned only 2213",
+   "detector": "hoarder",
+   "player": "Rholith",
+   "severity": "low",
+   "tick": 19984
+  },
+  {
+   "detail": "received 136200 gold from players but earned only 6822",
+   "detector": "hoarder",
+   "player": "Orrin_Goldhand",
+   "severity": "low",
+   "tick": 19985
+  },
+  {
+   "detail": "received 8356 gold from players but earned only 1112",
+   "detector": "hoarder",
+   "player": "Kagorn",
+   "severity": "low",
+   "tick": 19990
+  },
+  {
+   "detail": "received 28537 gold from players but earned only 6542",
+   "detector": "hoarder",
+   "player": "Quillon",
+   "severity": "low",
+   "tick": 19992
+  }
+ ],
+ "mismatches": [
+  {
+   "carried": 477,
+   "duped": 477,
+   "expected": 0,
+   "from_shard": 4,
+   "player": "Vexmira",
+   "shard": 11,
+   "snapshot_tick": 21,
+   "tick": 45
+  },
+  {
+   "carried": 545,
+   "duped": 545,
+   "expected": 0,
+   "from_shard": 11,
+   "player": "Vexmira",
+   "shard": 7,
+   "snapshot_tick": 147,
+   "tick": 158
+  },
+  {
+   "carried": 824,
+   "duped": 824,
+   "expected": 0,
+   "from_shard": 7,
+   "player": "Vexmira",
+   "shard": 5,
+   "snapshot_tick": 448,
+   "tick": 477
+  },
+  {
+   "carried": 910,
+   "duped": 896,
+   "expected": 14,
+   "from_shard": 5,
+   "player": "Vexmira",
+   "shard": 6,
+   "snapshot_tick": 574,
+   "tick": 596
+  },
+  {
+   "carried": 954,
+   "duped": 954,
+   "expected": 0,
+   "from_shard": 6,
+   "player": "Vexmira",
+   "shard": 8,
+   "snapshot_tick": 735,
+   "tick": 764
+  },
+  {
+   "carried": 1065,
+   "duped": 1065,
+   "expected": 0,
+   "from_shard": 8,
+   "player": "Vexmira",
+   "shard": 3,
+   "snapshot_tick": 854,
+   "tick": 870
+  },
+  {
+   "carried": 1127,
+   "duped": 1127,
+   "expected": 0,
+   "from_shard": 3,
+   "player": "Vexmira",
+   "shard": 5,
+   "snapshot_tick": 973,
+   "tick": 1000
+  },
+  {
+   "carried": 1137,
+   "duped": 1113,
+   "expected": 24,
+   "from_shard": 5,
+   "player": "Vexmira",
+   "shard": 4,
+   "snapshot_tick": 1085,
+   "tick": 1106
+  },
+  {
+   "carried": 1137,
+   "duped": 1137,
+   "expected": 0,
+   "from_shard": 4,
+   "player": "Vexmira",
+   "shard": 7,
+   "snapshot_tick": 1169,
+   "tick": 1193
+  },
+  {
+   "carried": 1424,
+   "duped": 1424,
+   "expected": 0,
+   "from_shard": 7,
+   "player": "Vexmira",
+   "shard": 10,
+   "snapshot_tick": 1456,
+   "tick": 1481
+  },
+  {
+   "carried": 1521,
+   "duped": 1478,
+   "expected": 43,
+   "from_shard": 10,
+   "player": "Vexmira",
+   "shard": 4,
+   "snapshot_tick": 1610,
+   "tick": 1632
+  },
+  {
+   "carried": 1608,
+   "duped": 1608,
+   "expected": 0,
+   "from_shard": 4,
+   "player": "Vexmira",
+   "shard": 1,
+   "snapshot_tick": 1708,
+   "tick": 1737
+  },
+  {
+   "carried": 1808,
+   "duped": 1808,
+   "expected": 0,
+   "from_shard": 1,
+   "player": "Vexmira",
+   "shard": 10,
+   "snapshot_tick": 1953,
+   "tick": 1982
+  },
+  {
+   "carried": 1880,
+   "duped": 1880,
+   "expected": 0,
+   "from_shard": 10,
+   "player": "Vexmira",
+   "shard": 1,
+   "snapshot_tick": 2030,
+   "tick": 2051
+  },
+  {
+   "carried": 1998,
+   "duped": 1138,
+   "expected": 860,
+   "from_shard": 1,
+   "player": "Vexmira",
+   "shard": 4,
+   "snapshot_tick": 2114,
+   "tick": 2131
+  },
+  {
+   "carried": 2183,
+   "duped": 1206,
+   "expected": 977,
+   "from_shard": 4,
+   "player": "Vexmira",
+   "shard": 1,
+   "snapshot_tick": 2345,
+   "tick": 2374
+  },
+  {
+   "carried": 2269,
+   "duped": 2193,
+   "expected": 76,
+   "from_shard": 1,
+   "player": "Vexmira",
+   "shard": 9,
+   "snapshot_tick": 2590,
+   "tick": 2604
+  },
+  {
+   "carried": 2353,
+   "duped": 1977,
+   "expected": 376,
+   "from_shard": 9,
+   "player": "Vexmira",
+   "shard": 6,
+   "snapshot_tick": 2737,
+   "tick": 2753
+  },
+  {
+   "carried": 2421,
+   "duped": 2172,
+   "expected": 249,
+   "from_shard": 6,
+   "player": "Vexmira",
+   "shard": 5,
+   "snapshot_tick": 2793,
+   "tick": 2799
+  },
+  {
+   "carried": 2579,
+   "duped": 2372,
+   "expected": 207,
+   "from_shard": 5,
+   "player": "Vexmira",
+   "shard": 11,
+   "snapshot_tick": 3059,
+   "tick": 3075
+  },
+  {
+   "carried": 2720,
+   "duped": 1887,
+   "expected": 833,
+   "from_shard": 11,
+   "player": "Vexmira",
+   "shard": 6,
+   "snapshot_tick": 3213,
+   "tick": 3232
+  },
+  {
+   "carried": 2818,
+   "duped": 2270,
+   "expected": 548,
+   "from_shard": 6,
+   "player": "Vexmira",
+   "shard": 2,
+   "snapshot_tick": 3304,
+   "tick": 3320
+  },
+  {
+   "carried": 2913,
+   "duped": 1165,
+   "expected": 1748,
+   "from_shard": 2,
+   "player": "Vexmira",
+   "shard": 4,
+   "snapshot_tick": 3374,
+   "tick": 3401
+  },
+  {
+   "carried": 2981,
+   "duped": 1225,
+   "expected": 1756,
+   "from_shard": 4,
+   "player": "Vexmira",
+   "shard": 8,
+   "snapshot_tick": 3479,
+   "tick": 3508
+  }
+ ],
+ "supply": [
+  {
+   "tick": 0,
+   "total_gold": 94762
+  },
+  {
+   "tick": 500,
+   "total_gold": 119724
+  },
+  {
+   "tick": 1000,
+   "total_gold": 132814
+  },
+  {
+   "tick": 1500,
+   "total_gold": 141390
+  },
+  {
+   "tick": 2000,
+   "total_gold": 152620
+  },
+  {
+   "tick": 2500,
+   "total_gold": 161452
+  },
+  {
+   "tick": 3000,
+   "total_gold": 172928
+  },
+  {
+   "tick": 3500,
+   "total_gold": 177301
+  },
+  {
+   "tick": 4000,
+   "total_gold": 181761
+  },
+  {
+   "tick": 4500,
+   "total_gold": 186690
+  },
+  {
+   "tick": 5000,
+   "total_gold": 191417
+  },
+  {
+   "tick": 5500,
+   "total_gold": 194301
+  },
+  {
+   "tick": 6000,
+   "total_gold": 197675
+  },
+  {
+   "tick": 6500,
+   "total_gold": 200549
+  },
+  {
+   "tick": 7000,
+   "total_gold": 205154
+  },
+  {
+   "tick": 7500,
+   "total_gold": 209128
+  },
+  {
+   "tick": 8000,
+   "total_gold": 211494
+  },
+  {
+   "tick": 8500,
+   "total_gold": 215601
+  },
+  {
+   "tick": 9000,
+   "total_gold": 219460
+  },
+  {
+   "tick": 9500,
+   "total_gold": 223830
+  },
+  {
+   "tick": 10000,
+   "total_gold": 228616
+  },
+  {
+   "tick": 10500,
+   "total_gold": 232635
+  },
+  {
+   "tick": 11000,
+   "total_gold": 236296
+  },
+  {
+   "tick": 11500,
+   "total_gold": 237811
+  },
+  {
+   "tick": 12000,
+   "total_gold": 241084
+  },
+  {
+   "tick": 12500,
+   "total_gold": 246130
+  },
+  {
+   "tick": 13000,
+   "total_gold": 249937
+  },
+  {
+   "tick": 13500,
+   "total_gold": 254545
+  },
+  {
+   "tick": 14000,
+   "total_gold": 258185
+  },
+  {
+   "tick": 14500,
+   "total_gold": 261242
+  },
+  {
+   "tick": 15000,
+   "total_gold": 264359
+  },
+  {
+   "tick": 15500,
+   "total_gold": 265530
+  },
+  {
+   "tick": 16000,
+   "total_gold": 269592
+  },
+  {
+   "tick": 16500,
+   "total_gold": 274076
+  },
+  {
+   "tick": 17000,
+   "total_gold": 278481
+  },
+  {
+   "tick": 17500,
+   "total_gold": 282867
+  },
+  {
+   "tick": 18000,
+   "total_gold": 286881
+  },
+  {
+   "tick": 18500,
+   "total_gold": 291409
+  },
+  {
+   "tick": 19000,
+   "total_gold": 296736
+  },
+  {
+   "tick": 19500,
+   "total_gold": 299956
+  }
+ ]
+}

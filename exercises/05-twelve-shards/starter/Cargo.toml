@@ -1,0 +1,16 @@
+[package]
+name = "shardwatch"
+version = "0.1.0"
+edition = "2024"
+publish = false
+default-run = "shardwatch"
+
+[dependencies]
+rayon = "1"
+
+[[test]]
+name = "acceptance"
+path = "../tests/acceptance.rs"
+
+[profile.release]
+debug = true # keeps symbols for profilers (cargo flamegraph, Instruments, perf)

@@ -1,0 +1,18 @@
+[package]
+name = "shardwatch"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+# Added for this exercise: eframe, egui_plot, reqwest
+anyhow = "1"
+eframe = "0.38"
+egui_plot = "0.39"
+reqwest = { version = "0.13", features = ["blocking", "json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[[test]]
+name = "acceptance"
+path = "../tests/acceptance.rs"

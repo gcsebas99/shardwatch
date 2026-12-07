@@ -1,0 +1,17 @@
+tick=10 shard=4 seq=1 LOGIN player=Brimir gold=300
+tick=10 shard=4 seq=2 LOGIN player=Calwyn gold=120
+tick=11 shard=4 seq=3 KILL player=Brimir target=wolf gold=12
+tick=12 shard=4 seq=4 LOOT player=Brimir item=wolf_pelt qty=2
+
+tick=13 shard=4 seq=5 TRADE id=1 from=Brimir to=Calwyn gold=50
+tick=13 shard=4 seq=6 CHAT player=Calwyn channel=trade msg="thanks for the gold friend"
+tick=14 shard=4 seq=7 TRAED from=Ghost to=Ghost gold=10
+tick=15 shard=4 seq=8 ZONE player=Calwyn from=ironreach to=gloomwood
+tick=16 shard=4 seq=9 VENDOR_SELL player=Brimir item=wolf_pelt qty=2 gold=30
+tick=17 shard=4 seq=10 VENDOR_BUY player=Calwyn item=bread qty=3 gold=15
+tick=18 shard=4 seq=11 KILL player=Ghost target=wolf gold=lots
+tick=19 shard=4 seq=12 CRAFT player=Brimir item=iron_sword cost=40
+tick=20 shard=4 seq=13 HANDOFF player=Orsa from_shard=7 snapshot_tick=12 gold=900
+!!! shard 4 watchdog: tick budget exceeded !!!
+tick=21 shard=4 seq=14 LOGOUT player=Brimir
+tick=22 shard=4 seq=15 KILL player=Orsa target=drake gold=44
