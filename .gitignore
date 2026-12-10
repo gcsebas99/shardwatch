@@ -19,3 +19,5 @@ data/big/
 .DS_Store
 .idea/
 *.swp
+
+.vscode/
