@@ -1,7 +1,6 @@
 //! Known-good event parser from exercise 01. You can read it, but the work for this
 //! exercise is in `ledger.rs` and `view.rs`.
 
-
 use std::collections::BTreeMap;
 use std::fmt;
 
@@ -17,17 +16,62 @@ pub struct Event {
 /// Everything that can happen in Aethermoor (see docs/LOG_FORMAT.md).
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum EventKind {
-    Login { player: String, gold: u64 },
-    Logout { player: String },
-    Zone { player: String, from: String, to: String },
-    Kill { player: String, target: String, gold: u64 },
-    Loot { player: String, item: String, qty: u32 },
-    VendorSell { player: String, item: String, qty: u32, gold: u64 },
-    VendorBuy { player: String, item: String, qty: u32, gold: u64 },
-    Craft { player: String, item: String, cost: u64 },
-    Trade { id: u64, from: String, to: String, gold: u64 },
-    Handoff { player: String, from_shard: u8, snapshot_tick: u64, gold: u64 },
-    Chat { player: String, channel: String, msg: String },
+    Login {
+        player: String,
+        gold: u64,
+    },
+    Logout {
+        player: String,
+    },
+    Zone {
+        player: String,
+        from: String,
+        to: String,
+    },
+    Kill {
+        player: String,
+        target: String,
+        gold: u64,
+    },
+    Loot {
+        player: String,
+        item: String,
+        qty: u32,
+    },
+    VendorSell {
+        player: String,
+        item: String,
+        qty: u32,
+        gold: u64,
+    },
+    VendorBuy {
+        player: String,
+        item: String,
+        qty: u32,
+        gold: u64,
+    },
+    Craft {
+        player: String,
+        item: String,
+        cost: u64,
+    },
+    Trade {
+        id: u64,
+        from: String,
+        to: String,
+        gold: u64,
+    },
+    Handoff {
+        player: String,
+        from_shard: u8,
+        snapshot_tick: u64,
+        gold: u64,
+    },
+    Chat {
+        player: String,
+        channel: String,
+        msg: String,
+    },
 }
 
 impl EventKind {
@@ -87,7 +131,9 @@ fn tokenize(line: &str) -> Result<Vec<&str>, ParseError> {
         let end = match rest.find(|c: char| c.is_whitespace() || c == '"') {
             None => rest.len(),
             Some(i) if rest.as_bytes()[i] == b'"' => {
-                let close = rest[i + 1..].find('"').ok_or(ParseError::UnterminatedQuote)?;
+                let close = rest[i + 1..]
+                    .find('"')
+                    .ok_or(ParseError::UnterminatedQuote)?;
                 i + 1 + close + 1
             }
             Some(i) => i,
@@ -106,9 +152,10 @@ fn header_value<'a>(token: Option<&&'a str>, key: &'static str) -> Result<&'a st
 }
 
 fn number<T: std::str::FromStr>(field: &'static str, value: &str) -> Result<T, ParseError> {
-    value
-        .parse()
-        .map_err(|_| ParseError::InvalidNumber { field, value: value.to_string() })
+    value.parse().map_err(|_| ParseError::InvalidNumber {
+        field,
+        value: value.to_string(),
+    })
 }
 
 struct Fields<'a>(Vec<(&'a str, &'a str)>);
@@ -144,18 +191,40 @@ pub fn parse_line(line: &str) -> Result<Event, ParseError> {
 
     let mut pairs = Vec::new();
     for tok in it {
-        let (k, v) = tok.split_once('=').ok_or_else(|| ParseError::BadToken(tok.to_string()))?;
-        let v = v.strip_prefix('"').and_then(|v| v.strip_suffix('"')).unwrap_or(v);
+        let (k, v) = tok
+            .split_once('=')
+            .ok_or_else(|| ParseError::BadToken(tok.to_string()))?;
+        let v = v
+            .strip_prefix('"')
+            .and_then(|v| v.strip_suffix('"'))
+            .unwrap_or(v);
         pairs.push((k, v));
     }
     let f = Fields(pairs);
 
     let kind = match kind_name {
-        "LOGIN" => EventKind::Login { player: f.text("player")?, gold: f.num("gold")? },
-        "LOGOUT" => EventKind::Logout { player: f.text("player")? },
-        "ZONE" => EventKind::Zone { player: f.text("player")?, from: f.text("from")?, to: f.text("to")? },
-        "KILL" => EventKind::Kill { player: f.text("player")?, target: f.text("target")?, gold: f.num("gold")? },
-        "LOOT" => EventKind::Loot { player: f.text("player")?, item: f.text("item")?, qty: f.num("qty")? },
+        "LOGIN" => EventKind::Login {
+            player: f.text("player")?,
+            gold: f.num("gold")?,
+        },
+        "LOGOUT" => EventKind::Logout {
+            player: f.text("player")?,
+        },
+        "ZONE" => EventKind::Zone {
+            player: f.text("player")?,
+            from: f.text("from")?,
+            to: f.text("to")?,
+        },
+        "KILL" => EventKind::Kill {
+            player: f.text("player")?,
+            target: f.text("target")?,
+            gold: f.num("gold")?,
+        },
+        "LOOT" => EventKind::Loot {
+            player: f.text("player")?,
+            item: f.text("item")?,
+            qty: f.num("qty")?,
+        },
         "VENDOR_SELL" => EventKind::VendorSell {
             player: f.text("player")?,
             item: f.text("item")?,
@@ -168,18 +237,36 @@ pub fn parse_line(line: &str) -> Result<Event, ParseError> {
             qty: f.num("qty")?,
             gold: f.num("gold")?,
         },
-        "CRAFT" => EventKind::Craft { player: f.text("player")?, item: f.text("item")?, cost: f.num("cost")? },
-        "TRADE" => EventKind::Trade { id: f.num("id")?, from: f.text("from")?, to: f.text("to")?, gold: f.num("gold")? },
+        "CRAFT" => EventKind::Craft {
+            player: f.text("player")?,
+            item: f.text("item")?,
+            cost: f.num("cost")?,
+        },
+        "TRADE" => EventKind::Trade {
+            id: f.num("id")?,
+            from: f.text("from")?,
+            to: f.text("to")?,
+            gold: f.num("gold")?,
+        },
         "HANDOFF" => EventKind::Handoff {
             player: f.text("player")?,
             from_shard: f.num("from_shard")?,
             snapshot_tick: f.num("snapshot_tick")?,
             gold: f.num("gold")?,
         },
-        "CHAT" => EventKind::Chat { player: f.text("player")?, channel: f.text("channel")?, msg: f.text("msg")? },
+        "CHAT" => EventKind::Chat {
+            player: f.text("player")?,
+            channel: f.text("channel")?,
+            msg: f.text("msg")?,
+        },
         other => return Err(ParseError::UnknownKind(other.to_string())),
     };
-    Ok(Event { tick, shard, seq, kind })
+    Ok(Event {
+        tick,
+        shard,
+        seq,
+        kind,
+    })
 }
 
 /// Statistics for a whole log file.
